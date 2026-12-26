@@ -1,6 +1,6 @@
-import { initGalleries } from './gallery.mjs?v=f386f888e7f465b3';
-import { initFolio } from './folio.mjs?v=f386f888e7f465b3';
-import { initReadingState } from './reading-state.mjs?v=f386f888e7f465b3';
+import { initGalleries } from './gallery.mjs?v=ec918df9e3d61dc0';
+import { initFolio } from './folio.mjs?v=ec918df9e3d61dc0';
+import { initReadingState } from './reading-state.mjs?v=ec918df9e3d61dc0';
 
 const lifetime = new AbortController();
 // Header changes surface without changing document height or intercepting scroll.

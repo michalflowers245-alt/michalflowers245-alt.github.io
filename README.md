@@ -4,7 +4,9 @@
 
 **线上网站：** <https://michalflowers245-alt.github.io/>
 
-**当前状态：** GitHub Pages 静态网站，已部署；2026-12-08 回查线上首页返回 HTTP 200。仓库名是账户固定 Pages 地址，维护时不要更名。
+**当前状态：** GitHub Pages 静态网站，已部署；仓库名是账户固定 Pages 地址，维护时不要更名。
+
+[近期作品](https://michalflowers245-alt.github.io/work/#recent-projects) · [工作与项目经历](https://michalflowers245-alt.github.io/resume/) · [案例库](https://michalflowers245-alt.github.io/work/#case-index)
 
 ## 网站内容与交互
 
