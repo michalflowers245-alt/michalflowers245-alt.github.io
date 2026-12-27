@@ -1,0 +1,78 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="意式烤番茄罗勒浓汤原创矢量案例示意图">
+  <defs>
+    <radialGradient id="bg03" cx="50%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FCF9F4"/>
+      <stop offset="100%" stop-color="#ECE3D5"/>
+    </radialGradient>
+    <radialGradient id="soup03" cx="44%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#E26741"/>
+      <stop offset="70%" stop-color="#C94B2B"/>
+      <stop offset="100%" stop-color="#A83A1F"/>
+    </radialGradient>
+    <filter id="sh03" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#5E3A2A" flood-opacity="0.18"/>
+    </filter>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg03)"/>
+  <path d="M0 580 L1200 540 L1200 900 L0 900 Z" fill="#E3D9C8" opacity="0.5"/>
+
+  <!-- Left Bowl (Serving 1) -->
+  <g filter="url(#sh03)" transform="translate(390,485)">
+    <circle cx="0" cy="0" r="205" fill="#F8F4EC" stroke="#E0D8C9" stroke-width="4"/>
+    <circle cx="0" cy="0" r="176" fill="url(#soup03)"/>
+    <!-- Delicate olive oil swirl -->
+    <path d="M-90 -10 Q-50 -80 30 -60 Q100 -30 70 48 Q20 102 -50 64 Q-100 26 -42 -22 Q6 -44 38 -8" fill="none" stroke="#DFB442" stroke-width="7" stroke-linecap="round" opacity="0.88"/>
+    <!-- Fresh basil leaves -->
+    <path d="M-12 -10 Q-38 -54 8 -68 Q34 -34 -12 -10 Z" fill="#3B7A41"/>
+    <path d="M4 -8 Q48 -32 62 12 Q24 32 4 -8 Z" fill="#468B4C"/>
+    <path d="M-16 8 Q-48 48 -8 62 Q16 30 -16 8 Z" fill="#2F6635"/>
+    <!-- Black pepper flecks -->
+    <g fill="#231D1A" opacity="0.72">
+      <circle cx="-68" cy="40" r="2.5"/><circle cx="78" cy="-42" r="2.5"/><circle cx="-38" cy="-84" r="2"/>
+      <circle cx="46" cy="74" r="2.5"/><circle cx="96" cy="18" r="2"/><circle cx="-94" cy="-32" r="2.5"/>
+    </g>
+  </g>
+
+  <!-- Right Bowl (Serving 2) -->
+  <g filter="url(#sh03)" transform="translate(820,445)">
+    <circle cx="0" cy="0" r="192" fill="#F8F4EC" stroke="#E0D8C9" stroke-width="4"/>
+    <circle cx="0" cy="0" r="164" fill="url(#soup03)"/>
+    <path d="M-76 12 Q-42 -68 38 -48 Q90 -12 52 56 Q2 96 -52 52 Q-82 14 -24 -16 Q16 -32 30 6" fill="none" stroke="#DFB442" stroke-width="6.5" stroke-linecap="round" opacity="0.85"/>
+    <path d="M-8 -4 Q-30 -44 10 -56 Q34 -26 -8 -4 Z" fill="#3B7A41"/>
+    <path d="M8 -2 Q44 -20 52 18 Q18 32 8 -2 Z" fill="#468B4C"/>
+    <g fill="#231D1A" opacity="0.7">
+      <circle cx="-62" cy="-38" r="2.5"/><circle cx="64" cy="48" r="2.5"/><circle cx="24" cy="-76" r="2"/>
+      <circle cx="-38" cy="68" r="2.5"/><circle cx="88" cy="-16" r="2"/>
+    </g>
+  </g>
+
+  <!-- Spoons -->
+  <g fill="#C6C9C4" stroke="#A6ABA5" stroke-width="1.5" filter="url(#sh03)">
+    <path d="M210 735 L330 695 L336 708 L216 748 Z"/>
+    <ellipse cx="352" cy="692" rx="28" ry="18" transform="rotate(-18 352 692)"/>
+    <path d="M980 685 L868 648 L864 660 L976 697 Z"/>
+    <ellipse cx="848" cy="645" rx="26" ry="17" transform="rotate(18 848 645)"/>
+  </g>
+
+  <!-- Title & Callouts -->
+  <rect x="44" y="38" width="520" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#E0D8C9"/>
+  <text x="68" y="76" class="t" font-size="26" font-weight="700" fill="#232A26">意式烤番茄罗勒浓汤（无淡奶油版）</text>
+  <text x="68" y="106" class="t" font-size="14" fill="#5A655E">2 人份两碗 · 砖红浓郁色泽来自慢烤番茄与胡萝卜焦糖化</text>
+
+  <g class="t" font-size="13" fill="#232A26">
+    <line x1="406" y1="422" x2="466" y2="218" stroke="#3D6B4C" stroke-width="1.5"/>
+    <rect x="424" y="170" width="232" height="46" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CFDED3"/>
+    <text x="440" y="198">鲜罗勒叶出锅再放，保绿提香</text>
+
+    <line x1="875" y1="400" x2="965" y2="242" stroke="#B08926" stroke-width="1.5"/>
+    <rect x="822" y="194" width="290" height="46" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5DAC0"/>
+    <text x="838" y="222">特级初榨橄榄油点缀，不加淡奶油</text>
+  </g>
+
+  <rect x="44" y="828" width="1112" height="40" rx="10" fill="#232A26" fill-opacity="0.82"/>
+  <text x="600" y="853" text-anchor="middle" class="t" font-size="13" fill="#FAF8F4">原创矢量案例示意图 · 仅作色泽、质地与两人份装碗参考，非实拍照片</text>
+</svg>

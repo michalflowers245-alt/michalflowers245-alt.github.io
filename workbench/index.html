@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f4ef"><meta name="referrer" content="no-referrer">
+<title>工作台总入口 · 张熙</title><link rel="stylesheet" href="./style.css"><script type="module" src="./portal.js"></script>
+</head><body>
+<header><div class="brand"><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>工作台总入口</div><span id="connection">张熙　/　WORKSPACE</span></header>
+<main>
+<section class="top"><div><small>INDEX　/　13</small><h1>我的工作台</h1><p id="lead">正在读取入口…</p></div>
+<div class="tools"><button id="private">连接我的设备 ↗</button><button id="status" hidden>检查连接</button></div></section>
+<aside id="setup" hidden><h2>连接已授权的设备</h2>
+<p>在 Mac 上开启本人的工作台同步服务。手机或电脑打开 Tailscale，使用与 Mac 相同的账号。把 Mac 上显示的专用网址填在这里，只需设置一次。</p>
+<form><input type="url" aria-label="专用网址" id="endpoint" placeholder="https://主机.网络.ts.net:8440/" autocomplete="off" required><button>进入工作台</button></form>
+<p id="note" role="status">此处只记住入口地址。浏览、录入和保存均在专用连接中进行。</p>
+<button id="clear" type="button">忘记地址</button> <button id="dismiss">关闭</button></aside>
+<nav id="nav" aria-label="项目分类"></nav><section class="items" id="grid"></section><p id="empty" hidden>点击项目旁的星号，把它放进常用。</p>
+<noscript>请启用 JavaScript 后重新打开工作台。</noscript>
+</main><footer>张熙　/　工作台<span id="hint"></span></footer>
+</body></html>

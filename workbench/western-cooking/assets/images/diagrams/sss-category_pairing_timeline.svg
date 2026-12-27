@@ -1,0 +1,153 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 740" width="1200" height="740" role="img" aria-label="两人份健康西餐35分钟并行出餐时间轴与搭配矩阵">
+  <defs>
+    <style>
+      .title { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 28px; font-weight: 700; fill: #232A26; }
+      .subtitle { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 14px; fill: #5A655E; }
+      .sec { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 17px; font-weight: 700; fill: #232A26; }
+      .label { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 600; fill: #232A26; }
+      .small { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #4A544E; }
+      .bar-txt { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 600; fill: #FFFFFF; }
+      .axis { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 12px; font-weight: 600; fill: #5A655E; }
+      .foot { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #6C7670; }
+    </style>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="740" fill="#FAF8F4" rx="16"/>
+  <rect x="24" y="24" width="1152" height="692" fill="#FFFFFF" stroke="#E3DFD5" stroke-width="1.5" rx="14"/>
+
+  <!-- Header -->
+  <text x="56" y="72" class="title">两人份 35 分钟并行出餐时间轴与搭配矩阵</text>
+  <text x="56" y="98" class="subtitle">示例组合：地中海红扁豆菠菜浓汤（灶台） + 蒜香柠檬脆烤西兰花（烤箱） + 按摩羽衣甘蓝沙拉（冷拌）</text>
+  <line x1="56" y1="116" x2="1144" y2="116" stroke="#E8E4DA" stroke-width="1.5"/>
+
+  <!-- Section 1: Gantt Timeline -->
+  <text x="56" y="142" class="sec">一、灶台 + 烤箱 + 冷拌并行节奏（按 0 → 35 分钟推进，避免菜凉）</text>
+
+  <!-- Time grid -->
+  <g transform="translate(260,180)">
+    <line x1="0" y1="0" x2="860" y2="0" stroke="#D5D0C5" stroke-width="1.5"/>
+    <!-- 0, 5, 10, 15, 20, 25, 30, 35 min (860 / 35 = 24.57 px/min) -->
+    <g>
+      <line x1="0" y1="0" x2="0" y2="215" stroke="#ECE9E0" stroke-dasharray="4,4"/>
+      <text x="0" y="-8" text-anchor="middle" class="axis">0'</text>
+      <line x1="123" y1="0" x2="123" y2="215" stroke="#ECE9E0" stroke-dasharray="4,4"/>
+      <text x="123" y="-8" text-anchor="middle" class="axis">5'</text>
+      <line x1="246" y1="0" x2="246" y2="215" stroke="#ECE9E0" stroke-dasharray="4,4"/>
+      <text x="246" y="-8" text-anchor="middle" class="axis">10'</text>
+      <line x1="369" y1="0" x2="369" y2="215" stroke="#ECE9E0" stroke-dasharray="4,4"/>
+      <text x="369" y="-8" text-anchor="middle" class="axis">15'</text>
+      <line x1="491" y1="0" x2="491" y2="215" stroke="#ECE9E0" stroke-dasharray="4,4"/>
+      <text x="491" y="-8" text-anchor="middle" class="axis">20'</text>
+      <line x1="614" y1="0" x2="614" y2="215" stroke="#ECE9E0" stroke-dasharray="4,4"/>
+      <text x="614" y="-8" text-anchor="middle" class="axis">25'</text>
+      <line x1="737" y1="0" x2="737" y2="215" stroke="#ECE9E0" stroke-dasharray="4,4"/>
+      <text x="737" y="-8" text-anchor="middle" class="axis">30'</text>
+      <line x1="860" y1="0" x2="860" y2="215" stroke="#C8553D" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="860" y="-8" text-anchor="middle" class="axis" fill="#C8553D">35' 上桌</text>
+    </g>
+
+    <!-- Row 1: Oven / Broccoli -->
+    <rect x="0" y="18" width="246" height="34" rx="8" fill="#E6EAE2"/>
+    <text x="123" y="39" text-anchor="middle" class="small">烤箱预热 220°C</text>
+    <rect x="246" y="18" width="123" height="34" rx="8" fill="#6E8F78"/>
+    <text x="307" y="39" text-anchor="middle" class="bar-txt">洗切控干拌油</text>
+    <rect x="369" y="18" width="442" height="34" rx="8" fill="#3D6B4C"/>
+    <text x="590" y="39" text-anchor="middle" class="bar-txt">220°C 烤 18'（27'翻面）</text>
+    <rect x="811" y="18" width="49" height="34" rx="8" fill="#D99B26"/>
+    <text x="835" y="39" text-anchor="middle" class="bar-txt">挤柠檬</text>
+
+    <!-- Row 2: Stovetop / Red Lentil Soup -->
+    <rect x="0" y="70" width="123" height="34" rx="8" fill="#E9B8AC"/>
+    <text x="61" y="91" text-anchor="middle" class="small">淘豆切配</text>
+    <rect x="123" y="70" width="123" height="34" rx="8" fill="#C8553D"/>
+    <text x="184" y="91" text-anchor="middle" class="bar-txt">炒香香料</text>
+    <rect x="246" y="70" width="442" height="34" rx="8" fill="#B24732"/>
+    <text x="467" y="91" text-anchor="middle" class="bar-txt">小火炖煮 18–20 分钟（加盖留缝）</text>
+    <rect x="688" y="70" width="123" height="34" rx="8" fill="#D97B48"/>
+    <text x="749" y="91" text-anchor="middle" class="bar-txt">放菠菜煮软</text>
+    <rect x="811" y="70" width="49" height="34" rx="8" fill="#D99B26"/>
+    <text x="835" y="91" text-anchor="middle" class="bar-txt">调味</text>
+
+    <!-- Row 3: Cold / Kale Salad -->
+    <rect x="0" y="122" width="123" height="34" rx="8" fill="#F2E4C6"/>
+    <text x="61" y="143" text-anchor="middle" class="small">焙核桃 3'</text>
+    <rect x="369" y="122" width="172" height="34" rx="8" fill="#5E7B8C"/>
+    <text x="455" y="143" text-anchor="middle" class="bar-txt">调汁+按摩叶菜</text>
+    <rect x="541" y="122" width="147" height="34" rx="8" fill="#E8EEF2"/>
+    <text x="614" y="143" text-anchor="middle" class="small">静置软化入味</text>
+    <rect x="737" y="122" width="123" height="34" rx="8" fill="#466577"/>
+    <text x="798" y="143" text-anchor="middle" class="bar-txt">切苹果牛油果合拌</text>
+
+    <!-- Row 4: Table & Reset -->
+    <rect x="688" y="174" width="123" height="30" rx="8" fill="#EDEBE5"/>
+    <text x="749" y="193" text-anchor="middle" class="small">备餐碗/勺/温盘</text>
+    <rect x="811" y="174" width="49" height="30" rx="8" fill="#232A26"/>
+    <text x="835" y="193" text-anchor="middle" class="bar-txt">开吃</text>
+  </g>
+
+  <!-- Row Labels -->
+  <text x="56" y="218" class="label">烤箱线 · 脆烤西兰花</text>
+  <text x="56" y="234" class="small">中上层单层铺开不重叠</text>
+  <text x="56" y="270" class="label">灶台线 · 红扁豆菠菜汤</text>
+  <text x="56" y="286" class="small">煮汤期间双手彻底解放</text>
+  <text x="56" y="322" class="label">冷拌线 · 羽衣甘蓝沙拉</text>
+  <text x="56" y="338" class="small">苹果与牛油果临上桌切</text>
+  <text x="56" y="370" class="label">餐具准备 · 收尾同步</text>
+
+  <line x1="56" y1="410" x2="1144" y2="410" stroke="#E8E4DA" stroke-width="1.5"/>
+
+  <!-- Section 2: Pairing Matrix -->
+  <text x="56" y="444" class="sec">二、4 套两人餐均衡搭配方案（参考哈佛健康餐盘比例思路）</text>
+
+  <!-- Card 1 -->
+  <rect x="56" y="468" width="256" height="190" rx="12" fill="#F5F8F5" stroke="#CFDED3" stroke-width="1.5"/>
+  <rect x="56" y="468" width="256" height="34" rx="12" fill="#3D6B4C"/>
+  <rect x="56" y="486" width="256" height="16" fill="#3D6B4C"/>
+  <text x="72" y="490" class="bar-txt">方案 A · 工作日快手暖餐</text>
+  <text x="72" y="526" class="label">汤：红扁豆菠菜浓汤</text>
+  <text x="72" y="550" class="label">配菜：蒜香柠檬脆烤西兰花</text>
+  <text x="72" y="574" class="label">补充：全麦面包 2 片（自备）</text>
+  <line x1="72" y1="590" x2="296" y2="590" stroke="#DCE5DE"/>
+  <text x="72" y="614" class="small">灶台 + 烤箱并行 · 约 35 分钟</text>
+  <text x="72" y="636" class="small">植物蛋白与蔬菜纤维兼顾</text>
+
+  <!-- Card 2 -->
+  <rect x="332" y="468" width="256" height="190" rx="12" fill="#FDF7F5" stroke="#EDD3CB" stroke-width="1.5"/>
+  <rect x="332" y="468" width="256" height="34" rx="12" fill="#C8553D"/>
+  <rect x="332" y="486" width="256" height="16" fill="#C8553D"/>
+  <text x="348" y="490" class="bar-txt">方案 B · 周末悠闲地中海餐</text>
+  <text x="348" y="526" class="label">汤：意式烤番茄罗勒浓汤</text>
+  <text x="348" y="550" class="label">沙拉：鹰嘴豆藜麦沙拉</text>
+  <text x="348" y="574" class="label">补充：温热全谷酸面包（可选）</text>
+  <line x1="348" y1="590" x2="572" y2="590" stroke="#F0DDD7"/>
+  <text x="348" y="614" class="small">烤箱 + 冷拌并行 · 约 50 分钟</text>
+  <text x="348" y="636" class="small">色泽明亮，酸甜与爽脆互补</text>
+
+  <!-- Card 3 -->
+  <rect x="608" y="468" width="256" height="190" rx="12" fill="#FCF9F0" stroke="#EAE0C5" stroke-width="1.5"/>
+  <rect x="608" y="468" width="256" height="34" rx="12" fill="#C98A1C"/>
+  <rect x="608" y="486" width="256" height="16" fill="#C98A1C"/>
+  <text x="624" y="490" class="bar-txt">方案 C · 无烤箱极简晚餐</text>
+  <text x="624" y="526" class="label">配菜：百里香嫩煎口蘑芦笋</text>
+  <text x="624" y="550" class="label">沙拉：羽衣甘蓝苹果核桃沙拉</text>
+  <text x="624" y="574" class="label">主食：搭配煎鸡胸/嫩煎鱼（主菜）</text>
+  <line x1="624" y1="590" x2="848" y2="590" stroke="#EFE6CE"/>
+  <text x="624" y="614" class="small">纯平底锅 + 手工拌 · 约 25 分钟</text>
+  <text x="624" y="636" class="small">租房单口灶也能轻松完成</text>
+
+  <!-- Card 4 -->
+  <rect x="884" y="468" width="260" height="190" rx="12" fill="#F4F7F9" stroke="#CEDAE2" stroke-width="1.5"/>
+  <rect x="884" y="468" width="260" height="34" rx="12" fill="#4E6D82"/>
+  <rect x="884" y="486" width="260" height="16" fill="#4E6D82"/>
+  <text x="900" y="490" class="bar-txt">方案 D · 轻盈备餐拼盘</text>
+  <text x="900" y="526" class="label">主食配菜：烤红薯角+希腊酸奶</text>
+  <text x="900" y="550" class="label">沙拉：地中海鹰嘴豆藜麦沙拉</text>
+  <text x="900" y="574" class="label">配菜：蒜香柠檬脆烤西兰花</text>
+  <line x1="900" y1="590" x2="1128" y2="590" stroke="#DAE3E9"/>
+  <text x="900" y="614" class="small">同盘/双层烤箱 · 约 40 分钟</text>
+  <text x="900" y="636" class="small">适合多做一份作次日午餐带饭</text>
+
+  <!-- Footer -->
+  <text x="56" y="692" class="foot">原创矢量教学示意图 · 仅作家庭两人餐动线与搭配参考，具体时长随切配熟练度、炉灶功率与食材厚度略有差异。</text>
+</svg>

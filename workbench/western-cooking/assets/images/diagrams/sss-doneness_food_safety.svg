@@ -1,0 +1,120 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="熟度判断速查与USDA食品安全温度储存尺">
+  <defs>
+    <style>
+      .title { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 28px; font-weight: 700; fill: #232A26; }
+      .subtitle { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 14px; fill: #5A655E; }
+      .sec { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 17px; font-weight: 700; fill: #232A26; }
+      .label { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 13.5px; font-weight: 700; fill: #232A26; }
+      .small { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 12px; fill: #4A544E; }
+      .white { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 12.5px; font-weight: 700; fill: #FFFFFF; }
+      .temp { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #232A26; }
+      .foot { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #6C7670; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAF8F4" rx="16"/>
+  <rect x="24" y="24" width="1152" height="672" fill="#FFFFFF" stroke="#E3DFD5" stroke-width="1.5" rx="14"/>
+
+  <text x="56" y="72" class="title">熟度判断速查卡 与 USDA 家庭食品安全温度储存尺</text>
+  <text x="56" y="98" class="subtitle">不靠“大概好了”猜测：用看/戳/尝判断火候，用温度与时间守住冷藏与复热安全线</text>
+  <line x1="56" y1="116" x2="1144" y2="116" stroke="#E8E4DA" stroke-width="1.5"/>
+
+  <!-- Section 1: Doneness Checks Grid -->
+  <text x="56" y="152" class="sec">一、7 道菜“恰到好处”的感官熟度判断速查</text>
+
+  <!-- Table Header -->
+  <rect x="56" y="168" width="1088" height="34" rx="8" fill="#232A26"/>
+  <text x="76" y="190" class="white">类别 / 菜品</text>
+  <text x="310" y="190" class="white">看颜色与外观</text>
+  <text x="570" y="190" class="white">摸/戳质地</text>
+  <text x="860" y="190" class="white">避坑提醒（何时算过火）</text>
+
+  <!-- Rows -->
+  <rect x="56" y="206" width="1088" height="36" fill="#F8F9F7"/>
+  <text x="76" y="229" class="label">藜麦（鹰嘴豆沙拉）</text>
+  <text x="310" y="229" class="small">粒粒半透明，外圈冒出白色小胚芽圈</text>
+  <text x="570" y="229" class="small">弹牙不硬芯，锅底水分吸干</text>
+  <text x="860" y="229" class="small">煮成糊粥说明水太多或忘记开盖散气</text>
+
+  <rect x="56" y="242" width="1088" height="36" fill="#FFFFFF"/>
+  <text x="76" y="265" class="label">羽衣甘蓝（按摩沙拉）</text>
+  <text x="310" y="265" class="small">深绿转亮翠绿，体积塌下约 1/3</text>
+  <text x="570" y="265" class="small">柔韧有光泽，撕咬不扎嘴</text>
+  <text x="860" y="265" class="small">盐放太多会迅速软蔫出水</text>
+
+  <rect x="56" y="278" width="1088" height="36" fill="#F8F9F7"/>
+  <text x="76" y="301" class="label">烤番茄罗勒浓汤</text>
+  <text x="310" y="301" class="small">番茄塌陷起泡、边缘微焦深红</text>
+  <text x="570" y="301" class="small">胡萝卜与带皮大蒜能轻松按烂</text>
+  <text x="860" y="301" class="small">大蒜裸烤发黑会发苦，务必带皮烤</text>
+
+  <rect x="56" y="314" width="1088" height="36" fill="#FFFFFF"/>
+  <text x="76" y="337" class="label">红扁豆菠菜浓汤</text>
+  <text x="310" y="337" class="small">红扁豆融化成温暖橙黄色浓糊</text>
+  <text x="570" y="337" class="small">胡萝卜丁软绵，菠菜刚塌仍翠绿</text>
+  <text x="860" y="337" class="small">菠菜煮超过 5 分钟会发暗黄</text>
+
+  <rect x="56" y="350" width="1088" height="36" fill="#F8F9F7"/>
+  <text x="76" y="373" class="label">脆烤西兰花</text>
+  <text x="310" y="373" class="small">花蕾边缘棕褐微焦、主体鲜绿</text>
+  <text x="570" y="373" class="small">粗茎叉子一戳即入但仍有微脆感</text>
+  <text x="860" y="373" class="small">整朵发黑冒烟说明烤温偏高或烤太久</text>
+
+  <rect x="56" y="386" width="1088" height="36" fill="#FFFFFF"/>
+  <text x="76" y="409" class="label">烤红薯角</text>
+  <text x="310" y="409" class="small">贴盘底面呈金棕焦糖斑点</text>
+  <text x="570" y="409" class="small">外微脆、最厚处筷子轻松穿透</text>
+  <text x="860" y="409" class="small">芯硬外焦说明切太厚或烤箱温度过高</text>
+
+  <rect x="56" y="422" width="1088" height="36" fill="#F8F9F7"/>
+  <text x="76" y="445" class="label">嫩煎口蘑芦笋</text>
+  <text x="310" y="445" class="small">口蘑双面金棕干爽、芦笋亮绿</text>
+  <text x="570" y="445" class="small">芦笋脆嫩不生硬，口蘑弹韧</text>
+  <text x="860" y="445" class="small">芦笋发软拉丝说明下锅太早/太久</text>
+
+  <line x1="56" y1="478" x2="1144" y2="478" stroke="#E8E4DA" stroke-width="1.5"/>
+
+  <!-- Section 2: USDA Temperature Safety Bar -->
+  <text x="56" y="512" class="sec">二、USDA FSIS 家庭剩菜冷却、冷藏与复热安全温度尺</text>
+
+  <!-- Temperature Scale Bar -->
+  <g transform="translate(80,536)">
+    <!-- Cold safe zone 0-4C -->
+    <rect x="0" y="20" width="190" height="44" rx="8" fill="#4E7E9C"/>
+    <text x="95" y="47" text-anchor="middle" class="white">冷藏安全区 ≤ 4°C</text>
+
+    <!-- Danger Zone 4-60C -->
+    <rect x="196" y="20" width="440" height="44" rx="8" fill="#C8553D"/>
+    <text x="416" y="47" text-anchor="middle" class="white">⚠ 细菌繁殖危险温度带：4°C – 60°C（40°F – 140°F）</text>
+
+    <!-- Hot holding 60-74C -->
+    <rect x="642" y="20" width="180" height="44" rx="8" fill="#D99B26"/>
+    <text x="732" y="47" text-anchor="middle" class="white">热保温 ≥ 60°C</text>
+
+    <!-- Reheat safe >=74C -->
+    <rect x="828" y="20" width="212" height="44" rx="8" fill="#3D6B4C"/>
+    <text x="934" y="47" text-anchor="middle" class="white">彻底复热 ≥ 74°C (165°F)</text>
+
+    <!-- Tick labels -->
+    <text x="0" y="10" class="temp">0°C</text>
+    <text x="193" y="10" text-anchor="middle" class="temp">4°C (40°F)</text>
+    <text x="639" y="10" text-anchor="middle" class="temp">60°C (140°F)</text>
+    <text x="825" y="10" text-anchor="middle" class="temp">74°C (165°F)</text>
+    <text x="1040" y="10" text-anchor="end" class="temp">100°C</text>
+  </g>
+
+  <!-- 3 Rules underneath -->
+  <rect x="80" y="616" width="330" height="52" rx="8" fill="#FDF6F4" stroke="#EBCBC3"/>
+  <text x="96" y="638" class="label" fill="#9E3B28">2 小时原则（高温天 1 小时）</text>
+  <text x="96" y="657" class="small">常温放置别超过 2 小时；热汤分装浅盒加速散热再入冷藏</text>
+
+  <rect x="435" y="616" width="330" height="52" rx="8" fill="#F4F7F9" stroke="#CEDAE2"/>
+  <text x="451" y="638" class="label" fill="#325970">冷藏 3–4 天上限</text>
+  <text x="451" y="657" class="small">熟汤/熟藜麦/烤蔬菜密封冷藏 3–4 天；牛油果沙拉现做现吃</text>
+
+  <rect x="790" y="616" width="330" height="52" rx="8" fill="#F4F8F4" stroke="#C5DCC8"/>
+  <text x="806" y="638" class="label" fill="#2A5438">复热与交叉污染防护</text>
+  <text x="806" y="657" class="small">汤类复热至滚沸冒泡；蔬果与生肉分砧板刀具并彻底洗手</text>
+
+  <text x="56" y="688" class="foot">原创矢量教学示意图 · 温度与保存上限依据美国农业部 USDA FSIS《Leftovers and Food Safety》公开指南整理（仅限常规家庭冷藏 ≤4°C 条件）。</text>
+</svg>

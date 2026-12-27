@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="香煎柠檬蒜香鸡胸配锅底清汁 原创教学插画示意图（非实拍照片）">
+  <defs>
+    <radialGradient id="bg1" cx="48%" cy="42%" r="72%">
+      <stop offset="0%" stop-color="#FBF7F0"/>
+      <stop offset="68%" stop-color="#ECE3D5"/>
+      <stop offset="100%" stop-color="#DDD0BC"/>
+    </radialGradient>
+    <radialGradient id="plateRim1" cx="46%" cy="44%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="82%" stop-color="#F5EFE5"/>
+      <stop offset="100%" stop-color="#E2D7C5"/>
+    </radialGradient>
+    <radialGradient id="sauce1" cx="52%" cy="50%" r="54%">
+      <stop offset="0%" stop-color="#E3AF54" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#C9842E" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#B06B1C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crust1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D98B45"/>
+      <stop offset="45%" stop-color="#C06B2E"/>
+      <stop offset="100%" stop-color="#8F481B"/>
+    </linearGradient>
+    <linearGradient id="meat1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#EFE5D5"/>
+    </linearGradient>
+    <filter id="softShadow1" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#3A2D1E" flood-opacity="0.16"/>
+    </filter>
+    <filter id="itemShadow1" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#3B2B1A" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <!-- Linen tabletop background -->
+  <rect width="1200" height="800" fill="url(#bg1)"/>
+  <!-- Subtle linen weave lines -->
+  <g stroke="#C8B9A2" stroke-opacity="0.2" stroke-width="1">
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="280" x2="1200" y2="280"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="0" y1="690" x2="1200" y2="690"/>
+  </g>
+
+  <!-- Folded olive napkin left edge -->
+  <g transform="rotate(-14 140 500)">
+    <rect x="-40" y="210" width="235" height="620" rx="18" fill="#5D7569" fill-opacity="0.88" filter="url(#softShadow1)"/>
+    <line x1="158" y1="210" x2="158" y2="830" stroke="#E8EDE9" stroke-opacity="0.35" stroke-width="3" stroke-dasharray="10 8"/>
+  </g>
+
+  <!-- Minimal ceramic plate -->
+  <g filter="url(#softShadow1)">
+    <circle cx="610" cy="405" r="302" fill="url(#plateRim1)" stroke="#D8CBB8" stroke-width="3"/>
+    <circle cx="610" cy="405" r="244" fill="#FCF9F4" stroke="#EBE2D4" stroke-width="2"/>
+  </g>
+
+  <!-- Glossy lemon garlic pan sauce pool -->
+  <ellipse cx="565" cy="458" rx="205" ry="122" transform="rotate(-10 565 458)" fill="url(#sauce1)"/>
+  <ellipse cx="532" cy="472" rx="125" ry="68" transform="rotate(-14 532 472)" fill="#EAB964" fill-opacity="0.36"/>
+  <!-- Garlic bits & herbs in sauce -->
+  <g fill="#6B3C18" fill-opacity="0.62">
+    <circle cx="482" cy="510" r="3.5"/><circle cx="520" cy="526" r="2.8"/>
+    <circle cx="605" cy="502" r="3.2"/><circle cx="655" cy="472" r="2.6"/>
+    <circle cx="448" cy="475" r="2.5"/><circle cx="568" cy="540" r="3.0"/>
+  </g>
+
+  <!-- Roasted broccolini stems & florets (right nutrition zone) -->
+  <g filter="url(#itemShadow1)">
+    <g transform="rotate(24 780 340)">
+      <path d="M 745 455 Q 758 370 762 290" stroke="#4D7E52" stroke-width="14" stroke-linecap="round" fill="none"/>
+      <path d="M 762 290 Q 755 258 776 238" stroke="#3E6B42" stroke-width="11" stroke-linecap="round" fill="none"/>
+      <circle cx="755" cy="260" r="22" fill="#2F5E36"/>
+      <circle cx="780" cy="242" r="24" fill="#3B7242"/>
+      <circle cx="802" cy="264" r="19" fill="#2B5531"/>
+      <circle cx="772" cy="276" r="16" fill="#467F4B"/>
+      <ellipse cx="752" cy="390" rx="5" ry="9" fill="#2A1D12" fill-opacity="0.45"/>
+    </g>
+    <g transform="rotate(42 825 390)">
+      <path d="M 768 475 Q 790 398 796 322" stroke="#538859" stroke-width="13" stroke-linecap="round" fill="none"/>
+      <circle cx="785" cy="296" r="20" fill="#2F5E36"/>
+      <circle cx="808" cy="282" r="21" fill="#3F7846"/>
+      <circle cx="822" cy="306" r="17" fill="#2E5834"/>
+      <circle cx="792" cy="316" r="14" fill="#4D8A52"/>
+    </g>
+    <g transform="rotate(10 735 310)">
+      <path d="M 720 430 Q 730 355 724 275" stroke="#447349" stroke-width="13" stroke-linecap="round" fill="none"/>
+      <circle cx="712" cy="252" r="21" fill="#2D5A33"/>
+      <circle cx="734" cy="238" r="22" fill="#3C7443"/>
+      <circle cx="748" cy="262" r="18" fill="#2A532F"/>
+    </g>
+  </g>
+
+  <!-- Sliced pan-seared chicken breast showing golden crust + juicy white interior -->
+  <g filter="url(#itemShadow1)" transform="rotate(-14 505 405)">
+    <!-- Slice 1 (back) -->
+    <g transform="translate(0, -102)">
+      <path d="M 385 400 C 405 348, 565 342, 608 386 C 618 416, 560 445, 420 438 C 388 432, 376 418, 385 400 Z" fill="url(#crust1)"/>
+      <path d="M 392 406 C 430 422, 540 422, 600 398 C 594 426, 530 440, 418 434 Z" fill="url(#meat1)"/>
+    </g>
+    <!-- Slice 2 -->
+    <g transform="translate(-8, -56)">
+      <path d="M 366 402 C 392 346, 576 340, 624 388 C 632 422, 574 452, 410 444 C 372 436, 358 422, 366 402 Z" fill="url(#crust1)"/>
+      <path d="M 374 409 C 420 430, 558 428, 616 400 C 609 434, 535 449, 405 440 Z" fill="url(#meat1)"/>
+      <path d="M 418 370 Q 490 356 560 374" stroke="#F0BD7A" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round" fill="none"/>
+    </g>
+    <!-- Slice 3 -->
+    <g transform="translate(-16, -6)">
+      <path d="M 358 405 C 386 348, 586 342, 636 392 C 644 426, 584 456, 406 448 C 366 440, 350 424, 358 405 Z" fill="url(#crust1)"/>
+      <path d="M 367 412 C 422 435, 566 432, 626 402 C 620 438, 542 454, 402 444 Z" fill="url(#meat1)"/>
+      <!-- Juicy grain highlights -->
+      <path d="M 415 430 Q 495 438 565 422" stroke="#FFFFFF" stroke-opacity="0.72" stroke-width="3" fill="none"/>
+    </g>
+    <!-- Slice 4 -->
+    <g transform="translate(-24, 46)">
+      <path d="M 366 406 C 398 352, 578 346, 626 392 C 632 426, 572 454, 412 446 C 376 438, 358 424, 366 406 Z" fill="url(#crust1)"/>
+      <path d="M 376 413 C 424 434, 558 432, 616 403 C 608 436, 534 450, 408 442 Z" fill="url(#meat1)"/>
+      <path d="M 412 374 Q 492 362 560 378" stroke="#7A3812" stroke-opacity="0.4" stroke-width="4" stroke-linecap="round" fill="none"/>
+    </g>
+    <!-- Slice 5 (front tip) -->
+    <g transform="translate(-32, 96)">
+      <path d="M 388 404 C 416 356, 554 352, 594 392 C 602 422, 548 446, 424 438 C 392 432, 380 418, 388 404 Z" fill="url(#crust1)"/>
+      <path d="M 397 410 C 436 426, 540 426, 586 402 C 578 430, 524 442, 420 434 Z" fill="url(#meat1)"/>
+    </g>
+    <!-- Black pepper flecks -->
+    <g fill="#2A1F18" fill-opacity="0.72">
+      <circle cx="445" cy="340" r="2.2"/><circle cx="515" cy="336" r="2.4"/><circle cx="558" cy="378" r="2"/>
+      <circle cx="428" cy="390" r="2"/><circle cx="496" cy="442" r="2.5"/><circle cx="534" cy="488" r="2.1"/>
+      <circle cx="458" cy="494" r="2.3"/><circle cx="484" cy="394" r="1.9"/>
+    </g>
+  </g>
+
+  <!-- Fresh lemon slices -->
+  <g filter="url(#itemShadow1)" transform="translate(658, 535)">
+    <circle cx="0" cy="0" r="56" fill="#E6B933"/>
+    <circle cx="0" cy="0" r="47" fill="#FFF7DA"/>
+    <g fill="#F4D35E">
+      <path d="M 0 -5 L 14 -40 A 42 42 0 0 1 36 -20 Z"/>
+      <path d="M 4 0 L 40 -10 A 42 42 0 0 1 38 18 Z"/>
+      <path d="M 2 4 L 30 28 A 42 42 0 0 1 6 42 Z"/>
+      <path d="M -3 4 L -6 41 A 42 42 0 0 1 -32 25 Z"/>
+      <path d="M -5 0 L -38 14 A 42 42 0 0 1 -38 -14 Z"/>
+      <path d="M -3 -4 L -32 -25 A 42 42 0 0 1 -6 -41 Z"/>
+    </g>
+    <circle cx="0" cy="0" r="5" fill="#FFF7DA"/>
+  </g>
+  <g filter="url(#itemShadow1)" transform="translate(728, 492) scale(0.84)">
+    <circle cx="0" cy="0" r="54" fill="#E0B02C"/>
+    <circle cx="0" cy="0" r="45" fill="#FFF8DE"/>
+    <g fill="#F2CE54">
+      <path d="M 0 -5 L 14 -38 A 40 40 0 0 1 34 -18 Z"/>
+      <path d="M 4 0 L 38 -8 A 40 40 0 0 1 36 16 Z"/>
+      <path d="M 2 4 L 28 26 A 40 40 0 0 1 6 40 Z"/>
+      <path d="M -3 4 L -6 39 A 40 40 0 0 1 -30 24 Z"/>
+      <path d="M -5 0 L -36 12 A 40 40 0 0 1 -36 -12 Z"/>
+      <path d="M -3 -4 L -30 -24 A 40 40 0 0 1 -6 -39 Z"/>
+    </g>
+  </g>
+
+  <!-- Thyme sprigs -->
+  <g stroke="#4E5B3A" stroke-width="2.6" stroke-linecap="round" fill="none">
+    <path d="M 465 245 Q 520 268 585 318"/>
+    <path d="M 605 568 Q 668 545 718 522"/>
+  </g>
+  <g fill="#5C7144">
+    <ellipse cx="485" cy="248" rx="7" ry="4" transform="rotate(-25 485 248)"/>
+    <ellipse cx="512" cy="268" rx="7" ry="4" transform="rotate(30 512 268)"/>
+    <ellipse cx="536" cy="276" rx="7" ry="4" transform="rotate(-20 536 276)"/>
+    <ellipse cx="558" cy="298" rx="7" ry="4" transform="rotate(35 558 298)"/>
+    <ellipse cx="628" cy="555" rx="7" ry="4" transform="rotate(-35 628 555)"/>
+    <ellipse cx="658" cy="552" rx="7" ry="4" transform="rotate(25 658 552)"/>
+    <ellipse cx="688" cy="534" rx="7" ry="4" transform="rotate(-28 688 534)"/>
+  </g>
+
+  <!-- Subtle fork on right side -->
+  <g filter="url(#softShadow1)" transform="rotate(8 1030 430)">
+    <rect x="1012" y="210" width="18" height="390" rx="9" fill="#CBC8C1"/>
+    <rect x="994" y="135" width="54" height="90" rx="18" fill="#D4D1CA"/>
+    <rect x="1003" y="110" width="6" height="82" rx="3" fill="#D4D1CA"/>
+    <rect x="1015" y="108" width="6" height="84" rx="3" fill="#D4D1CA"/>
+    <rect x="1027" y="108" width="6" height="84" rx="3" fill="#D4D1CA"/>
+    <rect x="1039" y="110" width="6" height="82" rx="3" fill="#D4D1CA"/>
+    <line x1="1018" y1="245" x2="1018" y2="575" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="2.5"/>
+  </g>
+
+  <!-- Dish subtitle badge inside margin -->
+  <g transform="translate(36, 738)">
+    <rect width="346" height="36" rx="18" fill="#1D1B18" fill-opacity="0.72"/>
+    <text x="18" y="23" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#FFFDF8">原创教学插画示意图 · 非实拍照片</text>
+  </g>
+</svg>

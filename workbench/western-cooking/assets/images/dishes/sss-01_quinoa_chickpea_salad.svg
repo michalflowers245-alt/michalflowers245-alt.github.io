@@ -1,0 +1,162 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="地中海鹰嘴豆藜麦沙拉原创矢量案例示意图">
+  <defs>
+    <radialGradient id="bg01" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FBF9F4"/>
+      <stop offset="100%" stop-color="#EDE6D8"/>
+    </radialGradient>
+    <radialGradient id="bowl01" cx="45%" cy="38%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="85%" stop-color="#F3EFE8"/>
+      <stop offset="100%" stop-color="#DFD9CE"/>
+    </radialGradient>
+    <filter id="sh01" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#5B4F3E" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+
+  <!-- Tabletop -->
+  <rect width="1200" height="900" fill="url(#bg01)"/>
+  <path d="M0 640 L1200 610 L1200 900 L0 900 Z" fill="#E6DEC8" opacity="0.5"/>
+  <!-- Linen napkin -->
+  <path d="M60 180 L280 140 L330 760 L100 810 Z" fill="#E3DDD0" opacity="0.9"/>
+  <path d="M72 185 L270 150 L318 750 L110 798 Z" fill="none" stroke="#CFC7B6" stroke-width="2" stroke-dasharray="6,6"/>
+
+  <!-- Bowl -->
+  <g filter="url(#sh01)">
+    <ellipse cx="600" cy="450" rx="310" ry="270" fill="url(#bowl01)" stroke="#DDD6C9" stroke-width="3"/>
+    <ellipse cx="600" cy="450" rx="276" ry="236" fill="#F7F4EC"/>
+  </g>
+
+  <!-- Quinoa base -->
+  <ellipse cx="600" cy="450" rx="262" ry="222" fill="#E9DEC1"/>
+  <g fill="#D5C295" opacity="0.9">
+    <circle cx="480" cy="360" r="8"/><circle cx="515" cy="335" r="7"/><circle cx="558" cy="322" r="8"/>
+    <circle cx="622" cy="312" r="7"/><circle cx="688" cy="332" r="8"/><circle cx="725" cy="366" r="7"/>
+    <circle cx="430" cy="435" r="8"/><circle cx="458" cy="472" r="7"/><circle cx="496" cy="512" r="8"/>
+    <circle cx="566" cy="548" r="8"/><circle cx="634" cy="562" r="7"/><circle cx="712" cy="532" r="8"/>
+    <circle cx="762" cy="478" r="7"/><circle cx="775" cy="422" r="8"/><circle cx="600" cy="442" r="8"/>
+    <circle cx="534" cy="410" r="7"/><circle cx="662" cy="402" r="8"/><circle cx="652" cy="488" r="7"/>
+    <circle cx="560" cy="478" r="8"/><circle cx="604" cy="368" r="7"/><circle cx="478" cy="405" r="7"/>
+    <circle cx="720" cy="430" r="8"/><circle cx="520" cy="560" r="7"/><circle cx="680" cy="565" r="7"/>
+  </g>
+  <g fill="#FAF4E4">
+    <circle cx="494" cy="378" r="5"/><circle cx="585" cy="342" r="5"/><circle cx="645" cy="356" r="5"/>
+    <circle cx="705" cy="400" r="5"/><circle cx="512" cy="456" r="5"/><circle cx="618" cy="498" r="5"/>
+    <circle cx="700" cy="492" r="5"/><circle cx="468" cy="516" r="5"/><circle cx="580" cy="585" r="5"/>
+  </g>
+
+  <!-- Chickpeas -->
+  <g stroke="#B8873D" stroke-width="1.5">
+    <ellipse cx="520" cy="382" rx="19" ry="16" fill="#E3B96A" transform="rotate(15 520 382)"/>
+    <ellipse cx="645" cy="344" rx="18" ry="15" fill="#DDA955" transform="rotate(-12 645 344)"/>
+    <ellipse cx="728" cy="446" rx="19" ry="16" fill="#E3B96A" transform="rotate(24 728 446)"/>
+    <ellipse cx="472" cy="490" rx="18" ry="16" fill="#D9A34E" transform="rotate(-20 472 490)"/>
+    <ellipse cx="618" cy="534" rx="19" ry="16" fill="#E3B96A" transform="rotate(10 618 534)"/>
+    <ellipse cx="578" cy="430" rx="18" ry="15" fill="#DFB05F" transform="rotate(-8 578 430)"/>
+    <ellipse cx="684" cy="496" rx="18" ry="15" fill="#DDA955" transform="rotate(18 684 496)"/>
+    <ellipse cx="458" cy="396" rx="18" ry="15" fill="#E3B96A" transform="rotate(5 458 396)"/>
+  </g>
+
+  <!-- Cucumber dices -->
+  <g>
+    <rect x="498" y="422" width="32" height="28" rx="6" fill="#77B05E" stroke="#3E6E32" stroke-width="2" transform="rotate(14 514 436)"/>
+    <rect x="646" y="388" width="30" height="26" rx="6" fill="#82B967" stroke="#3E6E32" stroke-width="2" transform="rotate(-16 661 401)"/>
+    <rect x="536" y="514" width="32" height="28" rx="6" fill="#77B05E" stroke="#3E6E32" stroke-width="2" transform="rotate(28 552 528)"/>
+    <rect x="698" y="366" width="28" height="26" rx="5" fill="#8AC270" stroke="#3E6E32" stroke-width="2" transform="rotate(-8 712 379)"/>
+    <rect x="412" y="458" width="28" height="26" rx="5" fill="#77B05E" stroke="#3E6E32" stroke-width="2" transform="rotate(20 426 471)"/>
+  </g>
+
+  <!-- Bell pepper dices (red & yellow) -->
+  <g>
+    <rect x="562" y="352" width="26" height="22" rx="5" fill="#D94F3D" transform="rotate(-12 575 363)"/>
+    <rect x="678" y="438" width="28" height="22" rx="5" fill="#E6B333" transform="rotate(22 692 449)"/>
+    <rect x="462" y="446" width="24" height="22" rx="5" fill="#E6B333" transform="rotate(-28 474 457)"/>
+    <rect x="628" y="468" width="26" height="22" rx="5" fill="#D94F3D" transform="rotate(15 641 479)"/>
+    <rect x="546" y="566" width="26" height="22" rx="5" fill="#E6B333" transform="rotate(-10 559 577)"/>
+  </g>
+
+  <!-- Cherry tomato halves -->
+  <g>
+    <ellipse cx="602" cy="396" rx="28" ry="24" fill="#C94132"/>
+    <ellipse cx="602" cy="396" rx="20" ry="17" fill="#E46552"/>
+    <ellipse cx="528" cy="482" rx="26" ry="22" fill="#C94132" transform="rotate(18 528 482)"/>
+    <ellipse cx="528" cy="482" rx="18" ry="15" fill="#E46552" transform="rotate(18 528 482)"/>
+    <ellipse cx="742" cy="496" rx="25" ry="21" fill="#C94132" transform="rotate(-20 742 496)"/>
+    <ellipse cx="742" cy="496" rx="17" ry="14" fill="#E46552" transform="rotate(-20 742 496)"/>
+    <ellipse cx="652" cy="542" rx="24" ry="20" fill="#C94132" transform="rotate(10 652 542)"/>
+    <ellipse cx="652" cy="542" rx="16" ry="13" fill="#E46552" transform="rotate(10 652 542)"/>
+  </g>
+
+  <!-- Kalamata olives -->
+  <g fill="#3E323D">
+    <ellipse cx="546" cy="340" rx="14" ry="9" transform="rotate(30 546 340)"/>
+    <ellipse cx="660" cy="456" rx="14" ry="9" transform="rotate(-25 660 456)"/>
+    <ellipse cx="486" cy="548" rx="14" ry="9" transform="rotate(12 486 548)"/>
+    <ellipse cx="722" cy="398" rx="14" ry="9" transform="rotate(42 722 398)"/>
+  </g>
+
+  <!-- Red onion bits -->
+  <g fill="#9E5278" opacity="0.88">
+    <path d="M582 478 Q592 466 604 476 Q592 484 582 478 Z"/>
+    <path d="M684 340 Q696 328 706 340 Q694 348 684 340 Z"/>
+    <path d="M436 420 Q448 408 458 420 Q446 428 436 420 Z"/>
+  </g>
+
+  <!-- Feta crumbles -->
+  <g fill="#FFFFFF" stroke="#E4E0D8" stroke-width="1">
+    <polygon points="560,418 576,412 580,428 564,432"/>
+    <polygon points="642,418 656,414 660,428 644,432"/>
+    <polygon points="502,522 518,518 520,532 504,536"/>
+    <polygon points="694,518 708,512 712,526 696,530"/>
+  </g>
+
+  <!-- Fresh parsley leaves -->
+  <g fill="#2F6B3D">
+    <path d="M610 330 Q624 316 632 332 Q620 342 610 330 Z"/>
+    <path d="M500 398 Q484 388 492 374 Q508 380 500 398 Z"/>
+    <path d="M618 450 Q636 438 642 456 Q626 464 618 450 Z"/>
+    <path d="M570 536 Q556 522 572 514 Q584 526 570 536 Z"/>
+    <path d="M746 430 Q762 418 766 436 Q752 444 746 430 Z"/>
+  </g>
+
+  <!-- Half lemon beside bowl -->
+  <g transform="translate(970,565) rotate(-14)" filter="url(#sh01)">
+    <circle cx="0" cy="0" r="68" fill="#F0C73E"/>
+    <circle cx="0" cy="0" r="60" fill="#FBF8E9"/>
+    <path d="M0 0 L0 -54 A54 54 0 0 1 46 -27 Z" fill="#F5D959"/>
+    <path d="M0 0 L50 -20 A54 54 0 0 1 50 20 Z" fill="#F5D959"/>
+    <path d="M0 0 L46 27 A54 54 0 0 1 0 54 Z" fill="#F5D959"/>
+    <path d="M0 0 L-6 54 A54 54 0 0 1 -46 27 Z" fill="#F5D959"/>
+    <path d="M0 0 L-50 20 A54 54 0 0 1 -50 -20 Z" fill="#F5D959"/>
+    <path d="M0 0 L-46 -27 A54 54 0 0 1 -6 -54 Z" fill="#F5D959"/>
+  </g>
+
+  <!-- Header & Honest Disclosure -->
+  <rect x="44" y="38" width="490" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.88" stroke="#E0D9CC"/>
+  <text x="68" y="76" class="t" font-size="26" font-weight="700" fill="#232A26">地中海鹰嘴豆藜麦沙拉（2 人份）</text>
+  <text x="68" y="106" class="t" font-size="14" fill="#5A655E">煮熟弹牙藜麦 + 鹰嘴豆 + 脆蔬 + 柠檬蒜香油醋汁</text>
+
+  <!-- Key callouts -->
+  <g class="t" font-size="13" fill="#232A26">
+    <line x1="744" y1="398" x2="904" y2="338" stroke="#3D6B4C" stroke-width="1.5"/>
+    <circle cx="744" cy="398" r="4" fill="#3D6B4C"/>
+    <rect x="904" y="316" width="212" height="44" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CFDED3"/>
+    <text x="920" y="343">黄瓜/彩椒切 8–10mm 小丁</text>
+
+    <line x1="652" y1="542" x2="880" y2="690" stroke="#C8553D" stroke-width="1.5"/>
+    <circle cx="652" cy="542" r="4" fill="#C8553D"/>
+    <rect x="850" y="676" width="248" height="44" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#EBCBC3"/>
+    <text x="866" y="703">小番茄对半切，藜麦摊凉再拌</text>
+
+    <line x1="468" y1="382" x2="310" y2="270" stroke="#8C6E2E" stroke-width="1.5"/>
+    <circle cx="468" cy="382" r="4" fill="#8C6E2E"/>
+    <rect x="86" y="246" width="224" height="44" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E5DAC0"/>
+    <text x="102" y="273">鹰嘴豆彻底沥干，菲达奶酪可选</text>
+  </g>
+
+  <rect x="44" y="828" width="1112" height="40" rx="10" fill="#232A26" fill-opacity="0.82"/>
+  <text x="600" y="853" text-anchor="middle" class="t" font-size="13" fill="#FAF8F4">原创矢量案例示意图 · 仅作食材组成、切配比例与摆盘参考，非实拍照片</text>
+</svg>

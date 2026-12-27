@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #2C2420; }
+      .sub { font-size: 15px; fill: #6B5B50; }
+      .h2 { font-size: 18px; font-weight: 700; fill: #2C2420; }
+      .body { font-size: 13px; fill: #3E332C; }
+      .small { font-size: 12px; fill: #6B5B50; }
+      .note { font-size: 12px; fill: #7D6E63; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="#FAF7F2"/>
+  <rect width="1200" height="8" fill="#4A6B4D"/>
+
+  <text x="48" y="52" class="font title">03 菠菜蘑菇羊乳酪平底锅烘蛋 · 控水流程与双路线收顶示意</text>
+  <text x="48" y="79" class="font sub">两人份（20cm / 8 英寸平底锅）· 备料 10 分钟 / 烹调 15 分钟 · 中心安全温度 ≥71°C（160°F）</text>
+
+  <!-- Left: Skillet Top View & Moisture Control -->
+  <rect x="48" y="104" width="520" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="74" y="142" class="font h2">20cm 平底锅俯视与双人切角分配</text>
+
+  <!-- Pan handle + body -->
+  <rect x="434" y="294" width="110" height="22" rx="10" fill="#3B3532"/>
+  <circle cx="526" cy="305" r="5" fill="#FAF7F2"/>
+  <circle cx="308" cy="305" r="134" fill="#3B3532"/>
+  <circle cx="308" cy="305" r="118" fill="#F2CC6B" stroke="#D99F3B" stroke-width="6"/>
+  <!-- Wedge lines (4 quarters = 2 per person) -->
+  <line x1="190" y1="305" x2="426" y2="305" stroke="#B68027" stroke-width="2" stroke-dasharray="6,5"/>
+  <line x1="308" y1="187" x2="308" y2="423" stroke="#B68027" stroke-width="2" stroke-dasharray="6,5"/>
+
+  <!-- Spinach blobs -->
+  <path d="M235 250 Q255 232 272 252 Q262 270 235 250 Z" fill="#3B633F"/>
+  <path d="M332 238 Q352 225 366 248 Q350 264 332 238 Z" fill="#3B633F"/>
+  <path d="M236 355 Q258 340 272 365 Q248 378 236 355 Z" fill="#3B633F"/>
+  <path d="M342 350 Q364 336 378 362 Q358 374 342 350 Z" fill="#3B633F"/>
+  <!-- Mushroom slices -->
+  <path d="M280 232 C280 218 304 218 304 232 L296 232 L296 242 L288 242 L288 232 Z" fill="#9E7B63"/>
+  <path d="M218 320 C218 306 242 306 242 320 L234 320 L234 330 L226 330 L226 320 Z" fill="#9E7B63"/>
+  <path d="M358 294 C358 280 382 280 382 294 L374 294 L374 304 L366 304 L366 294 Z" fill="#9E7B63"/>
+  <path d="M300 374 C300 360 324 360 324 374 L316 374 L316 384 L308 384 L308 374 Z" fill="#9E7B63"/>
+  <!-- Feta crumbles -->
+  <rect x="262" y="274" width="14" height="12" rx="3" fill="#FFFFFF" stroke="#E0DBD2" transform="rotate(14 262 274)"/>
+  <rect x="330" y="268" width="16" height="12" rx="3" fill="#FFFFFF" stroke="#E0DBD2" transform="rotate(-10 330 268)"/>
+  <rect x="280" y="330" width="15" height="11" rx="3" fill="#FFFFFF" stroke="#E0DBD2" transform="rotate(-18 280 330)"/>
+  <rect x="348" y="328" width="13" height="11" rx="3" fill="#FFFFFF" stroke="#E0DBD2" transform="rotate(20 348 328)"/>
+  <!-- Labels -->
+  <text x="250" y="210" text-anchor="middle" class="font small" font-weight="700" fill="#5A3F13">1 人份 = 2 块</text>
+  <text x="364" y="402" text-anchor="middle" class="font small" font-weight="700" fill="#5A3F13">1 人份 = 2 块</text>
+
+  <!-- Moisture Warning -->
+  <rect x="74" y="466" width="468" height="180" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <text x="94" y="494" class="font body" font-weight="700" fill="#365138">不翻车第一原则：蔬菜「先脱水再倒蛋液」</text>
+  <text x="94" y="522" class="font body">1. 蘑菇切片入锅后，前 2–3 分钟先别频繁翻动</text>
+  <text x="112" y="542" class="font small">逼出水分并让表面微焦，鲜味集中且不出汤。</text>
+  <text x="94" y="568" class="font body">2. 嫩菠菜炒至塌软，若锅底明显积水须倾倒/挤干</text>
+  <text x="112" y="588" class="font small">否则烘蛋底部水汪汪、蛋体松散塌陷。</text>
+  <text x="94" y="614" class="font body">3. 羊乳酪 Feta 自带咸度，蛋液里少放盐</text>
+  <text x="112" y="634" class="font small">双人 4 枚蛋共放约 1–1.5g 盐即可。</text>
+
+  <!-- Right: Dual Finishing Routes -->
+  <rect x="592" y="104" width="560" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="618" y="142" class="font h2">双路线收口方案（有无烤箱都能做）</text>
+
+  <!-- Common Base -->
+  <rect x="618" y="164" width="508" height="72" rx="12" fill="#FFF8F0" stroke="#E8D3BA" stroke-width="1.5"/>
+  <text x="638" y="191" class="font body" font-weight="700" fill="#9E4222">共同前置：倒入 4 枚打散蛋液 + 撒羊乳酪，中小火 3–4 分钟</text>
+  <text x="638" y="216" class="font small">视觉信号：锅边约 1.5–2cm 宽度凝固并略微脱离锅壁，中心仍呈微晃动软糊状。</text>
+
+  <text x="742" y="262" text-anchor="middle" class="font h2" fill="#C85A32">↓</text>
+  <text x="1002" y="262" text-anchor="middle" class="font h2" fill="#4A6B4D">↓</text>
+
+  <!-- Route A: Oven -->
+  <rect x="618" y="274" width="246" height="220" rx="12" fill="#FAF6F2" stroke="#D9C5B2" stroke-width="1.5"/>
+  <rect x="618" y="274" width="246" height="36" rx="12" fill="#C85A32"/>
+  <rect x="618" y="294" width="246" height="16" fill="#C85A32"/>
+  <text x="741" y="298" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">路线 A：有烤箱（耐热锅）</text>
+  <text x="636" y="336" class="font body" font-weight="700">1. 确认整锅可入烤箱</text>
+  <text x="636" y="356" class="font small">铸铁锅或全金属柄不粘锅</text>
+  <text x="636" y="384" class="font body" font-weight="700">2. 200°C 烤 5–7 分钟</text>
+  <text x="636" y="404" class="font small">或炙烤 Broil 2–3 分钟</text>
+  <text x="636" y="432" class="font body" font-weight="700">3. 戴厚隔热手套出炉</text>
+  <text x="636" y="452" class="font small">锅柄极烫，出炉静置 3 分钟</text>
+  <text x="636" y="476" class="font small" fill="#9E4222">优点：顶部膨起微金黄最像餐厅</text>
+
+  <!-- Route B: Stovetop Only -->
+  <rect x="880" y="274" width="246" height="220" rx="12" fill="#F5F8F5" stroke="#C7D6C7" stroke-width="1.5"/>
+  <rect x="880" y="274" width="246" height="36" rx="12" fill="#4A6B4D"/>
+  <rect x="880" y="294" width="246" height="16" fill="#4A6B4D"/>
+  <text x="1003" y="298" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">路线 B：无烤箱（纯灶台）</text>
+  <text x="898" y="336" class="font body" font-weight="700">1. 转至灶台最小火</text>
+  <text x="898" y="356" class="font small">火苗几乎贴底，防止底部焦黑</text>
+  <text x="898" y="384" class="font body" font-weight="700">2. 盖严锅盖焖 6–8 分钟</text>
+  <text x="898" y="404" class="font small">靠蒸汽均匀凝固定型表层</text>
+  <text x="898" y="432" class="font body" font-weight="700">3. 可选盘扣翻面法</text>
+  <text x="898" y="452" class="font small">倒扣至大平盘滑回锅煎 1–2 分钟</text>
+  <text x="898" y="476" class="font small" fill="#365138">优点：不挑锅具，适配普通家用锅</text>
+
+  <!-- Safety Check Bar -->
+  <rect x="618" y="514" width="508" height="132" rx="12" fill="#FDF2F4" stroke="#E2B4C2" stroke-width="1.5"/>
+  <text x="638" y="542" class="font body" font-weight="700" fill="#8E3B56">熟度判据与蛋类食安标准（FoodSafety.gov / USDA）</text>
+  <text x="638" y="570" class="font body">• 温度法：探针插入中心位置达 <tspan font-weight="700" fill="#8E3B56">71°C（160°F）</tspan>。</text>
+  <text x="638" y="594" class="font body">• 工具法：牙签或小刀插入中心拔出后干净、无流动生蛋液。</text>
+  <text x="638" y="618" class="font small">• 储存：室温放置 ≤2 小时；剩余密封 ≤4°C 冷藏 2–3 天，复热至中心 ≥74°C 滚烫食用。</text>
+
+  <line x1="48" y1="698" x2="1152" y2="698" stroke="#E6DDD2" stroke-width="1.5"/>
+  <text x="48" y="724" class="font note">原创教学示意图（非实拍照片） · 双人份健康西餐教学模块 · 来源核对：BBC Good Food / Serious Eats</text>
+  <text x="1152" y="724" text-anchor="end" class="font note">过敏原提示：鸡蛋、牛奶(含羊乳酪)</text>
+</svg>

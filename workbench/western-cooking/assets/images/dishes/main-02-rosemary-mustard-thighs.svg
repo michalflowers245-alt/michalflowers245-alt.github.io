@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="迷迭香蜂蜜芥末烤鸡腿配彩椒与小土豆 原创教学插画示意图（非实拍照片）">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#F6F1E8"/>
+      <stop offset="100%" stop-color="#DDD2C2"/>
+    </radialGradient>
+    <linearGradient id="tray2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3E4145"/>
+      <stop offset="100%" stop-color="#222427"/>
+    </linearGradient>
+    <linearGradient id="paper2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF4E9"/>
+      <stop offset="100%" stop-color="#EAE0CD"/>
+    </linearGradient>
+    <linearGradient id="thigh2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E2A046"/>
+      <stop offset="48%" stop-color="#C46B26"/>
+      <stop offset="100%" stop-color="#8A3E14"/>
+    </linearGradient>
+    <filter id="shadow2" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#231B12" flood-opacity="0.22"/>
+    </filter>
+    <filter id="piece2" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#332010" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg2)"/>
+
+  <!-- Sheet pan tray -->
+  <g filter="url(#shadow2)">
+    <rect x="115" y="102" width="970" height="596" rx="34" fill="url(#tray2)" stroke="#55585D" stroke-width="4"/>
+    <rect x="148" y="132" width="904" height="536" rx="22" fill="#2A2D31"/>
+    <!-- Parchment paper slightly angled -->
+    <path d="M 168 148 L 1028 140 L 1038 648 L 160 656 Z" fill="url(#paper2)" stroke="#D9CCB5" stroke-width="2"/>
+    <!-- Caramelized oil spots on parchment -->
+    <ellipse cx="480" cy="360" rx="180" ry="120" fill="#D59A4B" fill-opacity="0.16"/>
+    <ellipse cx="760" cy="430" rx="160" ry="110" fill="#C97335" fill-opacity="0.14"/>
+  </g>
+
+  <!-- Roasted baby potatoes (bottom-left nutrition zone) -->
+  <g filter="url(#piece2)">
+    <g transform="translate(245, 515) rotate(-18)">
+      <ellipse rx="50" ry="38" fill="#B87E3D"/>
+      <ellipse cx="0" cy="-3" rx="39" ry="27" fill="#F0CF84"/>
+      <ellipse cx="-10" cy="2" rx="16" ry="9" fill="#C98836" fill-opacity="0.45"/>
+    </g>
+    <g transform="translate(345, 558) rotate(22)">
+      <ellipse rx="46" ry="36" fill="#A96E30"/>
+      <ellipse cx="0" cy="-3" rx="36" ry="26" fill="#ECC775"/>
+      <ellipse cx="9" cy="-4" rx="14" ry="8" fill="#B8742B" fill-opacity="0.4"/>
+    </g>
+    <g transform="translate(445, 540) rotate(-32)">
+      <ellipse rx="44" ry="35" fill="#B27434"/>
+      <ellipse cx="0" cy="-2" rx="34" ry="25" fill="#F3D48B"/>
+    </g>
+    <g transform="translate(278, 425) rotate(12)">
+      <ellipse rx="43" ry="33" fill="#A66A2D"/>
+      <ellipse cx="0" cy="-3" rx="33" ry="23" fill="#E8C272"/>
+    </g>
+    <g transform="translate(388, 608) rotate(6)">
+      <ellipse rx="40" ry="28" fill="#B07335"/>
+      <ellipse cx="0" cy="-2" rx="30" ry="20" fill="#F1D083"/>
+    </g>
+    <g transform="translate(520, 588) rotate(-14)">
+      <ellipse rx="42" ry="31" fill="#A4682C"/>
+      <ellipse cx="0" cy="-2" rx="32" ry="22" fill="#ECC676"/>
+    </g>
+  </g>
+
+  <!-- Red & yellow bell peppers + red onion wedges (right side) -->
+  <g filter="url(#piece2)">
+    <!-- Red peppers -->
+    <rect x="735" y="218" width="96" height="58" rx="18" transform="rotate(18 783 247)" fill="#C9412A"/>
+    <rect x="742" y="226" width="76" height="16" rx="8" transform="rotate(18 780 234)" fill="#EA6A4A" fill-opacity="0.5"/>
+    <rect x="822" y="348" width="98" height="56" rx="18" transform="rotate(-24 871 376)" fill="#BD3824"/>
+    <rect x="716" y="458" width="90" height="54" rx="18" transform="rotate(28 761 485)" fill="#D24B32"/>
+    <rect x="862" y="512" width="92" height="52" rx="16" transform="rotate(-12 908 538)" fill="#C43D26"/>
+
+    <!-- Yellow peppers -->
+    <rect x="845" y="225" width="92" height="56" rx="18" transform="rotate(-18 891 253)" fill="#E4A92B"/>
+    <rect x="715" y="318" width="94" height="54" rx="18" transform="rotate(14 762 345)" fill="#ECB63A"/>
+    <rect x="802" y="438" width="88" height="52" rx="18" transform="rotate(-35 846 464)" fill="#DE9F22"/>
+    <rect x="698" y="555" width="86" height="50" rx="16" transform="rotate(12 741 580)" fill="#E9B236"/>
+
+    <!-- Caramelized red onion petals -->
+    <path d="M 935 280 Q 985 305 975 365 Q 945 340 935 280 Z" fill="#8C3D63"/>
+    <path d="M 946 286 Q 978 308 969 354 Q 950 335 946 286 Z" fill="#C4789B"/>
+    <path d="M 655 205 Q 705 215 708 265 Q 674 248 655 205 Z" fill="#7D3256"/>
+    <path d="M 664 212 Q 698 220 698 256 Q 676 244 664 212 Z" fill="#BD7194"/>
+    <path d="M 920 422 Q 975 438 972 496 Q 938 475 920 422 Z" fill="#82345A"/>
+    <path d="M 930 429 Q 966 442 964 484 Q 942 468 930 429 Z" fill="#C1769A"/>
+  </g>
+
+  <!-- Two glazed boneless chicken thighs (hero center-left) -->
+  <g filter="url(#piece2)">
+    <!-- Thigh 1 -->
+    <g transform="translate(485, 305) rotate(-14)">
+      <path d="M -135 -18 C -122 -78, -22 -96, 86 -72 C 138 -58, 152 -2, 128 42 C 102 88, 4 98, -88 76 C -132 62, -148 22, -135 -18 Z" fill="url(#thigh2)"/>
+      <!-- Honey mustard glossy glaze highlight -->
+      <path d="M -82 -38 C -20 -58, 60 -48, 92 -12 C 42 4, -36 12, -88 -12 Z" fill="#F2C867" fill-opacity="0.46"/>
+      <path d="M -72 20 C -12 42, 62 34, 98 6" stroke="#6E2E0D" stroke-opacity="0.48" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <!-- Whole grain mustard seeds -->
+      <g fill="#5B3918" fill-opacity="0.85">
+        <circle cx="-42" cy="-22" r="3.4"/><circle cx="-14" cy="-34" r="3"/><circle cx="18" cy="-16" r="3.5"/>
+        <circle cx="48" cy="-28" r="2.8"/><circle cx="-26" cy="8" r="3.2"/><circle cx="26" cy="18" r="3"/>
+        <circle cx="66" cy="4" r="3.3"/><circle cx="-65" cy="18" r="2.8"/>
+      </g>
+    </g>
+
+    <!-- Thigh 2 -->
+    <g transform="translate(525, 445) rotate(12)">
+      <path d="M -126 -14 C -114 -72, -16 -90, 82 -68 C 132 -54, 146 0, 122 44 C 98 86, 4 96, -82 74 C -124 60, -138 24, -126 -14 Z" fill="url(#thigh2)"/>
+      <path d="M -76 -34 C -18 -52, 54 -44, 84 -10 C 36 8, -32 14, -80 -10 Z" fill="#F2C867" fill-opacity="0.46"/>
+      <path d="M -68 22 C -8 40, 56 32, 92 4" stroke="#6E2E0D" stroke-opacity="0.45" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+      <g fill="#5B3918" fill-opacity="0.85">
+        <circle cx="-38" cy="-18" r="3.2"/><circle cx="-8" cy="-28" r="3.1"/><circle cx="24" cy="-14" r="3.4"/>
+        <circle cx="52" cy="-24" r="2.8"/><circle cx="-18" cy="10" r="3.1"/><circle cx="32" cy="16" r="3.2"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Fresh rosemary sprigs -->
+  <g stroke="#50623B" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M 275 268 Q 345 242 425 225"/>
+    <path d="M 605 385 Q 675 375 745 352"/>
+  </g>
+  <g stroke="#3F5832" stroke-width="4" stroke-linecap="round">
+    <line x1="295" y1="260" x2="282" y2="236"/><line x1="312" y1="254" x2="326" y2="274"/>
+    <line x1="335" y1="246" x2="322" y2="222"/><line x1="358" y1="240" x2="372" y2="262"/>
+    <line x1="382" y1="234" x2="368" y2="210"/><line x1="402" y1="230" x2="416" y2="250"/>
+    <line x1="628" y1="382" x2="616" y2="358"/><line x1="652" y1="378" x2="668" y2="398"/>
+    <line x1="678" y1="372" x2="668" y2="348"/><line x1="704" y1="364" x2="722" y2="382"/>
+  </g>
+
+  <!-- Dish badge -->
+  <g transform="translate(36, 738)">
+    <rect width="346" height="36" rx="18" fill="#1D1B18" fill-opacity="0.72"/>
+    <text x="18" y="23" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#FFFDF8">原创教学插画示意图 · 非实拍照片</text>
+  </g>
+</svg>

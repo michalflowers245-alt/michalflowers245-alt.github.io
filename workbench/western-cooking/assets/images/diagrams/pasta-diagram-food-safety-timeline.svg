@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="熟谷物与意面 2 小时危险温区与安全中心温度刻度">
+  <style>text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; }</style>
+  <rect width="1200" height="680" fill="#FAF7F2"/>
+  <rect x="28" y="24" width="1144" height="632" rx="22" fill="#FFFDF9" stroke="#E5DEC9" stroke-width="2"/>
+
+  <rect x="64" y="52" width="144" height="30" rx="15" fill="#C45735"/>
+  <text x="136" y="72" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">食品安全专题</text>
+  <text x="64" y="118" font-size="30" font-weight="800" fill="#222422">熟谷物与意面：2 小时室温上限 &amp; 安全温度刻度</text>
+  <text x="64" y="146" font-size="14.5" fill="#5D625C">关键风险：蜡样芽胞杆菌（Bacillus cereus）耐热芽胞 —— 已产生的毒素无法靠复热消除，只能靠及时降温预防。</text>
+
+  <!-- Left: Temperature vertical/horizontal bar -->
+  <rect x="64" y="176" width="1072" height="190" rx="16" fill="#F6F1E8" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="90" y="208" font-size="16" font-weight="700" fill="#222422">A. 温度安全区与核心中心温度刻度（°C / °F）</text>
+
+  <!-- Bar segments: 0..100°C mapped to x=100..1080 (9.8px per °C) -->
+  <!-- Safe cold: 0..4°C -->
+  <rect x="100" y="248" width="44" height="38" rx="6" fill="#3B647A"/>
+  <!-- Danger zone: 4..60°C -->
+  <rect x="144" y="248" width="548" height="38" fill="#DC6648"/>
+  <!-- Hot safe / cooking: 60..100°C -->
+  <rect x="692" y="248" width="388" height="38" rx="6" fill="#3F624D"/>
+
+  <text x="418" y="272" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">危险温区 4–60°C（40–140°F）· 细菌快速繁殖 · 室温 ≤ 2 小时</text>
+  <text x="886" y="272" font-size="13.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">安全熟制与复热区（≥ 63°C / ≥ 74°C）</text>
+
+  <!-- Tick markers -->
+  <line x1="144" y1="234" x2="144" y2="300" stroke="#222422" stroke-width="2"/>
+  <text x="144" y="228" font-size="12.5" font-weight="700" fill="#3B647A" text-anchor="middle">4°C (40°F) 冷藏线</text>
+
+  <line x1="692" y1="234" x2="692" y2="300" stroke="#222422" stroke-width="2"/>
+  <text x="692" y="228" font-size="12.5" font-weight="700" fill="#A64023" text-anchor="middle">60°C (140°F)</text>
+
+  <line x1="721" y1="286" x2="721" y2="322" stroke="#2E4C3B" stroke-width="2.5"/>
+  <circle cx="721" cy="286" r="5" fill="#F4C948" stroke="#2E4C3B" stroke-width="1.5"/>
+  <text x="721" y="340" font-size="12.5" font-weight="700" fill="#2E4C3B" text-anchor="middle">63°C (145°F)</text>
+  <text x="721" y="356" font-size="11.5" fill="#5D625C" text-anchor="middle">三文鱼/鱼类菲力</text>
+
+  <line x1="829" y1="286" x2="829" y2="322" stroke="#2E4C3B" stroke-width="2.5"/>
+  <circle cx="829" cy="286" r="5" fill="#F4C948" stroke="#2E4C3B" stroke-width="1.5"/>
+  <text x="829" y="340" font-size="12.5" font-weight="700" fill="#2E4C3B" text-anchor="middle">74°C (165°F)</text>
+  <text x="829" y="356" font-size="11.5" fill="#5D625C" text-anchor="middle">熟剩菜复热 / 禽类</text>
+
+  <line x1="1080" y1="240" x2="1080" y2="294" stroke="#222422" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text x="1080" y="228" font-size="12" fill="#5D625C" text-anchor="middle">100°C 沸水</text>
+
+  <!-- Right/Bottom: 4-step cooling/storage/reheat timeline -->
+  <rect x="64" y="384" width="1072" height="190" rx="16" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="90" y="416" font-size="16" font-weight="700" fill="#222422">B. 熟谷物与意面剩食处理 4 步流程</text>
+
+  <!-- Card 1 -->
+  <rect x="90" y="434" width="236" height="122" rx="12" fill="#FFF5F1" stroke="#E5BFB0" stroke-width="1.4"/>
+  <text x="110" y="462" font-size="14.5" font-weight="700" fill="#A64023">1. 离火计时 ≤ 2 小时</text>
+  <text x="110" y="488" font-size="12.5" fill="#4A4E49">• 室温 &gt; 32°C 时缩至 ≤ 1 h</text>
+  <text x="110" y="510" font-size="12.5" fill="#4A4E49">• 隔夜放灶台/锅里的直接丢</text>
+  <text x="110" y="532" font-size="12.5" fill="#4A4E49">• 不要靠闻味判断毒素</text>
+
+  <!-- Card 2 -->
+  <rect x="352" y="434" width="236" height="122" rx="12" fill="#F0F5F8" stroke="#BDD0DB" stroke-width="1.4"/>
+  <text x="372" y="462" font-size="14.5" font-weight="700" fill="#2B556B">2. 浅盘摊凉（&lt; 5 cm）</text>
+  <text x="372" y="488" font-size="12.5" fill="#4A4E49">• 禁整口烫锅直接塞冰箱</text>
+  <text x="372" y="510" font-size="12.5" fill="#4A4E49">• 摊入浅保鲜盒加速散热</text>
+  <text x="372" y="532" font-size="12.5" fill="#4A4E49">• 鲜菜与酱汁建议分开装</text>
+
+  <!-- Card 3 -->
+  <rect x="614" y="434" width="236" height="122" rx="12" fill="#F2F6F0" stroke="#B9CCB8" stroke-width="1.4"/>
+  <text x="634" y="462" font-size="14.5" font-weight="700" fill="#2E4C3B">3. ≤ 4°C 冷藏及时吃完</text>
+  <text x="634" y="488" font-size="12.5" fill="#4A4E49">• USDA 剩菜上限：3–4 天</text>
+  <text x="634" y="510" font-size="12.5" fill="#4A4E49">• 英国 NHS 更严：24 h 内</text>
+  <text x="634" y="532" font-size="12.5" fill="#4A4E49">• 含鱼类菜尽量 1–2 天吃完</text>
+
+  <!-- Card 4 -->
+  <rect x="876" y="434" width="236" height="122" rx="12" fill="#FFF8E8" stroke="#E0C88F" stroke-width="1.4"/>
+  <text x="896" y="462" font-size="14.5" font-weight="700" fill="#8C6018">4. 复热 ≥ 74°C · 仅 1 次</text>
+  <text x="896" y="488" font-size="12.5" fill="#4A4E49">• 加 1–2 勺水盖盖防发干</text>
+  <text x="896" y="510" font-size="12.5" fill="#4A4E49">• 微波中途翻搅消除冷点</text>
+  <text x="896" y="532" font-size="12.5" fill="#4A4E49">• 勿反复热—冷—再热</text>
+
+  <!-- Footer -->
+  <line x1="64" y1="596" x2="1132" y2="596" stroke="#E6DEC8" stroke-width="1.2"/>
+  <text x="64" y="624" font-size="12.5" fill="#696D67">依据：USDA FSIS · FoodSafety.gov · GOV.UK Home Food Fact Checker ｜ 生鱼/生肉需与即食蔬菜分砧板刀具防交叉污染</text>
+  <rect x="876" y="604" width="256" height="34" rx="17" fill="#222422"/>
+  <text x="1004" y="626" font-size="13" font-weight="700" fill="#FAF7F2" text-anchor="middle">原创教学示意图 · 非实拍照片</text>
+</svg>

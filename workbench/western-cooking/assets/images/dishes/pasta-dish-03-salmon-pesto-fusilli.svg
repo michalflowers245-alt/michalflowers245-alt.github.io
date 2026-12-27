@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="香煎三文鱼青酱时蔬全麦螺旋面 原创教学示意图">
+  <style>
+    text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; }
+    .badge { font-size: 13px; font-weight: 600; }
+    .small-muted { font-size: 12.5px; fill: #585D57; }
+    .section-title { font-size: 15px; font-weight: 700; fill: #2E4C3B; }
+  </style>
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#FAF7F2"/>
+  <rect x="28" y="24" width="1144" height="672" rx="22" fill="#FFFDF9" stroke="#E5DEC9" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="64" y="54" width="116" height="30" rx="15" fill="#3F624D"/>
+  <text x="122" y="74" class="badge" fill="#FFFFFF" text-anchor="middle">菜谱 03 · 2人份</text>
+  <rect x="192" y="54" width="118" height="30" rx="15" fill="#F2EDE3" stroke="#D9D0C1" stroke-width="1"/>
+  <text x="251" y="74" class="badge" fill="#4B504A" text-anchor="middle">约 22 分钟</text>
+  <rect x="322" y="54" width="104" height="30" rx="15" fill="#F2EDE3" stroke="#D9D0C1" stroke-width="1"/>
+  <text x="374" y="74" class="badge" fill="#4B504A" text-anchor="middle">入门进阶</text>
+
+  <text x="64" y="122" font-size="31" font-weight="800" fill="#222422">香煎三文鱼青酱时蔬全麦螺旋面</text>
+  <text x="64" y="150" font-size="15" fill="#5D625C">平底锅免烤箱轻盈版｜鱼肉 63°C 嫩熟不柴</text>
+  <rect x="926" y="56" width="206" height="32" rx="8" fill="#FFF4E5" stroke="#DFC08E" stroke-width="1"/>
+  <text x="1029" y="77" font-size="12.5" font-weight="600" fill="#8C6018" text-anchor="middle">估算 560–650 kcal/人 · 蛋白 31–36 g</text>
+
+  <!-- Left panel: Overhead plate schematic -->
+  <rect x="64" y="178" width="440" height="414" rx="18" fill="#F6F1E8" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="88" y="208" class="section-title">俯视餐盘结构示意（1/4 全谷物 + 蔬菜 + 蛋白）</text>
+  
+      <ellipse cx="265" cy="404" rx="176" ry="166" fill="#E6DFD3" opacity="0.55"/>
+      <circle cx="265" cy="388" r="168" fill="#FFFFFF" stroke="#D9D0C1" stroke-width="2.5"/>
+      <circle cx="265" cy="388" r="142" fill="#FBF8F2" stroke="#E8E1D5" stroke-width="1.5"/>
+    
+          <!-- Pesto green tint base -->
+          <circle cx="265" cy="388" r="118" fill="#CFE0C8" opacity="0.55"/>
+          <!-- Fusilli pesto spirals -->
+          <g fill="none" stroke-linecap="round">
+            <path d="M168,412 Q186,386 204,404 T240,398" stroke="#6E9456" stroke-width="11"/>
+            <path d="M168,412 Q186,386 204,404 T240,398" stroke="#BFA05F" stroke-width="4"/>
+            <path d="M208,452 Q232,424 256,442 T296,436" stroke="#6E9456" stroke-width="11"/>
+            <path d="M208,452 Q232,424 256,442 T296,436" stroke="#BFA05F" stroke-width="4"/>
+            <path d="M280,350 Q306,332 324,354 T348,376" stroke="#6E9456" stroke-width="11"/>
+            <path d="M280,350 Q306,332 324,354 T348,376" stroke="#BFA05F" stroke-width="4"/>
+            <path d="M174,354 Q198,328 220,342 T258,328" stroke="#6E9456" stroke-width="11"/>
+            <path d="M174,354 Q198,328 220,342 T258,328" stroke="#BFA05F" stroke-width="4"/>
+          </g>
+          <!-- Flaked seared salmon pieces -->
+          <g>
+            <g transform="translate(262,386) rotate(-14)">
+              <rect x="-46" y="-26" width="92" height="52" rx="14" fill="#EB8B6E" stroke="#C15F44" stroke-width="2"/>
+              <path d="M-32,-20 C-18,-4 -14,12 -22,22 M-8,-22 C4,-6 8,10 -2,22 M16,-20 C28,-6 30,8 22,22" fill="none" stroke="#F8D2C5" stroke-width="3" opacity="0.85"/>
+            </g>
+            <g transform="translate(216,422) rotate(18)">
+              <rect x="-26" y="-14" width="52" height="28" rx="9" fill="#E57F61" stroke="#C15F44" stroke-width="1.5"/>
+              <path d="M-10,-12 C-4,-2 -2,6 -8,12 M10,-12 C16,-2 18,6 12,12" fill="none" stroke="#F8D2C5" stroke-width="2.2" opacity="0.85"/>
+            </g>
+          </g>
+          <!-- Broccoli florets -->
+          <g fill="#3E6E46" stroke="#294E30" stroke-width="1.3">
+            <rect x="302" y="422" width="12" height="18" rx="4" fill="#7BAA6A"/>
+            <circle cx="300" cy="414" r="11"/><circle cx="315" cy="412" r="12"/><circle cx="308" cy="402" r="10"/>
+            <rect x="198" y="302" width="12" height="16" rx="4" fill="#7BAA6A"/>
+            <circle cx="196" cy="296" r="10"/><circle cx="211" cy="294" r="11"/><circle cx="204" cy="285" r="9"/>
+          </g>
+          <!-- Cherry tomato halves -->
+          <g>
+            <circle cx="326" cy="340" r="13" fill="#CE4B33"/><circle cx="326" cy="340" r="8.5" fill="#F08A6C"/>
+            <circle cx="256" cy="466" r="13" fill="#CE4B33"/><circle cx="256" cy="466" r="8.5" fill="#F08A6C"/>
+          </g>
+          <!-- 63°C badge inside plate corner -->
+          <rect x="108" y="514" width="128" height="28" rx="14" fill="#FFF3EE" stroke="#C45735" stroke-width="1.2"/>
+          <text x="172" y="533" font-size="12.5" font-weight="600" fill="#A64023" text-anchor="middle">鱼肉中心 ≥ 63°C</text>
+        
+  <text x="284" y="574" font-size="12" fill="#6F746D" text-anchor="middle">结构示意仅供参考，不代表实拍外观或精准体积</text>
+
+  <!-- Right panel: Heat & timing timeline -->
+  <text x="548" y="168" class="section-title" style="display:none">火候时间轴</text>
+  
+          <rect x="548" y="178" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="178" width="8" height="64" rx="4" fill="#3F624D"/>
+          <circle cx="584" cy="210" r="15" fill="#3F624D"/>
+          <text x="584" y="215" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+          <text x="614" y="204" font-size="15.5" font-weight="700" fill="#222422">全麦螺旋面 + 末尾同锅焯西兰花</text>
+          <text x="1116" y="203" font-size="12.5" font-weight="600" fill="#3F624D" text-anchor="end">中高火沸煮 · 总约 9–10 分钟（最后 2 分钟下西兰花）</text>
+          <text x="614" y="225" class="small-muted"><tspan x="614" dy="0">面条微弹有针尖硬芯，西兰花脆嫩翠绿</tspan></text>
+        
+          <rect x="548" y="254" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="254" width="8" height="64" rx="4" fill="#C98A1C"/>
+          <circle cx="584" cy="286" r="15" fill="#C98A1C"/>
+          <text x="584" y="291" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+          <text x="614" y="280" font-size="15.5" font-weight="700" fill="#222422">香煎三文鱼菲力</text>
+          <text x="1116" y="279" font-size="12.5" font-weight="600" fill="#C98A1C" text-anchor="end">中火（皮朝下先煎压住） · 每面约 3–4 分钟（视厚度）</text>
+          <text x="614" y="301" class="small-muted"><tspan x="614" dy="0">侧看熟透线升至 2/3 再翻面，中心达 63°C</tspan></text>
+        
+          <rect x="548" y="330" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="330" width="8" height="64" rx="4" fill="#C45735"/>
+          <circle cx="584" cy="362" r="15" fill="#C45735"/>
+          <text x="584" y="367" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+          <text x="614" y="356" font-size="15.5" font-weight="700" fill="#222422">余油快炒樱桃番茄</text>
+          <text x="1116" y="355" font-size="12.5" font-weight="600" fill="#C45735" text-anchor="end">中火 · 2 分钟</text>
+          <text x="614" y="377" class="small-muted"><tspan x="614" dy="0">切面微起焦边并稍软化</tspan></text>
+        
+          <rect x="548" y="406" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="406" width="8" height="64" rx="4" fill="#3B647A"/>
+          <circle cx="584" cy="438" r="15" fill="#3B647A"/>
+          <text x="584" y="443" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+          <text x="614" y="432" font-size="15.5" font-weight="700" fill="#222422">关火乳化青酱合拌</text>
+          <text x="1116" y="431" font-size="12.5" font-weight="600" fill="#3B647A" text-anchor="end">关火 / 极小余温 · 1 分钟</text>
+          <text x="614" y="453" class="small-muted"><tspan x="614" dy="0">青酱翠绿不发暗、均匀挂在螺旋槽里</tspan></text>
+        
+
+  <!-- Doneness box -->
+  <rect x="548" y="488" width="584" height="58" rx="12" fill="#F2F6F0" stroke="#B9CCB8" stroke-width="1.3"/>
+  <text x="568" y="513" class="badge"><tspan x="568" dy="0">熟度核心判据：三文鱼熟度（安全优先）：最厚处中心温度 ≥63°C（145°F），肉色完</tspan><tspan x="568" dy="19">全不透明、用叉子轻推可顺纹理成瓣剥落，若仍呈现深橘半透明生芯需回锅盖盖小火补 1 </tspan></text>
+
+  <!-- Allergen box -->
+  <rect x="548" y="556" width="584" height="36" rx="10" fill="#FFF5F1" stroke="#E5BFB0" stroke-width="1.2"/>
+  <text x="568" y="579" font-size="12.5" font-weight="600" fill="#9A3F23">明确过敏原：小麦 / 麸质（全麦螺旋面） / 鱼类（三文鱼）｜可选：树坚果（市售传统罗勒</text>
+
+  <!-- Footer & mandatory original-diagram label -->
+  <line x1="64" y1="622" x2="1132" y2="622" stroke="#E6DEC8" stroke-width="1.2"/>
+  <text x="64" y="652" font-size="12.5" fill="#696D67">参考哈佛《健康餐盘》结构 · 营养区间均为常见食材估算，实际随品牌与调味波动 · 剩食 2 小时内浅盘冷藏，复热 ≥ 74°C</text>
+  <rect x="876" y="632" width="256" height="34" rx="17" fill="#222422"/>
+  <text x="1004" y="654" font-size="13" font-weight="700" fill="#FAF7F2" text-anchor="middle">原创教学示意图 · 非实拍照片</text>
+</svg>

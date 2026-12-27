@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #2C2420; }
+      .sub { font-size: 15px; fill: #6B5B50; }
+      .h2 { font-size: 18px; font-weight: 700; fill: #2C2420; }
+      .body { font-size: 13px; fill: #3E332C; }
+      .small { font-size: 12px; fill: #6B5B50; }
+      .note { font-size: 12px; fill: #7D6E63; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="#FAF7F2"/>
+  <rect width="1200" height="8" fill="#4A6B4D"/>
+
+  <text x="48" y="52" class="font title">02 希腊酸奶奇亚籽隔夜燕麦杯 · 分层配比与冷藏时效示意</text>
+  <text x="48" y="79" class="font sub">两人份（2 个 350ml 密封罐）· 备料 5 分钟 / 免开火 / ≤4°C 冷藏 8–12 小时最佳</text>
+
+  <!-- Left: Dual Jar Ratio Diagram -->
+  <rect x="48" y="104" width="520" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="74" y="142" class="font h2">双人密封罐分层配比（每罐 1 人份）</text>
+
+  <!-- Jar 1 & 2 Illustration -->
+  <g transform="translate(105, 178)">
+    <!-- Jar Outline -->
+    <rect x="30" y="0" width="120" height="22" rx="6" fill="#C9C0B4" stroke="#8C8073" stroke-width="2"/>
+    <rect x="18" y="22" width="144" height="262" rx="22" fill="#F8F5EF" stroke="#8C8073" stroke-width="3"/>
+    <!-- Fresh Topping Layer (Next Morning) -->
+    <rect x="24" y="36" width="132" height="44" rx="10" fill="#EDE4EC" stroke="#D1BDD0" stroke-dasharray="4,3"/>
+    <circle cx="52" cy="58" r="10" fill="#4D5F9C"/>
+    <circle cx="76" cy="54" r="9" fill="#4D5F9C"/>
+    <circle cx="102" cy="59" r="11" fill="#C94B57"/>
+    <circle cx="128" cy="55" r="9" fill="#8C6239"/>
+    <rect x="136" y="48" width="12" height="8" rx="3" fill="#B5835A"/>
+    <!-- Mixed Oat Base -->
+    <rect x="24" y="88" width="132" height="190" rx="14" fill="#EFE8DA"/>
+    <!-- Greek Yogurt swirls -->
+    <path d="M24 134 Q60 120 96 138 Q128 152 156 132 L156 164 Q120 180 86 162 Q52 148 24 166 Z" fill="#FFFFFF" opacity="0.9"/>
+    <!-- Rolled Oat specs -->
+    <ellipse cx="52" cy="196" rx="10" ry="5" fill="#D4BE98" transform="rotate(-15 52 196)"/>
+    <ellipse cx="94" cy="212" rx="11" ry="5" fill="#CBB389" transform="rotate(12 94 212)"/>
+    <ellipse cx="128" cy="192" rx="10" ry="5" fill="#D4BE98" transform="rotate(20 128 192)"/>
+    <ellipse cx="64" cy="244" rx="11" ry="5" fill="#CBB389" transform="rotate(8 64 244)"/>
+    <ellipse cx="114" cy="252" rx="10" ry="5" fill="#D4BE98" transform="rotate(-10 114 252)"/>
+    <!-- Chia Seeds -->
+    <circle cx="44" cy="112" r="2.2" fill="#2C2420"/>
+    <circle cx="72" cy="106" r="2" fill="#2C2420"/>
+    <circle cx="108" cy="114" r="2.3" fill="#2C2420"/>
+    <circle cx="136" cy="108" r="2" fill="#2C2420"/>
+    <circle cx="78" cy="224" r="2.2" fill="#2C2420"/>
+    <circle cx="138" cy="228" r="2.2" fill="#2C2420"/>
+    <circle cx="48" cy="260" r="2" fill="#2C2420"/>
+    <text x="90" y="310" text-anchor="middle" class="font small" font-weight="700">罐装基底（双人×2罐）</text>
+  </g>
+
+  <!-- Ingredient Breakdown Callouts -->
+  <text x="304" y="218" class="font body" font-weight="700" fill="#8E3B56">次日现加（防氧化变软）</text>
+  <text x="304" y="238" class="font small">蓝莓/草莓 120g（双人共）</text>
+  <text x="304" y="256" class="font small">烤核桃/扁桃仁碎 20g</text>
+
+  <line x1="286" y1="302" x2="302" y2="302" stroke="#4A6B4D" stroke-width="1.5"/>
+  <text x="304" y="298" class="font body" font-weight="700" fill="#4A6B4D">双人核心基底总用量</text>
+  <text x="304" y="324" class="font body">• 压片燕麦：90g（约 1 杯）</text>
+  <text x="304" y="348" class="font body">• 奇亚籽：20g（约 2 汤匙）</text>
+  <text x="304" y="372" class="font body">• 无糖希腊酸奶：120g（½ 杯）</text>
+  <text x="304" y="396" class="font body">• 牛奶/无糖植物奶：320ml</text>
+  <text x="304" y="420" class="font small">（因奇亚籽吸水，液体需多配）</text>
+  <text x="304" y="446" class="font body">• 香草精 2.5ml + 肉桂 + 微盐</text>
+  <text x="304" y="470" class="font small" fill="#9E4222">• 枫糖浆/蜂蜜 0–15g（可选控糖）</text>
+
+  <rect x="74" y="514" width="468" height="132" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <text x="94" y="542" class="font body" font-weight="700" fill="#365138">新手关键操作：搅拌后「静置 5 分钟再搅一次」</text>
+  <text x="94" y="568" class="font small">奇亚籽遇液体前几分钟极易抱团沉底形成硬结。</text>
+  <text x="94" y="590" class="font small">第一次充分拌匀后，静置 5 分钟再搅散一次密封入冰箱，</text>
+  <text x="94" y="612" class="font small">次日口感如布丁般均匀顺滑。若晨起偏稠，补 1–2 汤匙牛奶即可。</text>
+  <text x="94" y="634" class="font small" fill="#8E3B56">★ 若加蜂蜜，严禁给 1 岁以下婴儿食用（肉毒杆菌风险）。</text>
+
+  <!-- Right: Oat Type Matrix & Cold Timeline -->
+  <rect x="592" y="104" width="560" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="618" y="142" class="font h2">三种燕麦选型对比（选错直接毁口感）</text>
+
+  <!-- Table Header -->
+  <rect x="618" y="164" width="508" height="36" rx="8" fill="#4A6B4D"/>
+  <text x="640" y="187" class="font body" font-weight="700" fill="#FFFFFF">燕麦种类</text>
+  <text x="800" y="187" class="font body" font-weight="700" fill="#FFFFFF">适配度</text>
+  <text x="904" y="187" class="font body" font-weight="700" fill="#FFFFFF">隔夜冷藏表现</text>
+
+  <!-- Row 1 -->
+  <rect x="618" y="206" width="508" height="66" rx="8" fill="#F2F8F3" stroke="#B7D1B9"/>
+  <text x="640" y="234" class="font body" font-weight="700">传统压片燕麦</text>
+  <text x="640" y="254" class="font small">Rolled / Old-Fashioned</text>
+  <text x="800" y="242" class="font body" font-weight="700" fill="#365138">✓ 强烈推荐</text>
+  <text x="904" y="234" class="font small">吸水性稳，软糯且微带嚼劲</text>
+  <text x="904" y="254" class="font small">隔夜 8–12h 达到最佳口感</text>
+
+  <!-- Row 2 -->
+  <rect x="618" y="280" width="508" height="66" rx="8" fill="#FFF8F0" stroke="#E8D3BA"/>
+  <text x="640" y="308" class="font body" font-weight="700">快熟 / 即食燕麦</text>
+  <text x="640" y="328" class="font small">Quick / Instant Oats</text>
+  <text x="800" y="316" class="font body" font-weight="700" fill="#9E4222">△ 不建议</text>
+  <text x="904" y="308" class="font small">切得过碎，浸泡后易成糊状</text>
+  <text x="904" y="328" class="font small">常带预调味高糖，需查配料表</text>
+
+  <!-- Row 3 -->
+  <rect x="618" y="354" width="508" height="66" rx="8" fill="#FDF2F2" stroke="#E5B7B7"/>
+  <text x="640" y="382" class="font body" font-weight="700">钢切燕麦粒</text>
+  <text x="640" y="402" class="font small">Steel-Cut Oats</text>
+  <text x="800" y="390" class="font body" font-weight="700" fill="#B13A3A">✕ 免煮不适用</text>
+  <text x="904" y="382" class="font small">颗粒紧硬，冷泡一整夜仍夹生</text>
+  <text x="904" y="402" class="font small">必须先加水煮熟再用</text>
+
+  <!-- Timeline -->
+  <text x="618" y="468" class="font h2">冷藏浸泡与食品安全时间轴</text>
+  <line x1="650" y1="528" x2="1090" y2="528" stroke="#D5CBC0" stroke-width="6" stroke-linecap="round"/>
+  <line x1="650" y1="528" x2="880" y2="528" stroke="#4A6B4D" stroke-width="6" stroke-linecap="round"/>
+  <line x1="880" y1="528" x2="1010" y2="528" stroke="#C85A32" stroke-width="6" stroke-linecap="round"/>
+  <line x1="1010" y1="528" x2="1090" y2="528" stroke="#B13A3A" stroke-width="6" stroke-linecap="round"/>
+
+  <circle cx="650" cy="528" r="9" fill="#4A6B4D"/>
+  <text x="650" y="508" text-anchor="middle" class="font small" font-weight="700">0h</text>
+  <text x="650" y="558" text-anchor="middle" class="font small">拌匀密封</text>
+  <text x="650" y="576" text-anchor="middle" class="font small">立刻冷藏</text>
+
+  <circle cx="765" cy="528" r="9" fill="#4A6B4D"/>
+  <text x="765" y="508" text-anchor="middle" class="font small" font-weight="700">4h</text>
+  <text x="765" y="558" text-anchor="middle" class="font small">最低浸泡</text>
+  <text x="765" y="576" text-anchor="middle" class="font small">可食状态</text>
+
+  <circle cx="880" cy="528" r="11" fill="#365138" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="880" y="506" text-anchor="middle" class="font body" font-weight="700" fill="#365138">8–12h ★</text>
+  <text x="880" y="558" text-anchor="middle" class="font small" font-weight="700">风味口感</text>
+  <text x="880" y="576" text-anchor="middle" class="font small" font-weight="700">最佳窗口</text>
+
+  <circle cx="1010" cy="528" r="9" fill="#C85A32"/>
+  <text x="1010" y="508" text-anchor="middle" class="font small" font-weight="700">2–3 天</text>
+  <text x="1010" y="558" text-anchor="middle" class="font small">建议吃完</text>
+  <text x="1010" y="576" text-anchor="middle" class="font small">酸度渐升</text>
+
+  <circle cx="1090" cy="528" r="9" fill="#B13A3A"/>
+  <text x="1090" y="508" text-anchor="middle" class="font small" font-weight="700">&gt;4 天</text>
+  <text x="1090" y="558" text-anchor="middle" class="font small" fill="#B13A3A">弃置勿食</text>
+
+  <!-- Danger zone banner -->
+  <rect x="618" y="600" width="508" height="46" rx="10" fill="#FDF2F2" stroke="#E5B7B7"/>
+  <text x="638" y="628" class="font body" font-weight="700" fill="#B13A3A">室温红线：乳制品燕麦杯脱离冷藏（4–60°C）不得超过 2 小时（夏季高温 ≤1 小时）</text>
+
+  <line x1="48" y1="698" x2="1152" y2="698" stroke="#E6DDD2" stroke-width="1.5"/>
+  <text x="48" y="724" class="font note">原创教学示意图（非实拍照片） · 双人份健康西餐教学模块 · 来源核对：Love &amp; Lemons / BBC Good Food</text>
+  <text x="1152" y="724" text-anchor="end" class="font note">过敏原提示：牛奶、树坚果(可省)、麸质(可选无麸质燕麦)</text>
+</svg>

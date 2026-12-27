@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #2C2420; }
+      .sub { font-size: 15px; fill: #6B5B50; }
+      .h2 { font-size: 18px; font-weight: 700; fill: #2C2420; }
+      .body { font-size: 13px; fill: #3E332C; }
+      .small { font-size: 12px; fill: #6B5B50; }
+      .note { font-size: 12px; fill: #7D6E63; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="#FAF7F2"/>
+  <rect width="1200" height="8" fill="#4A6B4D"/>
+
+  <text x="48" y="52" class="font title">01 牛油果水波蛋全麦酸种吐司 · 结构与水波蛋火候示意</text>
+  <text x="48" y="79" class="font sub">两人份 · 备料 5 分钟 / 烹调 10 分钟 · 关键难点：水波蛋成形不散花与人群熟度分流</text>
+
+  <!-- Left Panel: Layered Toast Cross-Section -->
+  <rect x="48" y="104" width="520" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="74" y="142" class="font h2">单份吐司分层结构剖面（共做 2 份）</text>
+
+  <!-- Layer Graphics -->
+  <!-- Garnish & Egg -->
+  <ellipse cx="308" cy="272" rx="108" ry="44" fill="#FBFBF9" stroke="#DDD6CB" stroke-width="2"/>
+  <ellipse cx="308" cy="264" rx="48" ry="30" fill="#F0B136" stroke="#DA941C" stroke-width="1.5"/>
+  <ellipse cx="294" cy="254" rx="12" ry="6" fill="#FAD77B" opacity="0.7"/>
+  <!-- Pepper specks -->
+  <circle cx="250" cy="268" r="2.2" fill="#4A3B31"/>
+  <circle cx="364" cy="274" r="2.2" fill="#4A3B31"/>
+  <circle cx="332" cy="248" r="2.5" fill="#C85A32"/>
+  <circle cx="272" cy="282" r="2.3" fill="#C85A32"/>
+
+  <!-- Avocado layer -->
+  <path d="M138 320 Q180 302 224 316 Q266 300 308 314 Q352 298 394 315 Q440 302 478 322 L478 362 L138 362 Z" fill="#8EAD5A" stroke="#6E8C3E" stroke-width="2"/>
+  <circle cx="192" cy="336" r="7" fill="#A5C26E"/>
+  <circle cx="378" cy="340" r="8" fill="#7C9A4A"/>
+  <circle cx="288" cy="344" r="6" fill="#A5C26E"/>
+
+  <!-- Toast layer -->
+  <rect x="128" y="362" width="360" height="58" rx="10" fill="#C79662" stroke="#8C6239" stroke-width="3"/>
+  <rect x="142" y="374" width="332" height="34" rx="6" fill="#DFB889"/>
+  <circle cx="182" cy="390" r="3" fill="#B68A5B"/>
+  <circle cx="236" cy="384" r="2.5" fill="#B68A5B"/>
+  <circle cx="336" cy="394" r="3.5" fill="#B68A5B"/>
+  <circle cx="412" cy="386" r="2.5" fill="#B68A5B"/>
+
+  <!-- Plate -->
+  <path d="M88 424 L528 424 L496 446 L120 446 Z" fill="#ECE6DC" stroke="#CFC6B8" stroke-width="1.5"/>
+
+  <!-- Callouts -->
+  <line x1="418" y1="262" x2="462" y2="232" stroke="#4A6B4D" stroke-width="1.5"/>
+  <text x="466" y="228" class="font body" font-weight="700" fill="#4A6B4D">③ 滤水波蛋 1 枚</text>
+  <text x="466" y="246" class="font small">海盐+黑胡椒+辣椒碎</text>
+
+  <line x1="466" y1="336" x2="486" y2="336" stroke="#4A6B4D" stroke-width="1.5"/>
+  <text x="74" y="340" class="font body" font-weight="700" fill="#4A6B4D">② 柠檬牛油果泥</text>
+
+  <line x1="128" y1="392" x2="94" y2="392" stroke="#8C6239" stroke-width="1.5"/>
+  <text x="74" y="484" class="font body" font-weight="700">① 基底：全麦酸种吐司 2 片（共 100–120g）</text>
+  <text x="74" y="504" class="font small">烤至双面金黄微脆，承托牛油果泥不易软塌。</text>
+  <text x="74" y="532" class="font body" font-weight="700">② 抹层：熟哈斯牛油果 1 大个（果肉 130–150g）</text>
+  <text x="74" y="552" class="font small">加新鲜柠檬汁 10ml 防氧化发黑并提亮解腻，叉压保留颗粒感。</text>
+  <text x="74" y="580" class="font body" font-weight="700">③ 蛋与淋油：新鲜大蛋 2 枚 + 橄榄油 5ml（可选）</text>
+  <text x="74" y="600" class="font small">出锅前厨房纸轻吸多余水分，避免打湿面包脆皮。</text>
+  <text x="74" y="628" class="font body" font-weight="700">④ 侧配蔬果：芝麻菜 30g + 小番茄 100g（对半切）</text>
+  <text x="74" y="648" class="font small">补足早餐蔬菜占比，口感清爽且提升饱腹感。</text>
+
+  <!-- Right Panel: Poaching Method & Water Temperature -->
+  <rect x="592" y="104" width="560" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="618" y="142" class="font h2">零翻车水波蛋：滤网法 + 水温对比</text>
+
+  <!-- Step Flow: Strainer -->
+  <rect x="618" y="164" width="508" height="122" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <text x="638" y="190" class="font body" font-weight="700" fill="#365138">Serious Eats 推荐核心：细网筛滤除「稀蛋清」</text>
+  <!-- Box 1 -->
+  <rect x="638" y="206" width="144" height="64" rx="8" fill="#FFFFFF" stroke="#C7D6C7"/>
+  <text x="710" y="232" text-anchor="middle" class="font body" font-weight="700">1. 打入细网筛</text>
+  <text x="710" y="253" text-anchor="middle" class="font small">静置 30–60 秒</text>
+  <text x="795" y="242" text-anchor="middle" class="font h2" fill="#4A6B4D">→</text>
+  <!-- Box 2 -->
+  <rect x="810" y="206" width="144" height="64" rx="8" fill="#FFFFFF" stroke="#C7D6C7"/>
+  <text x="882" y="232" text-anchor="middle" class="font body" font-weight="700">2. 滤走水状蛋白</text>
+  <text x="882" y="253" text-anchor="middle" class="font small">只留紧实浓蛋清</text>
+  <text x="967" y="242" text-anchor="middle" class="font h2" fill="#4A6B4D">→</text>
+  <!-- Box 3 -->
+  <rect x="982" y="206" width="124" height="64" rx="8" fill="#FFFFFF" stroke="#C7D6C7"/>
+  <text x="1044" y="232" text-anchor="middle" class="font body" font-weight="700">3. 贴水滑入</text>
+  <text x="1044" y="253" text-anchor="middle" class="font small">免强漩涡/少醋</text>
+
+  <!-- Water Comparison -->
+  <rect x="618" y="306" width="244" height="170" rx="12" fill="#FDF2F2" stroke="#E5B7B7" stroke-width="1.5"/>
+  <text x="638" y="334" class="font body" font-weight="700" fill="#B13A3A">✕ 错误：滚沸大泡（≈100°C）</text>
+  <!-- Boiling pot -->
+  <rect x="668" y="352" width="144" height="68" rx="6" fill="#FDE4E4" stroke="#B13A3A" stroke-width="2"/>
+  <path d="M670 370 Q690 356 710 372 Q730 354 750 370 Q770 354 790 370 Q802 362 810 368" fill="none" stroke="#B13A3A" stroke-width="2.5"/>
+  <circle cx="696" cy="398" r="8" fill="none" stroke="#B13A3A" stroke-width="2"/>
+  <circle cx="742" cy="390" r="10" fill="none" stroke="#B13A3A" stroke-width="2"/>
+  <circle cx="782" cy="402" r="7" fill="none" stroke="#B13A3A" stroke-width="2"/>
+  <text x="740" y="444" text-anchor="middle" class="font small" fill="#8C2A2A">水流剧烈冲击蛋白</text>
+  <text x="740" y="462" text-anchor="middle" class="font small" fill="#8C2A2A">结果：满锅蛋花丝、边缘发老</text>
+
+  <rect x="882" y="306" width="244" height="170" rx="12" fill="#F2F8F3" stroke="#B7D1B9" stroke-width="1.5"/>
+  <text x="902" y="334" class="font body" font-weight="700" fill="#365138">✓ 正确：微沸小泡（82–88°C）</text>
+  <!-- Simmering pot -->
+  <rect x="932" y="352" width="144" height="68" rx="6" fill="#E3F0E5" stroke="#4A6B4D" stroke-width="2"/>
+  <line x1="934" y1="368" x2="1074" y2="368" stroke="#4A6B4D" stroke-width="2"/>
+  <ellipse cx="1004" cy="388" rx="26" ry="15" fill="#FFFFFF" stroke="#B5C7B6" stroke-width="1.5"/>
+  <circle cx="1004" cy="386" r="8" fill="#F0B136"/>
+  <circle cx="956" cy="413" r="2.5" fill="#4A6B4D"/>
+  <circle cx="990" cy="414" r="2" fill="#4A6B4D"/>
+  <circle cx="1034" cy="413" r="2.5" fill="#4A6B4D"/>
+  <circle cx="1058" cy="412" r="2" fill="#4A6B4D"/>
+  <text x="1004" y="444" text-anchor="middle" class="font small" fill="#2F4A31">锅底冒细小静止气泡</text>
+  <text x="1004" y="462" text-anchor="middle" class="font small" fill="#2F4A31">结果：水波蛋圆润紧实光滑</text>
+
+  <!-- Doneness & Safety Split -->
+  <rect x="618" y="496" width="508" height="156" rx="12" fill="#FFF8F0" stroke="#E8D3BA" stroke-width="1.5"/>
+  <text x="638" y="524" class="font body" font-weight="700" fill="#9E4222">熟度计时与食品安全分流（沙门氏菌防护）</text>
+
+  <rect x="638" y="540" width="224" height="94" rx="8" fill="#FFFFFF" stroke="#E8D3BA"/>
+  <text x="654" y="564" class="font body" font-weight="700" fill="#4A6B4D">健康成人可选：3–4 分钟</text>
+  <text x="654" y="586" class="font small">蛋白完全凝固、蛋黄温热流心。</text>
+  <text x="654" y="606" class="font small" fill="#9E4222">建议优先选购巴氏杀菌可生食蛋</text>
+  <text x="654" y="624" class="font small">降低沙门氏菌风险。</text>
+
+  <rect x="882" y="540" width="224" height="94" rx="8" fill="#FFFFFF" stroke="#E2B4C2"/>
+  <text x="898" y="564" class="font body" font-weight="700" fill="#8E3B56">高危人群必选：5–6 分钟</text>
+  <text x="898" y="586" class="font small">孕妇、婴幼儿、老人及免疫力低下者</text>
+  <text x="898" y="606" class="font small">必须煮至蛋白与蛋黄完全凝固</text>
+  <text x="898" y="624" class="font small">（USDA/FoodSafety.gov 安全原则）。</text>
+
+  <line x1="48" y1="698" x2="1152" y2="698" stroke="#E6DDD2" stroke-width="1.5"/>
+  <text x="48" y="724" class="font note">原创教学示意图（非实拍照片） · 双人份健康西餐教学模块 · 技校核对：Serious Eats / BBC Good Food / BHF</text>
+  <text x="1152" y="724" text-anchor="end" class="font note">过敏原提示：小麦(麸质)、鸡蛋</text>
+</svg>

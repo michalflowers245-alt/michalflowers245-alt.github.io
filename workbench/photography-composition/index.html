@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
+<title>构图实验室 · 机位图解</title><link rel="stylesheet" href="../style.css">
+<style>
+main{max-width:980px;margin:auto}h1{font-size:clamp(30px,4vw,48px)}.top{padding-top:32px}.figures{display:grid;grid-template-columns:1fr 1.2fr;gap:26px}figure{margin:0}figure svg{width:100%;height:auto;max-height:480px;display:block;border-radius:12px;background:#fdfbf7}.preview svg{background:#35493f}select{font:inherit;border:1px solid #d9dbd3;background:#fffefa;max-width:100%;color:inherit;padding:13px;border-radius:10px;width:100%}figcaption{margin:12px 0;font-size:14px;line-height:1.8}li{margin:12px 0}ol{padding-left:21px}.next{display:flex;gap:12px;justify-content:space-between;margin:24px auto 48px}@media(max-width:720px){.figures{display:block}.preview svg{max-height:370px}figure{margin-bottom:18px}}
+</style>
+<script defer src="lessons.js"></script><script defer src="overlays.js"></script><script defer src="study.js"></script>
+</head><body><header><a href="../">← 工作台</a><span>摄影构图　/　公开图解版</span></header><main>
+<section class="top"><div><small>COMPOSITION　/　38</small><h1>构图实验室</h1><p>用机位图和构图线练习取景。选择场景和案例，把相机、主体和光源摆到图中的位置。</p></div></section>
+<nav id="tabs"></nav><select id="pick" aria-label="选择构图案例"></select><h2 id="heading"></h2><p id="intro"></p>
+<section class="figures"><figure><h2>俯视机位</h2><div id="camera"></div><figcaption id="note"></figcaption></figure>
+<figure id="box"><h2>取景框 · 位置示意</h2><div class="preview" id="overlay"></div><figcaption id="pos"></figcaption></figure></section>
+<h2>跟着练</h2><ol id="steps"></ol><h2>检查画面</h2><ol id="adjust"></ol>
+<div class="next"><button id="prev">← 上一课</button><span id="page"></span><button id="next">下一课 →</button></div>
+</main></body></html>

@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #2C2420; }
+      .sub { font-size: 15px; fill: #6B5B50; }
+      .h2 { font-size: 18px; font-weight: 700; fill: #2C2420; }
+      .body { font-size: 13px; fill: #3E332C; }
+      .small { font-size: 12px; fill: #6B5B50; }
+      .note { font-size: 12px; fill: #7D6E63; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="#FAF7F2"/>
+  <rect width="1200" height="8" fill="#8E3B56"/>
+
+  <text x="48" y="52" class="font title">06 香草希腊酸奶奶冻配浆果酱 · 减负担对比与吉利丁温控图</text>
+  <text x="48" y="79" class="font sub">两人份（2 个 160ml 玻璃杯）· 轻甜点（非健康必需品）· 免烤箱冷藏定型、提前半天制备</text>
+
+  <!-- Left: Traditional vs Greek Yogurt Comparison -->
+  <rect x="48" y="104" width="520" height="570" rx="18" fill="#FFFFFF" stroke="#E5D1D8" stroke-width="2"/>
+  <rect x="48" y="104" width="520" height="44" rx="18" fill="#FDF2F4"/>
+  <rect x="48" y="130" width="520" height="18" fill="#FDF2F4"/>
+  <text x="74" y="132" class="font body" font-weight="700" fill="#8E3B56">类别定位：偶尔轻甜点 ≠ 每日必需（单人估算添加糖约 6–10g）</text>
+
+  <text x="74" y="182" class="font h2">为什么更轻？乳基结构对比（两人份总量）</text>
+
+  <!-- Traditional Cup -->
+  <g transform="translate(88, 214)">
+    <text x="72" y="0" text-anchor="middle" class="font body" font-weight="700" fill="#6B5B50">传统意式奶冻（常见版）</text>
+    <path d="M22 24 L122 24 L112 182 L32 182 Z" fill="#FBF8F1" stroke="#B6A590" stroke-width="2.5"/>
+    <rect x="26" y="42" width="92" height="136" fill="#F2DEC1"/>
+    <text x="72" y="106" text-anchor="middle" class="font body" font-weight="700" fill="#7D5828">重淡奶油</text>
+    <text x="72" y="126" text-anchor="middle" class="font small" fill="#7D5828">≈ 80–100%</text>
+    <text x="72" y="210" text-anchor="middle" class="font small">高饱和脂肪、糖量偏高</text>
+    <text x="72" y="230" text-anchor="middle" class="font small">蛋白质较低</text>
+  </g>
+
+  <text x="276" y="328" text-anchor="middle" class="font title" fill="#8E3B56">→</text>
+
+  <!-- Light Greek Yogurt Cup -->
+  <g transform="translate(324, 214)">
+    <text x="86" y="0" text-anchor="middle" class="font body" font-weight="700" fill="#8E3B56">本方希腊酸奶奶冻（290g 基）</text>
+    <path d="M22 24 L150 24 L140 182 L32 182 Z" fill="#FAF7F2" stroke="#8E3B56" stroke-width="2.5"/>
+    <!-- Berry Compote Top -->
+    <rect x="26" y="34" width="120" height="32" fill="#9B2D4E"/>
+    <circle cx="48" cy="50" r="5" fill="#462044"/>
+    <circle cx="88" cy="48" r="6" fill="#B83354"/>
+    <circle cx="122" cy="52" r="5" fill="#462044"/>
+    <!-- Greek Yogurt 150g (~52%) -->
+    <rect x="28" y="66" width="116" height="62" fill="#FFFFFF"/>
+    <text x="86" y="96" text-anchor="middle" class="font small" font-weight="700" fill="#365138">希腊酸奶 150g (52%)</text>
+    <text x="86" y="114" text-anchor="middle" class="font small" fill="#6B5B50">高蛋白 · 微酸解腻</text>
+    <!-- Milk 100ml (~34%) -->
+    <rect x="30" y="128" width="112" height="32" fill="#F2F0EB"/>
+    <text x="86" y="149" text-anchor="middle" class="font small">牛奶 100ml (34%)</text>
+    <!-- Cream 40ml (~14%) -->
+    <rect x="32" y="160" width="108" height="20" fill="#F2DEC1"/>
+    <text x="86" y="174" text-anchor="middle" class="font small" font-size="11" fill="#7D5828">淡奶油 40ml (14%)</text>
+    <text x="86" y="210" text-anchor="middle" class="font small" fill="#365138">保留丝滑微颤感</text>
+    <text x="86" y="230" text-anchor="middle" class="font small" fill="#365138">饱和脂肪明显降低</text>
+  </g>
+
+  <rect x="74" y="484" width="468" height="164" rx="12" fill="#FAF6F7" stroke="#E5D1D8" stroke-width="1.5"/>
+  <text x="94" y="512" class="font body" font-weight="700" fill="#8E3B56">浆果酱 + 凝固剂关键备注</text>
+  <text x="94" y="540" class="font body">• 浆果酱（双人）：混合浆果 100g + 柠檬汁 5ml + 糖 0–5g</text>
+  <text x="108" y="560" class="font small">用整果浆果代替市售高糖果酱，冷却后再淋在定型奶冻上。</text>
+  <text x="94" y="588" class="font body">• 吉利丁属性：属动物胶原提取物（非素食）。</text>
+  <text x="108" y="608" class="font small">素食替代：改用琼脂粉 1.5g（需煮沸 1–2 分钟激活，</text>
+  <text x="108" y="628" class="font small">但成品偏脆硬，并非传统颤巍巍的奶油质感）。</text>
+
+  <!-- Right: Gelatin Temperature Control Curve -->
+  <rect x="592" y="104" width="560" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="618" y="142" class="font h2">吉利丁温控 4 步关键线（防结块、防不凝固）</text>
+
+  <!-- Step 1 -->
+  <rect x="618" y="168" width="508" height="84" rx="12" fill="#F2F6FA" stroke="#C6D5E3" stroke-width="1.5"/>
+  <rect x="636" y="188" width="40" height="40" rx="20" fill="#46709A"/>
+  <text x="656" y="213" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="694" y="202" class="font body" font-weight="700">冷水泡发吉利丁（室温/冷水 15–20°C）</text>
+  <text x="694" y="226" class="font small">吉利丁粉 3.5g 撒在 15ml 冷水上静置 5–10 分钟至吸饱胀发</text>
+  <text x="694" y="242" class="font small">（吉利丁片则完全浸没冷水软化后轻挤去多余水分）。</text>
+
+  <!-- Step 2 -->
+  <rect x="618" y="268" width="508" height="88" rx="12" fill="#FFF8F0" stroke="#E8D3BA" stroke-width="1.5"/>
+  <rect x="636" y="290" width="40" height="40" rx="20" fill="#C85A32"/>
+  <text x="656" y="315" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="694" y="302" class="font body" font-weight="700">温热奶液溶胶（离火 55–60°C · ✕ 严禁沸腾）</text>
+  <text x="694" y="326" class="font small">牛奶 + 淡奶油 + 糖小火加热至锅边冒细泡即离火（糖化即可）。</text>
+  <text x="694" y="344" class="font small" fill="#B13A3A">高温沸腾会破坏吉利丁胶原蛋白结构，导致冷藏后不凝固！</text>
+
+  <!-- Step 3 -->
+  <rect x="618" y="372" width="508" height="88" rx="12" fill="#F5F8F5" stroke="#C7D6C7" stroke-width="1.5"/>
+  <rect x="636" y="394" width="40" height="40" rx="20" fill="#4A6B4D"/>
+  <text x="656" y="419" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="694" y="406" class="font body" font-weight="700">室温酸奶慢速冲调（防遇冷结块与油水分离）</text>
+  <text x="694" y="430" class="font small">希腊酸奶务必提前回温 15 分钟并搅顺；将温热奶液呈细线</text>
+  <text x="694" y="448" class="font small">缓缓倒入酸奶中边倒边轻搅匀（也可过筛一次更丝滑）。</text>
+
+  <!-- Step 4 -->
+  <rect x="618" y="476" width="508" height="84" rx="12" fill="#FAF6F7" stroke="#E5D1D8" stroke-width="1.5"/>
+  <rect x="636" y="496" width="40" height="40" rx="20" fill="#8E3B56"/>
+  <text x="656" y="521" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="694" y="510" class="font body" font-weight="700">密封冷藏定型（≤4°C 至少 4 小时，过夜更佳）</text>
+  <text x="694" y="534" class="font small">熟度/定型判断：轻晃杯身，中心像果冻一样整体柔颤且不流动。</text>
+  <text x="694" y="550" class="font small">食用前再浇上已完全放凉的浆果酱（热酱会融化奶冻表层）。</text>
+
+  <!-- Storage Warning -->
+  <rect x="618" y="576" width="508" height="72" rx="12" fill="#FDF2F2" stroke="#E5B7B7" stroke-width="1.5"/>
+  <text x="638" y="604" class="font body" font-weight="700" fill="#B13A3A">冷藏与食用安全红线</text>
+  <text x="638" y="628" class="font small">• ≤4°C 密封冷藏 2–3 天内食完；脱离冷藏室温 ≤2 小时。</text>
+  <text x="638" y="644" class="font small">• 若配方改用蜂蜜调味，严禁给 1 岁以下婴儿食用。</text>
+
+  <line x1="48" y1="698" x2="1152" y2="698" stroke="#E6DDD2" stroke-width="1.5"/>
+  <text x="48" y="724" class="font note">原创教学示意图（非实拍照片） · 双人份健康西餐教学模块 · 核对：The Kitchn / BBC Good Food</text>
+  <text x="1152" y="724" text-anchor="end" class="font note">过敏原提示：牛奶；吉利丁非素食</text>
+</svg>
