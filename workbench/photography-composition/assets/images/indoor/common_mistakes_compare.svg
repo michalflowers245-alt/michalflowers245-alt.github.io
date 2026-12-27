@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  
+  <defs>
+    <style>
+      text { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', -apple-system, sans-serif; fill: #1E1D1B; }
+      .title { font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+      .sub { font-size: 13px; fill: #66615A; }
+      .tag { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+      .panel-title { font-size: 14px; font-weight: 700; fill: #1E1D1B; }
+      .label { font-size: 12px; font-weight: 600; }
+      .label-sm { font-size: 11px; fill: #66615A; }
+      .label-gold { font-size: 11.5px; font-weight: 700; fill: #C98A3C; }
+      .label-teal { font-size: 11.5px; font-weight: 700; fill: #2F667A; }
+      .label-red { font-size: 11.5px; font-weight: 700; fill: #B84A39; }
+      .label-green { font-size: 11.5px; font-weight: 700; fill: #2F7A5B; }
+      .mono { font-family: 'SF Mono', Menlo, monospace; font-size: 11px; }
+    </style>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C98A3C"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F667A"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E1D1B"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B84A39"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F7A5B"/>
+    </marker>
+    <linearGradient id="light-cone-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-l" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-diag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="floor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ECE6DC" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="720" fill="#F7F4EF"/>
+  <rect x="30" y="24" width="1140" height="68" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="56" y="55" class="title">室内人像 4 大高频翻车 vs 现场急救对照</text>
+  <text x="56" y="77" class="sub">按“关灯 → 站位 → 退距 → 降机位”顺序排查，80% 的居家废片可在 30 秒内救活</text>
+
+  
+  <g transform="translate(30,108)">
+    <rect x="0" y="0" width="1140" height="136" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="28" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="30" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">01</text>
+    <text x="54" y="33" class="panel-title">混色温与杂物背景</text>
+
+    <!-- Bad box -->
+    <rect x="18" y="50" width="540" height="72" rx="8" fill="#F6E3E0" stroke="#B84A39" stroke-width="1"/>
+    <rect x="28" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#B84A39" stroke-width="1"/>
+    
+  <rect x="66" y="64" width="36" height="8" fill="#F6C85F"/>
+  <line x1="84" y1="72" x2="84" y2="82" stroke="#E0A52B" stroke-width="1.5"/>
+  <rect x="44" y="70" width="10" height="36" fill="#C7BEB2"/>
+  <circle cx="84" cy="88" r="10" fill="#B58E74"/>
+  <path d="M 68,112 C 70,98 98,98 100,112 Z" fill="#6F665B"/>
+    <text x="156" y="79" class="label-red">✕ 常见错误</text>
+    <text x="156" y="100" class="label-sm">开黄顶灯+窗光混合导致脸部半黄半蓝发脏；墙角电线、门框竖线刚好穿头。</text>
+
+    <!-- Arrow -->
+    <line x1="564" y1="86" x2="584" y2="86" stroke="#2F7A5B" stroke-width="2.5" marker-end="url(#arr-green)"/>
+
+    <!-- Good box -->
+    <rect x="590" y="50" width="532" height="72" rx="8" fill="#E0F0E9" stroke="#2F7A5B" stroke-width="1"/>
+    <rect x="600" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#2F7A5B" stroke-width="1"/>
+    
+  <rect x="604" y="64" width="14" height="44" fill="#CBE0E6"/>
+  <line x1="618" y1="86" x2="650" y2="86" stroke="#C98A3C" stroke-width="2"/>
+  <circle cx="662" cy="86" r="10" fill="#E8CFB8"/>
+  <path d="M 662,76 A 10,10 0 0,1 662,96 Z" fill="#9E8775"/>
+  <path d="M 646,112 C 648,98 676,98 678,112 Z" fill="#D5C7B4"/>
+    <text x="728" y="79" class="label-green">✓ 立即改进</text>
+    <text x="728" y="100" class="label-sm">立即关掉所有室内顶灯与台灯；微挪机位半步，让人物远离杂乱家具至少 1.5m。</text>
+  </g>
+  
+  <g transform="translate(30,260)">
+    <rect x="0" y="0" width="1140" height="136" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="28" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="30" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">02</text>
+    <text x="54" y="33" class="panel-title">背窗顺拍黑脸剪影</text>
+
+    <!-- Bad box -->
+    <rect x="18" y="50" width="540" height="72" rx="8" fill="#F6E3E0" stroke="#B84A39" stroke-width="1"/>
+    <rect x="28" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#B84A39" stroke-width="1"/>
+    
+  <rect x="34" y="64" width="100" height="44" fill="#FFFDF5"/>
+  <circle cx="84" cy="86" r="11" fill="#2A2622"/>
+  <path d="M 68,112 C 70,96 98,96 100,112 Z" fill="#2A2622"/>
+    <text x="156" y="79" class="label-red">✕ 常见错误</text>
+    <text x="156" y="100" class="label-sm">人物站窗正前方、相机自动测光被亮窗拉暗，脸成一团黑影且窗外死白。</text>
+
+    <!-- Arrow -->
+    <line x1="564" y1="86" x2="584" y2="86" stroke="#2F7A5B" stroke-width="2.5" marker-end="url(#arr-green)"/>
+
+    <!-- Good box -->
+    <rect x="590" y="50" width="532" height="72" rx="8" fill="#E0F0E9" stroke="#2F7A5B" stroke-width="1"/>
+    <rect x="600" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#2F7A5B" stroke-width="1"/>
+    
+  <rect x="604" y="64" width="22" height="44" fill="#EFF5F7"/>
+  <circle cx="664" cy="86" r="11" fill="#8C7664"/>
+  <path d="M 664,75 A 11,11 0 0,0 664,97 Z" fill="#E8CFB8"/>
+  <path d="M 648,112 C 650,96 678,96 680,112 Z" fill="#C9BCA8"/>
+    <text x="728" y="79" class="label-green">✓ 立即改进</text>
+    <text x="728" y="100" class="label-sm">人物向窗侧转 45° 迎光；点击亮脸对焦并锁定测光，留白窗轻微柔和过曝。</text>
+  </g>
+  
+  <g transform="translate(30,412)">
+    <rect x="0" y="0" width="1140" height="136" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="28" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="30" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">03</text>
+    <text x="54" y="33" class="panel-title">广角贴脸畸变与塌坐</text>
+
+    <!-- Bad box -->
+    <rect x="18" y="50" width="540" height="72" rx="8" fill="#F6E3E0" stroke="#B84A39" stroke-width="1"/>
+    <rect x="28" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#B84A39" stroke-width="1"/>
+    
+  <circle cx="84" cy="86" r="17" fill="#D9C1AE" stroke="#B84A39" stroke-width="1"/>
+  <text x="84" y="90" text-anchor="middle" style="font-size:9px;fill:#B84A39;">贴太近</text>
+    <text x="156" y="79" class="label-red">✕ 常见错误</text>
+    <text x="156" y="100" class="label-sm">距离不到 1m 用 24–28mm 广角怼拍显鼻子大脸圆；坐满沙发深陷显得腿短腰粗。</text>
+
+    <!-- Arrow -->
+    <line x1="564" y1="86" x2="584" y2="86" stroke="#2F7A5B" stroke-width="2.5" marker-end="url(#arr-green)"/>
+
+    <!-- Good box -->
+    <rect x="590" y="50" width="532" height="72" rx="8" fill="#E0F0E9" stroke="#2F7A5B" stroke-width="1"/>
+    <rect x="600" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#2F7A5B" stroke-width="1"/>
+    
+  <rect x="614" y="94" width="84" height="14" rx="4" fill="#E8D9C6"/>
+  <circle cx="670" cy="78" r="8" fill="#E8CFB8"/>
+  <line x1="670" y1="86" x2="634" y2="106" stroke="#2F7A5B" stroke-width="4" stroke-linecap="round"/>
+    <text x="728" y="79" class="label-green">✓ 立即改进</text>
+    <text x="728" y="100" class="label-sm">退后至 1.8–2.5m 切 50mm/2× 焦段；只坐沙发前 1/3 处，双腿沿对角线轻伸。</text>
+  </g>
+  
+  <g transform="translate(30,564)">
+    <rect x="0" y="0" width="1140" height="136" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="16" y="16" width="28" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="30" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">04</text>
+    <text x="54" y="33" class="panel-title">居高俯拍与关节硬裁切</text>
+
+    <!-- Bad box -->
+    <rect x="18" y="50" width="540" height="72" rx="8" fill="#F6E3E0" stroke="#B84A39" stroke-width="1"/>
+    <rect x="28" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#B84A39" stroke-width="1"/>
+    
+  <circle cx="84" cy="76" r="8" fill="#9E8775"/>
+  <line x1="84" y1="84" x2="84" y2="108" stroke="#6F665B" stroke-width="6"/>
+  <line x1="40" y1="108" x2="128" y2="108" stroke="#B84A39" stroke-width="2" stroke-dasharray="3 2"/>
+    <text x="156" y="79" class="label-red">✕ 常见错误</text>
+    <text x="156" y="100" class="label-sm">摄影师站直俯拍压矮身高头大身小；构图底边刚好切在手腕、肘部或膝关节上。</text>
+
+    <!-- Arrow -->
+    <line x1="564" y1="86" x2="584" y2="86" stroke="#2F7A5B" stroke-width="2.5" marker-end="url(#arr-green)"/>
+
+    <!-- Good box -->
+    <rect x="590" y="50" width="532" height="72" rx="8" fill="#E0F0E9" stroke="#2F7A5B" stroke-width="1"/>
+    <rect x="600" y="60" width="112" height="52" rx="6" fill="#FFFFFF" stroke="#2F7A5B" stroke-width="1"/>
+    
+  <circle cx="656" cy="72" r="7" fill="#E8CFB8"/>
+  <line x1="656" y1="79" x2="656" y2="106" stroke="#2F7A5B" stroke-width="5"/>
+  <line x1="628" y1="86" x2="646" y2="82" stroke="#2F7A5B" stroke-width="2" marker-end="url(#arr-green)"/>
+    <text x="728" y="79" class="label-green">✓ 立即改进</text>
+    <text x="728" y="100" class="label-sm">屈膝把相机降到胸口或腰部高度平拍；裁切线落在上臂中段、大腿中段或小腿中段。</text>
+  </g>
+</svg>

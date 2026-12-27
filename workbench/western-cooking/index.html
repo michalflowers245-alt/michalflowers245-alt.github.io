@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>暖炉厨房 · 家常健康西餐教学汇总演示站（25 道两人份）</title>
+  <meta name="description" content="面向在家给伴侣做饭的厨房新手的双人份健康西餐离线教学汇总站：覆盖主菜、意面谷物、沙拉、无奶油浓汤、配菜蘸酱与早餐轻甜点共 25 道精选教程，含克重、火候时间轴、熟度食安、图文诚实标注与外链实测状态。" />
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261227-0800" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brandLink" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+            <circle cx="16" cy="17" r="10.5" stroke="#2F5D50" stroke-width="2.2" />
+            <circle cx="16" cy="17" r="6.8" stroke="#C95B34" stroke-width="1.4" stroke-dasharray="2.5 2.5" />
+            <path d="M16 10.5c2.2 0 4 1.8 4 4 0 3.2-4 6.5-4 6.5s-4-3.3-4-6.5c0-2.2 1.8-4 4-4z" fill="#2F5D50" fill-opacity="0.16" stroke="#2F5D50" stroke-width="1.5" />
+            <path d="M16 12.2v6.6" stroke="#2F5D50" stroke-width="1.3" stroke-linecap="round" />
+            <path d="M10.5 6.5c.8-1.4 2.2-1.4 3 0M18.5 6.5c.8-1.4 2.2-1.4 3 0" stroke="#C95B34" stroke-width="1.4" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>暖炉厨房 · 汇总演示</strong>
+          <small>25 道二人份 · 6 大类别</small>
+        </span>
+      </a>
+
+      <nav class="group-nav" id="groupNav" aria-label="菜品大类导航"></nav>
+
+      <div class="header-actions">
+        <button type="button" class="nav-pill-btn" id="guidesNavBtn">搭配与图解</button>
+        <button type="button" class="safety-nav-btn" id="safetyNavBtn">
+          <span class="safety-dot" aria-hidden="true"></span>
+          食安速查
+        </button>
+        <div class="header-stats" id="headerStats" aria-live="polite"></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="appRoot" class="app-root">
+    <noscript>
+      <div class="container noscript-box">
+        <h2>需要启用 JavaScript</h2>
+        <p>本汇总演示站完全由纯本地离线脚本驱动，不连接网络、不发送任何数据。请在浏览器中允许本地脚本运行后刷新页面。</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>暖炉厨房 · 家常健康西餐教学汇总演示站（独立副本）</strong>
+        <p>已汇总 <strong>25 道精选两人份菜谱</strong> 与 <strong>32 张原创 SVG 视觉资产</strong>（18 张菜品 SVG 示意图 + 14 张教学原理图）。为避免未核清再分发条款的 AI 位图风险，本公开候选版已剔除原汇总中的 5 张 AI 案例图，全部采用原创 SVG 示意。</p>
+      </div>
+      <div class="footer-col footer-note">
+        <p><strong>图片、营养与来源声明：</strong>本站 <strong>0 张家庭实拍照片</strong>、<strong>0 张 AI 位图案例图</strong>；全部使用原创 SVG 示意图。热量/营养估算区间仅作结构参考，<strong>不构成实验室检测或医学建议</strong>；轻甜点非每日健康必需品。外部参考链接已附核验快照状态，受限（402/403）或超时未直连的链接均如实标记。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 1. 核心注册表（零 fetch、零 ES Module） -->
+  <script src="assets/js/registry.js?v=20261227-0800"></script>
+  <!-- 2. 外链本机直连核验快照 -->
+  <script src="data/url-audit.js?v=20261227-0800"></script>
+  <!-- 3. 通用食品安全与过敏原基准数据 -->
+  <script src="data/food-safety.js?v=20261227-0800"></script>
+  <!-- 4. 全站 6 大类别元数据 -->
+  <script src="data/catalog.js?v=20261227-0800"></script>
+  <!-- 5. 双人搭配方案与 8 张通识图解数据 -->
+  <script src="data/guides.js?v=20261227-0800"></script>
+  <!-- 6. 全部 6 个已上线类别数据模块（共 25 道双人份） -->
+  <script src="data/categories/main-dishes.js?v=20261227-0800"></script>
+  <script src="data/categories/pasta-grains.js?v=20261227-0800"></script>
+  <script src="data/categories/salads-bowls.js?v=20261227-0800"></script>
+  <script src="data/categories/soups-starters.js?v=20261227-0800"></script>
+  <script src="data/categories/sides-sauces.js?v=20261227-0800"></script>
+  <script src="data/categories/brunch-light-desserts.js?v=20261227-0800"></script>
+  <!-- 7. SVG 教学标注叠加层与火候时间轴渲染器 -->
+  <script src="assets/js/diagrams.js?v=20261227-0800"></script>
+  <!-- 8. 主交互控制器与 Hash 路由 -->
+  <script src="assets/js/app.js?v=20261227-0800"></script>
+</body>
+</html>

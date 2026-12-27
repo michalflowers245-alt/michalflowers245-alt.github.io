@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #2C2420; }
+      .sub { font-size: 15px; fill: #6B5B50; }
+      .h2 { font-size: 18px; font-weight: 700; fill: #2C2420; }
+      .body { font-size: 13px; fill: #3E332C; }
+      .small { font-size: 12px; fill: #6B5B50; }
+      .note { font-size: 12px; fill: #7D6E63; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="#FAF7F2"/>
+  <rect width="1200" height="8" fill="#4A6B4D"/>
+
+  <text x="48" y="52" class="font title">04 全麦香蕉燕麦松饼 · 面糊稠度与三阶段翻面判据</text>
+  <text x="48" y="79" class="font sub">两人份（约 6 张，每人 3 张）· 备料 10 分钟 / 煎制 15 分钟 · 靠熟香蕉减糖、希腊酸奶保嫩</text>
+
+  <!-- Left: Batter Consistency & Mixing Rules -->
+  <rect x="48" y="104" width="440" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="74" y="142" class="font h2">理想面糊：微稠缎带状 + 允许小疙瘩</text>
+
+  <!-- Bowl + Spoon Batter Drip -->
+  <path d="M128 310 Q128 398 268 398 Q408 398 408 310 Z" fill="#EFE8DA" stroke="#B6A590" stroke-width="3"/>
+  <ellipse cx="268" cy="310" rx="140" ry="26" fill="#E3CE9E" stroke="#C5A86E" stroke-width="2"/>
+  <!-- Spoon lifting batter -->
+  <line x1="258" y1="196" x2="352" y2="168" stroke="#9B8E82" stroke-width="9" stroke-linecap="round"/>
+  <ellipse cx="256" cy="206" rx="28" ry="12" fill="#C4B9AD"/>
+  <!-- Ribbon drip -->
+  <path d="M250 216 Q266 250 256 286 Q250 302 268 308" fill="none" stroke="#E3CE9E" stroke-width="14" stroke-linecap="round"/>
+  <path d="M250 216 Q266 250 256 286 Q250 302 268 308" fill="none" stroke="#C5A86E" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Oat flecks & tiny lumps -->
+  <circle cx="212" cy="310" r="4" fill="#B5935A"/>
+  <circle cx="298" cy="316" r="5" fill="#D4B57E"/>
+  <circle cx="336" cy="306" r="3.5" fill="#B5935A"/>
+  <circle cx="242" cy="322" r="3" fill="#B5935A"/>
+
+  <text x="268" y="432" text-anchor="middle" class="font body" font-weight="700" fill="#4A6B4D">舀起缓慢成「厚缎带」滑落</text>
+  <text x="268" y="452" text-anchor="middle" class="font small">过稀易摊成薄饼；过稠像团则内部易夹生</text>
+
+  <rect x="74" y="476" width="388" height="172" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <text x="94" y="504" class="font body" font-weight="700" fill="#365138">全麦松饼蓬松 3 条铁律</text>
+  <text x="94" y="532" class="font body">1. 轻翻拌至刚无干粉即停（≤10 下）</text>
+  <text x="112" y="551" class="font small">过度搅拌起筋，煎完变硬变死面。</text>
+  <text x="94" y="576" class="font body">2. 混合后务必静置 5 分钟</text>
+  <text x="112" y="595" class="font small">让燕麦充分吸水、泡打粉启动产气。</text>
+  <text x="94" y="620" class="font body" fill="#8E3B56" font-weight="700">3. 严禁尝生面糊（含生蛋 + 生面粉）</text>
+  <text x="112" y="639" class="font small">两者均可能携带沙门氏菌或大肠杆菌。</text>
+
+  <!-- Right: 3-Stage Flip Guide -->
+  <rect x="512" y="104" width="640" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="538" y="142" class="font h2">三阶段翻面视觉判据（中小火 · 约 165–175°C 锅面）</text>
+
+  <!-- Stage 1 -->
+  <rect x="538" y="168" width="588" height="142" rx="12" fill="#FDF2F2" stroke="#E5B7B7" stroke-width="1.5"/>
+  <ellipse cx="642" cy="240" rx="74" ry="38" fill="#E6D2A2" stroke="#D5BC84" stroke-width="2"/>
+  <ellipse cx="642" cy="236" rx="56" ry="24" fill="#ECDDB6"/>
+  <text x="742" y="206" class="font body" font-weight="700" fill="#B13A3A">阶段 ① 刚下锅 0–1.5 分钟 · ✕ 不要翻面</text>
+  <text x="742" y="232" class="font body">特征：边缘仍湿亮、表层几乎无气泡或仅少量闭口气孔。</text>
+  <text x="742" y="256" class="font small">此时强行铲起会碎成面糊，且底面还没定型上色。</text>
+  <text x="742" y="280" class="font small" fill="#9E4222">提示：香蕉天然糖分高，上色快，千万不要开大火。</text>
+
+  <!-- Stage 2 -->
+  <rect x="538" y="328" width="588" height="148" rx="12" fill="#F2F8F3" stroke="#B7D1B9" stroke-width="2"/>
+  <ellipse cx="642" cy="402" rx="74" ry="38" fill="#CFA15F" stroke="#9F6F31" stroke-width="3"/>
+  <ellipse cx="642" cy="398" rx="64" ry="30" fill="#DFBE86"/>
+  <!-- Bursting bubbles -->
+  <circle cx="614" cy="390" r="4.5" fill="#B88D4C"/>
+  <circle cx="634" cy="404" r="5" fill="#B88D4C"/>
+  <circle cx="658" cy="392" r="4" fill="#B88D4C"/>
+  <circle cx="672" cy="408" r="3.5" fill="#B88D4C"/>
+  <circle cx="626" cy="414" r="3" fill="#B88D4C"/>
+  <circle cx="648" cy="382" r="3.5" fill="#E9D3A6" stroke="#B88D4C"/>
+  <text x="742" y="366" class="font body" font-weight="700" fill="#365138">阶段 ② 约 2–3 分钟 · ✓ 立刻翻面</text>
+  <text x="742" y="392" class="font body">特征：边缘一圈转哑光微干、表层冒出多处气泡并开始破裂。</text>
+  <text x="742" y="416" class="font small">动作：锅铲迅速滑入底部轻抬翻面，不要高抛压饼（压扁会跑气）。</text>
+  <text x="742" y="440" class="font small" fill="#365138">翻面时底面应呈均匀琥珀金黄色（而非焦黑）。</text>
+
+  <!-- Stage 3 -->
+  <rect x="538" y="494" width="588" height="154" rx="12" fill="#FFF8F0" stroke="#E8D3BA" stroke-width="1.5"/>
+  <ellipse cx="642" cy="570" rx="74" ry="42" fill="#C48F49" stroke="#8C5F24" stroke-width="2.5"/>
+  <ellipse cx="642" cy="558" rx="68" ry="30" fill="#D4A35E"/>
+  <text x="742" y="532" class="font body" font-weight="700" fill="#9E4222">阶段 ③ 翻面再煎 1–2 分钟 · ✓ 熟度验收</text>
+  <text x="742" y="558" class="font body">特征：饼身明显蓬起，指腹轻按中心能缓慢回弹。</text>
+  <text x="742" y="582" class="font small">掰开第一张试检：内芯湿润松软但不成黏糊生香蕉泥。</text>
+  <text x="742" y="606" class="font small">两批煎完后，每人 3 张配无糖希腊酸奶 30g + 蓝莓 40g，</text>
+  <text x="742" y="626" class="font small">枫糖浆控制在 ≤5–8g/人（约 1 小勺），享受微甜不超标。</text>
+
+  <line x1="48" y1="698" x2="1152" y2="698" stroke="#E6DDD2" stroke-width="1.5"/>
+  <text x="48" y="724" class="font note">原创教学示意图（非实拍照片） · 双人份健康西餐教学模块 · 核对：Sally's Baking Addiction / Cookie &amp; Kate / BBC Good Food</text>
+  <text x="1152" y="724" text-anchor="end" class="font note">过敏原提示：小麦(麸质)、鸡蛋、牛奶</text>
+</svg>

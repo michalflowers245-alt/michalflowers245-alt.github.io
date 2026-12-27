@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  
+  <defs>
+    <style>
+      text { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', -apple-system, sans-serif; fill: #1E1D1B; }
+      .title { font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+      .sub { font-size: 13px; fill: #66615A; }
+      .tag { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+      .panel-title { font-size: 14px; font-weight: 700; fill: #1E1D1B; }
+      .label { font-size: 12px; font-weight: 600; }
+      .label-sm { font-size: 11px; fill: #66615A; }
+      .label-gold { font-size: 11.5px; font-weight: 700; fill: #C98A3C; }
+      .label-teal { font-size: 11.5px; font-weight: 700; fill: #2F667A; }
+      .label-red { font-size: 11.5px; font-weight: 700; fill: #B84A39; }
+      .label-green { font-size: 11.5px; font-weight: 700; fill: #2F7A5B; }
+      .mono { font-family: 'SF Mono', Menlo, monospace; font-size: 11px; }
+    </style>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C98A3C"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F667A"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E1D1B"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B84A39"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F7A5B"/>
+    </marker>
+    <linearGradient id="light-cone-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-l" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-diag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="floor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ECE6DC" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="660" fill="#F7F4EF"/>
+
+  <!-- Header -->
+  <rect x="30" y="24" width="1140" height="72" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <rect x="46" y="39" width="76" height="42" rx="8" fill="#1E1D1B"/>
+  <text x="84" y="56" text-anchor="middle" style="font-size:10px;font-weight:600;fill:#D8C3A5;letter-spacing:1px;">CASE</text>
+  <text x="84" y="74" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#FFFFFF;">06</text>
+  <text x="140" y="55" class="title">白墙窗格光影几何七分身</text>
+  <text x="140" y="79" class="sub">明暗分割几何 + 负空间留白 + 黄金七分比例</text>
+  <rect x="920" y="42" width="232" height="36" rx="18" fill="#E1ECEF" stroke="#2F667A" stroke-width="1"/>
+  <text x="1036" y="64" text-anchor="middle" class="label-teal">等效 35–50mm · 拍距 2.2–3.0m</text>
+
+  <!-- Left Panel: Viewfinder Composition -->
+  <rect x="30" y="114" width="560" height="456" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="52" y="144" class="panel-title">取景器构图解析（3:2 横版）</text>
+  <text x="568" y="144" text-anchor="end" class="label-sm">纯矢量教学示意 · 非实拍照片</text>
+  <g transform="translate(52,162)">
+    
+  <rect x="0" y="0" width="516" height="344" rx="6" fill="#E8E1D6"/>
+  <!-- Hard diagonal geometric sunlight patches on wall -->
+  <polygon points="88,0 264,0 198,284 22,284" fill="#FFF8E9"/>
+  <polygon points="296,0 472,0 406,284 230,284" fill="#FFF8E9"/>
+  <!-- Clean wooden floor -->
+  <rect x="0" y="284" width="516" height="60" fill="#D5BC9B"/>
+  <line x1="0" y1="284" x2="516" y2="284" stroke="#2F667A" stroke-width="1.6"/>
+  
+    <line x1="172.0" y1="0" x2="172.0" y2="344" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="344.0" y1="0" x2="344.0" y2="344" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="0" y1="114.7" x2="516" y2="114.7" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="0" y1="229.3" x2="516" y2="229.3" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+  <!-- Person standing in clean bright band on left third -->
+  <path d="M 142,344 L 148,180 L 188,180 L 194,344 Z" fill="#3B3A38"/>
+  <ellipse cx="168" cy="112" rx="22" ry="28" fill="#E8CFB8"/>
+  <path d="M 146,112 C 144,82 190,82 190,112 Z" fill="#463E36"/>
+  <!-- Face safe highlight box -->
+  <rect x="132" y="76" width="72" height="72" rx="8" fill="none" stroke="#2F7A5B" stroke-width="2" stroke-dasharray="5 4"/>
+  <!-- Shadow boundary highlight line -->
+  <line x1="264" y1="0" x2="198" y2="284" stroke="#C98A3C" stroke-width="2.5"/>
+  <!-- Labels -->
+  <rect x="22" y="22" width="168" height="24" rx="12" fill="#E0F0E9" stroke="#2F7A5B" stroke-width="1"/>
+  <text x="106" y="38" text-anchor="middle" class="label-green">脸部完整落在亮光区内</text>
+  <rect x="256" y="138" width="176" height="24" rx="12" fill="#FFFFFF" opacity="0.92"/>
+  <text x="344" y="154" text-anchor="middle" class="label-gold">右侧墙面几何光影留白</text>
+  <rect x="24" y="302" width="194" height="24" rx="12" fill="#FFFFFF" opacity="0.92"/>
+  <text x="121" y="318" text-anchor="middle" class="label-teal">七分身裁切避开膝关节（小腿）</text>
+  <text x="0" y="368" class="label-sm">构图要点：让硬光在墙上画几何，但人物面部必须干净受光，绝不让斑马纹切脸。</text>
+
+  </g>
+
+  <!-- Right Panel: Top-Down Floor Plan -->
+  <rect x="610" y="114" width="560" height="456" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="632" y="144" class="panel-title">俯视机位与布光平面图（Top-Down）</text>
+  <text x="1148" y="144" text-anchor="end" class="label-sm">标注拍摄方向与三大距离</text>
+  <g transform="translate(632,162)">
+    <rect x="0" y="0" width="516" height="386" rx="10" fill="url(#floor-grid)" stroke="#DDD6CB" stroke-width="1.2"/>
+    
+  <!-- Clean white sunlit wall -->
+  <rect x="16" y="16" width="484" height="14" fill="#FFFFFF" stroke="#1E1D1B" stroke-width="1.2"/>
+  <rect x="86" y="16" width="110" height="14" fill="#F4E5CE"/>
+  <rect x="260" y="16" width="110" height="14" fill="#F4E5CE"/>
+  <text x="258" y="48" text-anchor="middle" class="label-sm">极简暖白墙面（窗格斜射形成几何明暗带）</text>
+  <!-- Low afternoon window on far left -->
+  <rect x="16" y="110" width="14" height="156" fill="#F4E5CE" stroke="#C98A3C" stroke-width="1.5"/>
+  <text x="36" y="102" class="label-gold">低角度硬阳光</text>
+  <polygon points="30,124 220,30 330,30 30,248" fill="url(#light-cone-r)"/>
+  <line x1="46" y1="184" x2="152" y2="112" stroke="#C98A3C" stroke-width="2.5" marker-end="url(#arr-gold)"/>
+  <!-- Person standing 0.3-0.6m off wall -->
+  
+    <g transform="translate(170,90) rotate(145)">
+      <ellipse cx="0" cy="3" rx="22" ry="11" fill="#E8E1D6" stroke="#1E1D1B" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="11" fill="#5D554B" stroke="#1E1D1B" stroke-width="1.6"/>
+      <path d="M 0,-11 A 11,11 0 0,0 0,11 Z" fill="#F4E5CE" stroke="none"/>
+      <polygon points="0,-19 -5,-12 5,-12" fill="#C98A3C"/>
+      <line x1="0" y1="-19" x2="0" y2="-36" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    </g>
+    <text x="170" y="122" text-anchor="middle" class="label">人物（立于亮带边缘）</text>
+  <!-- Camera waist level straight-on -->
+  <line x1="258" y1="306" x2="210" y2="122" stroke="#2F667A" stroke-width="3" marker-end="url(#arr-teal)"/>
+  <rect x="304" y="218" width="142" height="24" rx="12" fill="#2F667A"/>
+  <text x="375" y="234" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#FFFFFF;">平行墙面平拍 ↑</text>
+  
+    <g transform="translate(262,326) rotate(-14)">
+      <polygon points="0,-16 14,-28 -14,-28" fill="#2F667A" fill-opacity="0.16" stroke="none"/>
+      <rect x="-15" y="-10" width="30" height="20" rx="4" fill="#1E1D1B" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="-6" y="-14" width="12" height="5" rx="1.5" fill="#2F667A"/>
+      <circle cx="0" cy="0" r="6" fill="#F7F4EF" stroke="#2F667A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="2.2" fill="#1E1D1B"/>
+    </g>
+    <text x="262" y="352" text-anchor="middle" class="label-teal">相机机位</text>
+    <text x="262" y="366" text-anchor="middle" class="label-sm">35–50mm · 腰部高</text>
+  <!-- Distances -->
+  
+    <line x1="170" y1="32" x2="170" y2="72" stroke="#2F667A" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="198.0" y="42.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#2F667A" stroke-width="1"/>
+    <text x="238.0" y="55.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#2F667A;">离墙 0.3–0.6m</text>
+  
+    <line x1="36" y1="206" x2="152" y2="128" stroke="#C98A3C" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="38.0" y="197.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#C98A3C" stroke-width="1"/>
+    <text x="78.0" y="210.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#C98A3C;">距窗 2.0–3.5m</text>
+  
+    <line x1="240" y1="290" x2="198" y2="134" stroke="#2F667A" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="245.0" y="218.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#2F667A" stroke-width="1"/>
+    <text x="285.0" y="231.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#2F667A;">拍距 2.2–3.0m</text>
+
+  </g>
+
+  <!-- Footer strip -->
+  <rect x="30" y="586" width="1140" height="52" rx="10" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <line x1="406" y1="598" x2="406" y2="626" stroke="#DDD6CB" stroke-width="1"/>
+  <line x1="786" y1="598" x2="786" y2="626" stroke="#DDD6CB" stroke-width="1"/>
+  <text x="54" y="608" class="label-teal">机位高度</text>
+  <text x="54" y="625" class="label-sm">人物腰部/肚脐高度水平平拍（显腿长）</text>
+  <text x="426" y="608" class="label-gold">测光与曝光</text>
+  <text x="426" y="625" class="label-sm">以阳光亮斑面部点测光，-0.7 至 -1.0 EV 保高光</text>
+  <text x="806" y="608" class="label-red">核心避坑</text>
+  <text x="806" y="625" class="label-sm">百叶窗条纹切脸/阴影压眼窝会瞬间显老显脏</text>
+</svg>

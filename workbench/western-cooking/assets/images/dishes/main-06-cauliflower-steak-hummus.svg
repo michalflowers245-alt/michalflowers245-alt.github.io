@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="烟熏红椒烤花菜排配鹰嘴豆泥 原创教学插画示意图（非实拍照片）">
+  <defs>
+    <radialGradient id="bg6" cx="50%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#FAF6EE"/>
+      <stop offset="100%" stop-color="#E2D6C3"/>
+    </radialGradient>
+    <radialGradient id="plate6" cx="46%" cy="44%" r="54%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="86%" stop-color="#F2ECE2"/>
+      <stop offset="100%" stop-color="#D6CCB8"/>
+    </radialGradient>
+    <radialGradient id="hummus6" cx="48%" cy="48%" r="56%">
+      <stop offset="0%" stop-color="#EED296"/>
+      <stop offset="70%" stop-color="#DFBC78"/>
+      <stop offset="100%" stop-color="#CEA65E"/>
+    </radialGradient>
+    <linearGradient id="cauli6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E27E3E"/>
+      <stop offset="48%" stop-color="#C85D2A"/>
+      <stop offset="100%" stop-color="#9A3F18"/>
+    </linearGradient>
+    <filter id="shadow6" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2E2316" flood-opacity="0.16"/>
+    </filter>
+    <filter id="piece6" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="7" stdDeviation="7" flood-color="#3A220F" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg6)"/>
+
+  <!-- Large shallow ceramic bowl -->
+  <g filter="url(#shadow6)">
+    <circle cx="600" cy="405" r="306" fill="url(#plate6)" stroke="#D4C7B2" stroke-width="3"/>
+    <circle cx="600" cy="405" r="256" fill="#FCF9F2" stroke="#EBE1D0" stroke-width="2"/>
+  </g>
+
+  <!-- Silky hummus swirl bed -->
+  <g transform="translate(600, 448)">
+    <ellipse cx="0" cy="0" rx="224" ry="158" fill="url(#hummus6)" stroke="#C69D56" stroke-width="2"/>
+    <path d="M -165 -20 C -95 -96, 85 -102, 165 -14 C 110 72, -88 86, -165 -20 Z" fill="none" stroke="#F6E0AD" stroke-width="10" stroke-linecap="round" stroke-opacity="0.62"/>
+    <path d="M -98 -8 C -48 -58, 52 -56, 98 -6 C 58 46, -42 48, -98 -8 Z" fill="none" stroke="#C69546" stroke-width="4" stroke-opacity="0.4"/>
+    <!-- Smoked paprika olive oil drizzle on hummus -->
+    <circle cx="-120" cy="68" r="10" fill="#B84320" fill-opacity="0.72"/>
+    <circle cx="132" cy="52" r="12" fill="#B84320" fill-opacity="0.68"/>
+    <circle cx="-82" cy="92" r="6" fill="#B84320" fill-opacity="0.65"/>
+  </g>
+
+  <!-- Cauliflower Steak 1 (left, showing stem & golden caramelized florets) -->
+  <g filter="url(#piece6)" transform="translate(472, 378) rotate(-14)">
+    <!-- Outer roasted florets silhouette -->
+    <path d="M -132 -12 C -144 -58, -98 -106, -44 -108 C -10 -128, 54 -126, 86 -94 C 134 -88, 152 -36, 130 12 C 118 46, 78 68, 32 70 L 22 130 L -34 130 L -36 68 C -88 64, -124 38, -132 -12 Z" fill="url(#cauli6)"/>
+    <!-- Pale tender inner cross-section of thick stem & branches -->
+    <path d="M -18 122 L -16 42 L -68 6 L -58 -14 L -12 18 L 0 -52 L 18 -50 L 8 18 L 58 -18 L 68 2 L 14 42 L 14 122 Z" fill="#F6E5C6"/>
+    <!-- Charred edge highlights -->
+    <g fill="#5B220A" fill-opacity="0.5">
+      <circle cx="-86" cy="-70" r="16"/>
+      <circle cx="-20" cy="-98" r="18"/>
+      <circle cx="64" cy="-78" r="15"/>
+      <circle cx="106" cy="-22" r="14"/>
+      <circle cx="-102" cy="12" r="13"/>
+    </g>
+    <g fill="#F0B166" fill-opacity="0.45">
+      <circle cx="-54" cy="-54" r="16"/>
+      <circle cx="28" cy="-68" r="18"/>
+      <circle cx="78" cy="-26" r="15"/>
+    </g>
+  </g>
+
+  <!-- Cauliflower Steak 2 (right, overlapping slightly) -->
+  <g filter="url(#piece6)" transform="translate(658, 412) rotate(18) scale(0.92)">
+    <path d="M -126 -14 C -136 -58, -94 -102, -40 -104 C -8 -124, 52 -120, 82 -90 C 128 -84, 146 -32, 124 14 C 112 46, 74 66, 28 68 L 18 124 L -32 124 L -34 64 C -84 62, -118 36, -126 -14 Z" fill="url(#cauli6)"/>
+    <path d="M -16 116 L -14 38 L -64 4 L -54 -14 L -10 16 L 2 -48 L 18 -46 L 8 18 L 54 -16 L 64 2 L 12 40 L 12 116 Z" fill="#F8E8CB"/>
+    <g fill="#5B220A" fill-opacity="0.48">
+      <circle cx="-78" cy="-68" r="14"/>
+      <circle cx="-16" cy="-94" r="16"/>
+      <circle cx="62" cy="-74" r="14"/>
+      <circle cx="102" cy="-16" r="12"/>
+    </g>
+  </g>
+
+  <!-- Blistered cherry tomatoes side -->
+  <g filter="url(#piece6)">
+    <circle cx="792" cy="526" r="24" fill="#CE3D2B"/>
+    <circle cx="785" cy="520" r="9" fill="#F47E6B" fill-opacity="0.65"/>
+    <circle cx="832" cy="488" r="22" fill="#D94B34"/>
+    <circle cx="752" cy="560" r="21" fill="#C63524"/>
+    <circle cx="385" cy="530" r="22" fill="#D4432E"/>
+  </g>
+
+  <!-- Toasted pumpkin seeds & chopped parsley garnish -->
+  <g fill="#4D7841">
+    <ellipse cx="485" cy="552" rx="10" ry="5" transform="rotate(24 485 552)"/>
+    <ellipse cx="526" cy="568" rx="9" ry="5" transform="rotate(-18 526 568)"/>
+    <ellipse cx="642" cy="558" rx="10" ry="5" transform="rotate(14 642 558)"/>
+    <ellipse cx="688" cy="536" rx="9" ry="5" transform="rotate(-32 688 536)"/>
+    <ellipse cx="585" cy="312" rx="9" ry="5" transform="rotate(42 585 312)"/>
+  </g>
+  <g fill="#2F6632">
+    <circle cx="512" cy="458" r="4"/><circle cx="562" cy="486" r="3.5"/><circle cx="614" cy="432" r="4"/>
+    <circle cx="445" cy="368" r="3.5"/><circle cx="676" cy="382" r="3.8"/><circle cx="592" cy="524" r="3.5"/>
+  </g>
+
+  <!-- Dish badge -->
+  <g transform="translate(36, 738)">
+    <rect width="346" height="36" rx="18" fill="#1D1B18" fill-opacity="0.72"/>
+    <text x="18" y="23" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#FFFDF8">原创教学插画示意图 · 非实拍照片</text>
+  </g>
+</svg>

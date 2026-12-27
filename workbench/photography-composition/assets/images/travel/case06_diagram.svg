@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="案例06 湖畔草坪低机位三角形坐姿构图图解">
+  <title>案例06 湖畔草坪低机位三角形坐姿构图图解</title>
+  <desc>人物在左 1/3 形成稳定三角形坐姿，右侧大面积留白给湖面与远山倒影。</desc>
+  <defs>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#C96A3A"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2F6F5E"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#D99B26"/>
+    </marker>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#1C242B" flood-opacity="0.06"/>
+    </filter>
+    <clipPath id="frameClip32"><rect x="0" y="0" width="540" height="360" rx="12"/></clipPath>
+    <clipPath id="frameClip45"><rect x="0" y="0" width="320" height="400" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, -apple-system, sans-serif; }
+    .title { font-size: 26px; font-weight: 700; fill: #1C242B; }
+    .subtitle { font-size: 13.5px; fill: #5E6B75; }
+    .sec { font-size: 15px; font-weight: 700; fill: #1C242B; }
+    .lbl { font-size: 12px; font-weight: 600; }
+    .small { font-size: 11px; fill: #5E6B75; }
+    .chip { font-size: 11.5px; font-weight: 600; }
+  </style>
+  <rect width="1200" height="680" fill="#F7F4EE"/>
+
+  <g transform="translate(40, 26)">
+    <g>
+      <rect x="0" y="0" width="119" height="24" rx="12" fill="#F6E7DE"/>
+      <text x="59.5" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">湖畔草坪 · 06</text>
+    </g>
+    <g>
+      <rect x="108" y="0" width="91" height="24" rx="12" fill="#E3EFEA"/>
+      <text x="153.5" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">横构图 3:2</text>
+    </g>
+    <g>
+      <rect x="208" y="0" width="126" height="24" rx="12" fill="#EEEAE2"/>
+      <text x="271.0" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1C242B">三角形 + 低机位</text>
+    </g>
+    <text x="0" y="54" class="title">案例 06 · 湖畔草坪：低机位三角形坐姿与倒影</text>
+    <text x="0" y="76" class="subtitle">核心原则：摄影师蹲低至距地 50–80cm 与坐姿平视，用三角形坐姿+侧放双腿拍出松弛感</text>
+  </g>
+  <rect x="40" y="122" width="600" height="518" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+  <text x="64" y="152" class="sec">① 取景框构图示意（主体落位 · 辅线 · 留白 · 光线）</text>
+  <rect x="660" y="122" width="500" height="518" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+  <text x="684" y="152" class="sec">② 俯视机位与拍摄方向图（距离 · 角度 · 光源）</text>
+
+  <g transform="translate(70, 178)">
+    <g clip-path="url(#frameClip32)">
+      <linearGradient id="sky6" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#B9D7E8"/><stop offset="100%" stop-color="#F5EFE3"/>
+      </linearGradient>
+      <rect width="540" height="176" fill="url(#sky6)"/>
+      <!-- distant soft hills -->
+      <path d="M 180,176 Q 285,126 390,152 T 540,136 L 540,176 Z" fill="#88A89A"/>
+      <!-- calm lake + reflection -->
+      <rect y="176" width="540" height="84" fill="#6FA1B3"/>
+      <path d="M 180,176 Q 285,212 390,192 T 540,206 L 540,176 Z" fill="#5D8A82" opacity="0.5"/>
+      <!-- lush green meadow -->
+      <path d="M 0,224 Q 210,204 370,256 L 540,360 L 0,360 Z" fill="#6A9153"/>
+      <!-- picnic blanket -->
+      <polygon points="48,320 264,296 300,342 84,358" fill="#EFE4CC" stroke="#D5C4A1"/>
+      <!-- woman sitting in triangle silhouette at left third -->
+      <g>
+        <!-- triangle overlay guide -->
+        <polygon points="154,154 78,320 250,316" fill="#C96A3A" opacity="0.14" stroke="#C96A3A" stroke-width="2.4" stroke-dasharray="6 4"/>
+        <!-- seated dress & sideways legs -->
+        <path d="M 122,256 Q 152,204 182,252 L 244,312 L 88,318 Z" fill="#F8F1E3" stroke="#D9CEB8"/>
+        <circle cx="154" cy="182" r="20" fill="#2F3740"/>
+        <circle cx="164" cy="184" r="13" fill="#ECCAB2"/>
+        <!-- triangle anchor points -->
+        <circle cx="154" cy="154" r="5" fill="#C96A3A"/><circle cx="78" cy="320" r="5" fill="#C96A3A"/><circle cx="250" cy="316" r="5" fill="#C96A3A"/>
+      </g>
+      <!-- blurred foreground wildflowers -->
+      <g opacity="0.82">
+        <ellipse cx="44" cy="354" rx="48" ry="20" fill="#466B36"/>
+        <ellipse cx="386" cy="356" rx="58" ry="18" fill="#4E753D"/>
+        <circle cx="32" cy="342" r="5" fill="#FFFFFF"/><circle cx="72" cy="348" r="4" fill="#F6D569"/>
+        <circle cx="412" cy="344" r="4.5" fill="#FFFFFF"/>
+      </g>
+      <g stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.75">
+      <line x1="180.0" y1="0" x2="180.0" y2="360"/>
+      <line x1="360.0" y1="0" x2="360.0" y2="360"/>
+      <line x1="0" y1="120.0" x2="540" y2="120.0"/>
+      <line x1="0" y1="240.0" x2="540" y2="240.0"/>
+    </g>
+      <line x1="184" y1="182" x2="366" y2="176" stroke="#C96A3A" stroke-width="2.5" marker-end="url(#arrowAccent)"/>
+    </g>
+    <rect width="540" height="360" rx="12" fill="none" stroke="#DED8CC" stroke-width="1.5"/>
+    <g>
+      <rect x="260" y="34" width="233" height="24" rx="12" fill="rgba(255,255,255,0.9)"/>
+      <text x="376.5" y="50.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1C242B">右侧 2/3 留白：湖面 + 远山倒影</text>
+    </g>
+    <g>
+      <rect x="116" y="120" width="162" height="24" rx="12" fill="#C96A3A"/>
+      <text x="197.0" y="136.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#FFFFFF">稳定三角形顶点（头）</text>
+    </g>
+    <g>
+      <rect x="22" y="314" width="205" height="24" rx="12" fill="rgba(255,255,255,0.92)"/>
+      <text x="124.5" y="330.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">脚尖朝侧 · 绝不鞋底对镜头</text>
+    </g>
+    <text x="0" y="392" font-size="12.5" font-weight="700" fill="#1C242B">机位铁律：</text>
+    <text x="72" y="392" font-size="12" fill="#5E6B75">拍坐姿必须蹲低！站着俯拍会把人拍成五五开短腿，蹲低平视立刻自然舒展</text>
+    <text x="0" y="416" font-size="12.5" font-weight="700" fill="#2F6F5E">前景加分：</text>
+    <text x="72" y="416" font-size="12" fill="#5E6B75">手机底部贴近小草/野花拍摄，柔焦前景会让野餐湖畔画面瞬间有电影感</text>
+  </g>
+
+  <g>
+    <rect x="684" y="170" width="452" height="314" rx="12" fill="#FBF9F5" stroke="#DED8CC"/>
+    <!-- subtle grid -->
+    <g stroke="#EAE4D8" stroke-width="1">
+      <line x1="774" y1="170" x2="774" y2="484"/><line x1="864" y1="170" x2="864" y2="484"/>
+      <line x1="954" y1="170" x2="954" y2="484"/><line x1="1044" y1="170" x2="1044" y2="484"/>
+      <line x1="684" y1="248" x2="1136" y2="248"/><line x1="684" y1="326" x2="1136" y2="326"/>
+      <line x1="684" y1="404" x2="1136" y2="404"/>
+    </g>
+    <rect x="684" y="170" width="452" height="72" fill="#DCECEF"/><text x="910" y="206" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4C7B8C">平静湖面与远山倒影（右侧舒展）</text><polygon points="790,264 934,254 948,334 800,342" fill="#EFE4CC" stroke="#D5C4A1"/>
+    <g>
+      <circle cx="1062" cy="294" r="8" fill="#D99B26"/>
+      <line x1="1073.0" y1="294.0" x2="1078.0" y2="294.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1069.8" y1="301.8" x2="1073.3" y2="305.3" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1062.0" y1="305.0" x2="1062.0" y2="310.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1054.2" y1="301.8" x2="1050.7" y2="305.3" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1051.0" y1="294.0" x2="1046.0" y2="294.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1054.2" y1="286.2" x2="1050.7" y2="282.7" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1062.0" y1="283.0" x2="1062.0" y2="278.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1069.8" y1="286.2" x2="1073.3" y2="282.7" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/>
+      <text x="1062" y="324" text-anchor="middle" font-size="11" font-weight="600" fill="#9A6B10">午后柔侧光</text>
+    </g><line x1="1038" y1="294" x2="890" y2="292" stroke="#D99B26" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrowGold)"/>
+    <!-- sightline cam -> subj -->
+    <line x1="886" y1="414" x2="858" y2="292" stroke="#2F6F5E" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrowGreen)"/>
+    <g transform="translate(886,414) rotate(-8)">
+      <polygon points="0,-16 -38,-68 38,-68" fill="#2F6F5E" opacity="0.11"/>
+      <line x1="0" y1="-16" x2="-38" y2="-68" stroke="#2F6F5E" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"/>
+      <line x1="0" y1="-16" x2="38" y2="-68" stroke="#2F6F5E" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"/>
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#2F6F5E"/>
+      <polygon points="-9,-12 -6,-18 6,-18 9,-12" fill="#2F6F5E"/>
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" opacity="0.92"/>
+      <circle cx="0" cy="0" r="3.5" fill="#1C242B"/>
+    </g>
+    <g transform="translate(858,292) rotate(55)">
+      <path d="M 0,-22 L -16,-48 L 16,-48 Z" fill="#C96A3A" opacity="0.16"/>
+      <ellipse cx="0" cy="2" rx="22" ry="11" fill="#C96A3A" opacity="0.28" stroke="#C96A3A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="10.5" fill="#C96A3A"/>
+      <line x1="0" y1="-10" x2="0" y2="-28" stroke="#C96A3A" stroke-width="2.5" marker-end="url(#arrowAccent)"/>
+    </g>
+    <!-- labels -->
+    <rect x="832.0" y="340.0" width="80" height="22" rx="11" fill="#FFFFFF" stroke="#2F6F5E" stroke-width="1.2"/>
+    <text x="872.0" y="355.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2F6F5E">2–3 m</text>
+    <text x="886" y="444" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">摄影师机位</text>
+    <text x="858" y="326" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">人物站位</text>
+    <!-- parameter pills row -->
+    <rect x="684" y="496" width="144" height="36" rx="8" fill="#E3EFEA"/>
+    <text x="756" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">建议焦段 / 手机倍率</text>
+    <text x="756" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#2F6F5E">35–50mm (1.5–2x)</text>
+    <rect x="838" y="496" width="144" height="36" rx="8" fill="#F6E7DE"/>
+    <text x="910" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">机位高度与角度</text>
+    <text x="910" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#C96A3A">蹲低 50–80cm</text>
+    <rect x="992" y="496" width="144" height="36" rx="8" fill="#FBF2DB"/>
+    <text x="1064" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">推荐拍摄距离</text>
+    <text x="1064" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#9A6B10">2–3 m</text>
+    <circle cx="692" cy="552" r="3.5" fill="#2F6F5E"/><text x="704" y="556" font-size="12" fill="#1C242B">坐姿双腿自然侧折叠向右侧，避免正面对镜头拍到鞋底。</text><circle cx="692" cy="576" r="3.5" fill="#2F6F5E"/><text x="704" y="580" font-size="12" fill="#1C242B">拍摄前清理野餐布旁塑料袋、纸巾和水瓶，保证氛围洁净。</text><circle cx="692" cy="600" r="3.5" fill="#2F6F5E"/><text x="704" y="604" font-size="12" fill="#1C242B">草地暖反光可柔和补亮面部阴影，皮肤显得自然清新。</text>
+  </g>
+<text x="1160" y="664" text-anchor="end" font-size="11" fill="#5E6B75">纯矢量构图教学图解 · 供摄影构图演示网站整合复用（非实拍照片）</text></svg>

@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="案例03 公园林荫前景虚化框式构图图解">
+  <title>案例03 公园林荫前景虚化框式构图图解</title>
+  <desc>镜头贴近前景花叶制造柔焦画框，人物清晰落在留白开口处。</desc>
+  <defs>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#C96A3A"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2F6F5E"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#D99B26"/>
+    </marker>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#1C242B" flood-opacity="0.06"/>
+    </filter>
+    <clipPath id="frameClip32"><rect x="0" y="0" width="540" height="360" rx="12"/></clipPath>
+    <clipPath id="frameClip45"><rect x="0" y="0" width="320" height="400" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, -apple-system, sans-serif; }
+    .title { font-size: 26px; font-weight: 700; fill: #1C242B; }
+    .subtitle { font-size: 13.5px; fill: #5E6B75; }
+    .sec { font-size: 15px; font-weight: 700; fill: #1C242B; }
+    .lbl { font-size: 12px; font-weight: 600; }
+    .small { font-size: 11px; fill: #5E6B75; }
+    .chip { font-size: 11.5px; font-weight: 600; }
+  </style>
+  <rect width="1200" height="680" fill="#F7F4EE"/>
+
+  <g transform="translate(40, 26)">
+    <g>
+      <rect x="0" y="0" width="91" height="24" rx="12" fill="#F6E7DE"/>
+      <text x="45.5" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">公园 · 03</text>
+    </g>
+    <g>
+      <rect x="108" y="0" width="91" height="24" rx="12" fill="#E3EFEA"/>
+      <text x="153.5" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">竖构图 3:4</text>
+    </g>
+    <g>
+      <rect x="208" y="0" width="126" height="24" rx="12" fill="#EEEAE2"/>
+      <text x="271.0" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1C242B">框式构图 + 长焦</text>
+    </g>
+    <text x="0" y="54" class="title">案例 03 · 公园林荫：前景虚化框式构图</text>
+    <text x="0" y="76" class="subtitle">核心原则：镜头贴近树叶 20–40cm 虚化成天然画框，让眼睛躲开正午斑驳树影</text>
+  </g>
+  <rect x="40" y="122" width="600" height="518" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+  <text x="64" y="152" class="sec">① 取景框构图示意（主体落位 · 辅线 · 留白 · 光线）</text>
+  <rect x="660" y="122" width="500" height="518" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+  <text x="684" y="152" class="sec">② 俯视机位与拍摄方向图（距离 · 角度 · 光源）</text>
+
+  <g transform="translate(180, 174)">
+    <g clip-path="url(#frameClip45)">
+      <linearGradient id="parkBg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#8FA986"/><stop offset="100%" stop-color="#587054"/>
+      </linearGradient>
+      <rect width="320" height="400" fill="url(#parkBg)"/>
+      <!-- dreamy bokeh spots -->
+      <g fill="#FBF2DB" opacity="0.32">
+        <circle cx="96" cy="96" r="24"/><circle cx="152" cy="64" r="18"/><circle cx="248" cy="118" r="28"/>
+        <circle cx="222" cy="184" r="16"/><circle cx="122" cy="212" r="20"/><circle cx="268" cy="260" r="14"/>
+      </g>
+      <!-- wooden bench -->
+      <rect x="64" y="294" width="212" height="16" rx="3" fill="#8C6239"/>
+      <rect x="78" y="310" width="12" height="58" fill="#634427"/><rect x="252" y="310" width="12" height="58" fill="#634427"/>
+      <!-- seated woman slightly right of center (x=184) -->
+      <g transform="translate(184, 212)">
+        <rect x="-40" y="-66" width="80" height="172" rx="10" fill="none" stroke="#C96A3A" stroke-width="2.4" stroke-dasharray="6 4"/>
+        <path d="M -20,-8 L 22,-8 L 28,84 L -26,84 Z" fill="#EFE4D2"/>
+        <path d="M -18,84 L -12,138 M 10,84 L 22,136" stroke="#3D4C56" stroke-width="11" stroke-linecap="round"/>
+        <!-- coffee cup -->
+        <rect x="-26" y="16" width="13" height="20" rx="2" fill="#FFFFFF" opacity="0.92"/>
+        <!-- head -->
+        <circle cx="0" cy="-34" r="18" fill="#2F3740"/>
+        <circle cx="-4" cy="-32" r="13" fill="#ECCAB2"/>
+      </g>
+      <!-- foreground blurred foliage frame -->
+      <g opacity="0.78">
+        <ellipse cx="32" cy="40" rx="68" ry="52" fill="#2F593A"/>
+        <ellipse cx="110" cy="14" rx="56" ry="34" fill="#3E6E47"/>
+        <ellipse cx="268" cy="24" rx="76" ry="42" fill="#2F593A"/>
+        <ellipse cx="14" cy="182" rx="46" ry="88" fill="#3E6E47"/>
+        <ellipse cx="36" cy="368" rx="72" ry="58" fill="#2A4D33"/>
+        <ellipse cx="294" cy="356" rx="64" ry="56" fill="#3E6E47"/>
+        <!-- blossoms -->
+        <circle cx="70" cy="64" r="9" fill="#FFFFFF" opacity="0.9"/>
+        <circle cx="48" cy="128" r="7" fill="#FFFFFF" opacity="0.85"/>
+        <circle cx="242" cy="54" r="8" fill="#FFFFFF" opacity="0.88"/>
+        <circle cx="272" cy="316" r="9" fill="#FFFFFF" opacity="0.8"/>
+      </g>
+      <!-- opening frame highlight -->
+      <rect x="86" y="88" width="194" height="232" rx="24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="7 5" opacity="0.88"/>
+      <!-- gaze line left -->
+      <line x1="168" y1="180" x2="108" y2="180" stroke="#C96A3A" stroke-width="2.4" marker-end="url(#arrowAccent)"/>
+    </g>
+    <rect width="320" height="400" rx="12" fill="none" stroke="#DED8CC" stroke-width="1.5"/>
+    <g>
+      <rect x="-118" y="52" width="183" height="24" rx="12" fill="#E3EFEA"/>
+      <text x="-26.5" y="68.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">前景树叶距镜头 20–40cm</text>
+    </g>
+    <g>
+      <rect x="-118" y="174" width="162" height="24" rx="12" fill="#F6E7DE"/>
+      <text x="-37.0" y="190.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">虚化边框：不遮挡眼睛</text>
+    </g>
+    <g>
+      <rect x="200" y="146" width="176" height="24" rx="12" fill="rgba(255,255,255,0.92)"/>
+      <text x="288.0" y="162.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1C242B">开放阴影：肤色均匀通透</text>
+    </g>
+    <text x="-112" y="428" font-size="12" fill="#5E6B75">取景诀窍：用手机 3x / 相机 85mm 长焦退后拍，前景绿叶会自动融化成奶油感画框。</text>
+  </g>
+
+  <g>
+    <rect x="684" y="170" width="452" height="314" rx="12" fill="#FBF9F5" stroke="#DED8CC"/>
+    <!-- subtle grid -->
+    <g stroke="#EAE4D8" stroke-width="1">
+      <line x1="774" y1="170" x2="774" y2="484"/><line x1="864" y1="170" x2="864" y2="484"/>
+      <line x1="954" y1="170" x2="954" y2="484"/><line x1="1044" y1="170" x2="1044" y2="484"/>
+      <line x1="684" y1="248" x2="1136" y2="248"/><line x1="684" y1="326" x2="1136" y2="326"/>
+      <line x1="684" y1="404" x2="1136" y2="404"/>
+    </g>
+    <rect x="708" y="182" width="404" height="36" rx="10" fill="#DDE9DA"/><text x="910" y="205" text-anchor="middle" font-size="11.5" font-weight="700" fill="#3E6E47">深层公园绿荫背景（距人物 8m+，产生光斑虚化）</text><ellipse cx="868" cy="378" rx="34" ry="12" fill="#3E6E47" opacity="0.65"/><ellipse cx="956" cy="384" rx="28" ry="10" fill="#2F593A" opacity="0.65"/><rect x="810" y="385" width="200" height="20" rx="10" fill="#FFFFFF" opacity="0.92"/><text x="910" y="399" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2F593A">前景虚化叶丛（距镜头 20–40cm）</text>
+    <g>
+      <circle cx="1062" cy="232" r="8" fill="#D99B26"/>
+      <line x1="1073.0" y1="232.0" x2="1078.0" y2="232.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1069.8" y1="239.8" x2="1073.3" y2="243.3" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1062.0" y1="243.0" x2="1062.0" y2="248.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1054.2" y1="239.8" x2="1050.7" y2="243.3" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1051.0" y1="232.0" x2="1046.0" y2="232.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1054.2" y1="224.2" x2="1050.7" y2="220.7" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1062.0" y1="221.0" x2="1062.0" y2="216.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1069.8" y1="224.2" x2="1073.3" y2="220.7" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/>
+      <text x="1062" y="262" text-anchor="middle" font-size="11" font-weight="600" fill="#9A6B10">树冠过滤柔光</text>
+    </g><line x1="1038" y1="242" x2="942" y2="264" stroke="#D99B26" stroke-width="2" stroke-dasharray="4 4" marker-end="url(#arrowGold)"/>
+    <!-- sightline cam -> subj -->
+    <line x1="910" y1="432" x2="910" y2="266" stroke="#2F6F5E" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrowGreen)"/>
+    <g transform="translate(910,432) rotate(0)">
+      <polygon points="0,-16 -38,-68 38,-68" fill="#2F6F5E" opacity="0.11"/>
+      <line x1="0" y1="-16" x2="-38" y2="-68" stroke="#2F6F5E" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"/>
+      <line x1="0" y1="-16" x2="38" y2="-68" stroke="#2F6F5E" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"/>
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#2F6F5E"/>
+      <polygon points="-9,-12 -6,-18 6,-18 9,-12" fill="#2F6F5E"/>
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" opacity="0.92"/>
+      <circle cx="0" cy="0" r="3.5" fill="#1C242B"/>
+    </g>
+    <g transform="translate(910,266) rotate(-35)">
+      <path d="M 0,-22 L -16,-48 L 16,-48 Z" fill="#C96A3A" opacity="0.16"/>
+      <ellipse cx="0" cy="2" rx="22" ry="11" fill="#C96A3A" opacity="0.28" stroke="#C96A3A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="10.5" fill="#C96A3A"/>
+      <line x1="0" y1="-10" x2="0" y2="-28" stroke="#C96A3A" stroke-width="2.5" marker-end="url(#arrowAccent)"/>
+    </g>
+    <!-- labels -->
+    <rect x="870.0" y="336.0" width="80" height="22" rx="11" fill="#FFFFFF" stroke="#2F6F5E" stroke-width="1.2"/>
+    <text x="910.0" y="351.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2F6F5E">3–5 m</text>
+    <text x="910" y="462" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">摄影师机位</text>
+    <text x="910" y="300" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">人物站位</text>
+    <!-- parameter pills row -->
+    <rect x="684" y="496" width="144" height="36" rx="8" fill="#E3EFEA"/>
+    <text x="756" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">建议焦段 / 手机倍率</text>
+    <text x="756" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#2F6F5E">85mm (手机 3x)</text>
+    <rect x="838" y="496" width="144" height="36" rx="8" fill="#F6E7DE"/>
+    <text x="910" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">机位高度与角度</text>
+    <text x="910" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#C96A3A">与眼平视</text>
+    <rect x="992" y="496" width="144" height="36" rx="8" fill="#FBF2DB"/>
+    <text x="1064" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">推荐拍摄距离</text>
+    <text x="1064" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#9A6B10">3–5 m</text>
+    <circle cx="692" cy="552" r="3.5" fill="#2F6F5E"/><text x="704" y="556" font-size="12" fill="#1C242B">选树荫边缘“开放阴影”位置，避开斑驳花脸与熊猫眼。</text><circle cx="692" cy="576" r="3.5" fill="#2F6F5E"/><text x="704" y="580" font-size="12" fill="#1C242B">把花叶放在镜头前斜边，边看屏幕边挪动留出清晰面部开口。</text><circle cx="692" cy="600" r="3.5" fill="#2F6F5E"/><text x="704" y="604" font-size="12" fill="#1C242B">手持冰美式或书本，视线略偏离镜头 15° 更显松弛自然。</text>
+  </g>
+<text x="1160" y="664" text-anchor="end" font-size="11" fill="#5E6B75">纯矢量构图教学图解 · 供摄影构图演示网站整合复用（非实拍照片）</text></svg>

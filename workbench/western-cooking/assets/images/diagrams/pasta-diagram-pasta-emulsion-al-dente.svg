@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="煮面水乳化机制与 Al Dente 熟度切面对比">
+  <style>text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; }</style>
+  <rect width="1200" height="680" fill="#FAF7F2"/>
+  <rect x="28" y="24" width="1144" height="632" rx="22" fill="#FFFDF9" stroke="#E5DEC9" stroke-width="2"/>
+
+  <rect x="64" y="52" width="144" height="30" rx="15" fill="#3F624D"/>
+  <text x="136" y="72" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">核心技法 01</text>
+  <text x="64" y="118" font-size="30" font-weight="800" fill="#222422">煮面水乳化机制与 Al Dente 横截面判据</text>
+  <text x="64" y="146" font-size="14.5" fill="#5D625C">低油也能把酱汁牢牢裹在面条上的关键：淀粉浓度 + 提前 1–2 分钟捞出 + 锅内翻拌</text>
+
+  <!-- Top Section: Emulsion comparison -->
+  <rect x="64" y="172" width="1072" height="202" rx="16" fill="#F6F1E8" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="90" y="204" font-size="16" font-weight="700" fill="#2E4C3B">A. 为什么不要把煮面水全倒掉？（乳化过程对比）</text>
+
+  <!-- Box 1: No emulsion -->
+  <rect x="90" y="220" width="290" height="132" rx="12" fill="#FFFFFF" stroke="#E5BFB0" stroke-width="1.4"/>
+  <text x="235" y="248" font-size="14.5" font-weight="700" fill="#A64023" text-anchor="middle">错误：沥干直接浇油/酱</text>
+  <ellipse cx="235" cy="296" rx="76" ry="24" fill="#F3E5B5" stroke="#C9A86A" stroke-width="1.5"/>
+  <path d="M180,296 Q235,314 290,296" fill="#E3B13E" opacity="0.7"/>
+  <circle cx="205" cy="288" r="8" fill="#E3B13E"/><circle cx="238" cy="285" r="7" fill="#E3B13E"/><circle cx="268" cy="291" r="8" fill="#E3B13E"/>
+  <text x="235" y="338" font-size="12.5" fill="#5D625C" text-anchor="middle">油水分离 → 表面油亮但挂不住，碗底积油</text>
+
+  <!-- Arrow -->
+  <path d="M396,286 L432,286" stroke="#3F624D" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="432,279 448,286 432,293" fill="#3F624D"/>
+
+  <!-- Box 2: Emulsion equation -->
+  <rect x="462" y="220" width="320" height="132" rx="12" fill="#FFFFFF" stroke="#B9CCB8" stroke-width="1.4"/>
+  <text x="622" y="248" font-size="14.5" font-weight="700" fill="#2E4C3B" text-anchor="middle">桥接：淀粉水 + 橄榄油/奶酪 + 翻拌</text>
+  <circle cx="536" cy="292" r="24" fill="#DCE9EB" stroke="#4D7E8A" stroke-width="1.5"/>
+  <text x="536" y="297" font-size="12.5" font-weight="700" fill="#2F5963" text-anchor="middle">淀粉水</text>
+  <text x="578" y="298" font-size="22" font-weight="700" fill="#3F624D" text-anchor="middle">+</text>
+  <circle cx="620" cy="292" r="24" fill="#FBEBC8" stroke="#C98A1C" stroke-width="1.5"/>
+  <text x="620" y="297" font-size="12.5" font-weight="700" fill="#8C6018" text-anchor="middle">少量油</text>
+  <text x="664" y="298" font-size="22" font-weight="700" fill="#3F624D" text-anchor="middle">+</text>
+  <circle cx="708" cy="292" r="24" fill="#E8F0E6" stroke="#3F624D" stroke-width="1.5"/>
+  <text x="708" y="297" font-size="12.5" font-weight="700" fill="#2E4C3B" text-anchor="middle">翻拌</text>
+  <text x="622" y="338" font-size="12.5" fill="#5D625C" text-anchor="middle">2人份用 1.2–1.5L 水煮面，留 120–150ml</text>
+
+  <!-- Arrow -->
+  <path d="M798,286 L834,286" stroke="#3F624D" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="834,279 850,286 834,293" fill="#3F624D"/>
+
+  <!-- Box 3: Smooth emulsion -->
+  <rect x="864" y="220" width="246" height="132" rx="12" fill="#F2F6F0" stroke="#3F624D" stroke-width="1.6"/>
+  <text x="987" y="248" font-size="14.5" font-weight="700" fill="#2E4C3B" text-anchor="middle">理想：顺滑薄汁包裹面体</text>
+  <path d="M908,292 C932,272 968,312 994,288 C1020,264 1044,306 1068,288" fill="none" stroke="#C89F5C" stroke-width="18" stroke-linecap="round"/>
+  <path d="M908,292 C932,272 968,312 994,288 C1020,264 1044,306 1068,288" fill="none" stroke="#F7EFD6" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+  <text x="987" y="338" font-size="12.5" fill="#2E4C3B" text-anchor="middle">微乳光泽挂汁，碗底仅留少许浓润汁</text>
+
+  <!-- Bottom Section: Al Dente 3 states -->
+  <rect x="64" y="392" width="1072" height="184" rx="16" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="90" y="424" font-size="16" font-weight="700" fill="#2E4C3B">B. 咬断看横截面：3 种意面熟度对比</text>
+
+  <!-- Undercooked -->
+  <rect x="90" y="440" width="320" height="118" rx="12" fill="#FFF7F4" stroke="#E5BFB0" stroke-width="1.3"/>
+  <circle cx="154" cy="499" r="34" fill="#D5B06C" stroke="#A68243" stroke-width="2"/>
+  <circle cx="154" cy="499" r="20" fill="#FFFDF7"/>
+  <text x="208" y="482" font-size="15.5" font-weight="700" fill="#A64023">夹生（过早捞）</text>
+  <text x="208" y="506" font-size="12.5" fill="#5D625C">中心大片白色生硬芯</text>
+  <text x="208" y="528" font-size="12.5" fill="#5D625C">嚼着硬脆、有明显生粉味</text>
+
+  <!-- Al dente -->
+  <rect x="440" y="440" width="320" height="118" rx="12" fill="#F2F6F0" stroke="#3F624D" stroke-width="2"/>
+  <circle cx="504" cy="499" r="34" fill="#D5B06C" stroke="#3F624D" stroke-width="2.5"/>
+  <circle cx="504" cy="499" r="5" fill="#FFFDF7"/>
+  <text x="558" y="482" font-size="15.5" font-weight="700" fill="#2E4C3B">理想 Al Dente ✓</text>
+  <text x="558" y="506" font-size="12.5" fill="#2E4C3B">仅剩针尖大小浅色微芯</text>
+  <text x="558" y="528" font-size="12.5" fill="#2E4C3B">进酱锅收汁 1–2 分钟正好熟透</text>
+
+  <!-- Overcooked -->
+  <rect x="790" y="440" width="320" height="118" rx="12" fill="#F8F5EE" stroke="#D9D0C1" stroke-width="1.3"/>
+  <circle cx="854" cy="499" r="38" fill="#E6D2A3" stroke="#C3AE7D" stroke-width="1.5" opacity="0.85"/>
+  <text x="908" y="482" font-size="15.5" font-weight="700" fill="#6B6559">过软（煮太久）</text>
+  <text x="908" y="506" font-size="12.5" fill="#5D625C">截面胀大发白、无硬芯</text>
+  <text x="908" y="528" font-size="12.5" fill="#5D625C">绵烂易断、拌炒时易糊成团</text>
+
+  <!-- Footer -->
+  <line x1="64" y1="596" x2="1132" y2="596" stroke="#E6DEC8" stroke-width="1.2"/>
+  <text x="64" y="624" font-size="12.5" fill="#696D67">技术参考：Serious Eats — The Right Way to Sauce Pasta ｜ 敏感调料提示：帕玛森与青酱务必关火离灶后拌入</text>
+  <rect x="876" y="604" width="256" height="34" rx="17" fill="#222422"/>
+  <text x="1004" y="626" font-size="13" font-weight="700" fill="#FAF7F2" text-anchor="middle">原创教学示意图 · 非实拍照片</text>
+</svg>

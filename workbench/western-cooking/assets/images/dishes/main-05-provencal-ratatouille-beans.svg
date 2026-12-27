@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="法式烤普罗旺斯炖菜配白豆 原创教学插画示意图（非实拍照片）">
+  <defs>
+    <radialGradient id="bg5" cx="50%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#F8F3EA"/>
+      <stop offset="100%" stop-color="#DECFC0"/>
+    </radialGradient>
+    <linearGradient id="dish5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C86D4A"/>
+      <stop offset="100%" stop-color="#8C4128"/>
+    </linearGradient>
+    <radialGradient id="sauce5" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#D75832"/>
+      <stop offset="70%" stop-color="#B54022"/>
+      <stop offset="100%" stop-color="#8E2D18"/>
+    </radialGradient>
+    <filter id="shadow5" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#2E1E14" flood-opacity="0.2"/>
+    </filter>
+    <filter id="piece5" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#2D160B" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg5)"/>
+
+  <!-- Terracotta oval baking dish with handles -->
+  <g filter="url(#shadow5)">
+    <rect x="165" y="348" width="90" height="104" rx="28" fill="#A64E30"/>
+    <rect x="945" y="348" width="90" height="104" rx="28" fill="#A64E30"/>
+    <rect x="210" y="138" width="780" height="524" rx="190" fill="url(#dish5)" stroke="#E3A385" stroke-width="4"/>
+    <rect x="248" y="176" width="704" height="448" rx="158" fill="url(#sauce5)"/>
+  </g>
+
+  <!-- Roasted eggplant cubes -->
+  <g filter="url(#piece5)">
+    <g transform="translate(385, 315) rotate(-14)">
+      <rect x="-42" y="-34" width="84" height="68" rx="14" fill="#5A2F5E"/>
+      <rect x="-32" y="-24" width="64" height="48" rx="10" fill="#B68B66"/>
+    </g>
+    <g transform="translate(495, 488) rotate(22)">
+      <rect x="-40" y="-32" width="80" height="64" rx="14" fill="#542B58"/>
+      <rect x="-30" y="-22" width="60" height="44" rx="10" fill="#BC916C"/>
+    </g>
+    <g transform="translate(722, 342) rotate(-22)">
+      <rect x="-42" y="-34" width="84" height="68" rx="14" fill="#5A2F5E"/>
+      <rect x="-32" y="-24" width="64" height="48" rx="10" fill="#B88E68"/>
+    </g>
+    <g transform="translate(362, 470) rotate(12)">
+      <rect x="-38" y="-30" width="76" height="60" rx="12" fill="#512854"/>
+      <rect x="-28" y="-20" width="56" height="40" rx="8" fill="#C49A74"/>
+    </g>
+  </g>
+
+  <!-- Roasted zucchini slices -->
+  <g filter="url(#piece5)">
+    <g transform="translate(502, 280) rotate(15)">
+      <ellipse rx="46" ry="38" fill="#467C42"/>
+      <ellipse rx="36" ry="28" fill="#E8E4A8"/>
+    </g>
+    <g transform="translate(612, 385) rotate(-18)">
+      <ellipse rx="44" ry="36" fill="#3D7039"/>
+      <ellipse rx="34" ry="26" fill="#E6E1A2"/>
+    </g>
+    <g transform="translate(822, 452) rotate(24)">
+      <ellipse rx="44" ry="34" fill="#487E44"/>
+      <ellipse rx="34" ry="25" fill="#E8E4A8"/>
+    </g>
+    <g transform="translate(425, 404) rotate(-8)">
+      <ellipse rx="42" ry="34" fill="#3F743B"/>
+      <ellipse rx="32" ry="24" fill="#E4DF9E"/>
+    </g>
+  </g>
+
+  <!-- Red & yellow roasted peppers -->
+  <g filter="url(#piece5)">
+    <rect x="572" y="232" width="84" height="48" rx="16" transform="rotate(-14 614 256)" fill="#E6AE2B"/>
+    <rect x="668" y="485" width="88" height="50" rx="16" transform="rotate(18 712 510)" fill="#EAB434"/>
+    <rect x="780" y="268" width="80" height="48" rx="16" transform="rotate(28 820 292)" fill="#D2432A"/>
+    <rect x="528" y="346" width="76" height="46" rx="14" transform="rotate(-28 566 369)" fill="#ECBA3E"/>
+  </g>
+
+  <!-- Burst cherry tomatoes -->
+  <g filter="url(#piece5)">
+    <circle cx="755" cy="245" r="28" fill="#D23522"/>
+    <circle cx="748" cy="238" r="10" fill="#F27260" fill-opacity="0.72"/>
+    <circle cx="445" cy="252" r="26" fill="#CC311F"/>
+    <circle cx="848" cy="368" r="28" fill="#D83B28"/>
+    <circle cx="628" cy="542" r="27" fill="#C92E1C"/>
+    <circle cx="332" cy="378" r="26" fill="#D63B27"/>
+    <circle cx="788" cy="534" r="25" fill="#D13624"/>
+  </g>
+
+  <!-- Creamy white cannellini beans (plant protein zone) -->
+  <g filter="url(#piece5)" fill="#F7EEDB" stroke="#D5C2A1" stroke-width="2">
+    <ellipse cx="705" cy="435" rx="22" ry="13" transform="rotate(-24 705 435)"/>
+    <ellipse cx="748" cy="458" rx="21" ry="13" transform="rotate(18 748 458)"/>
+    <ellipse cx="672" cy="462" rx="20" ry="12" transform="rotate(42 672 462)"/>
+    <ellipse cx="732" cy="410" rx="20" ry="12" transform="rotate(-8 732 410)"/>
+    <ellipse cx="566" cy="466" rx="21" ry="13" transform="rotate(-32 566 466)"/>
+    <ellipse cx="595" cy="494" rx="20" ry="12" transform="rotate(14 595 494)"/>
+    <ellipse cx="792" cy="492" rx="21" ry="13" transform="rotate(-12 792 492)"/>
+    <ellipse cx="534" cy="422" rx="20" ry="12" transform="rotate(28 534 422)"/>
+  </g>
+
+  <!-- Caramelized garlic cloves -->
+  <g fill="#E9CBA0" stroke="#C59862" stroke-width="2">
+    <ellipse cx="654" cy="296" rx="20" ry="14" transform="rotate(16 654 296)"/>
+    <ellipse cx="430" cy="536" rx="20" ry="14" transform="rotate(-22 430 536)"/>
+  </g>
+
+  <!-- Fresh torn basil leaves -->
+  <g filter="url(#piece5)" fill="#3F7F3B">
+    <path d="M 552 308 C 578 272, 622 278, 628 312 C 598 334, 566 328, 552 308 Z"/>
+    <path d="M 652 406 C 678 372, 718 380, 722 412 C 694 432, 666 426, 652 406 Z"/>
+    <path d="M 465 446 C 440 476, 404 474, 400 442 C 424 424, 452 428, 465 446 Z"/>
+    <path d="M 762 325 C 790 296, 822 304, 824 334 C 798 352, 774 344, 762 325 Z"/>
+  </g>
+
+  <!-- Dish badge -->
+  <g transform="translate(36, 738)">
+    <rect width="346" height="36" rx="18" fill="#1D1B18" fill-opacity="0.72"/>
+    <text x="18" y="23" font-family="PingFang SC, Hiragino Sans GB, sans-serif" font-size="14" font-weight="600" fill="#FFFDF8">原创教学插画示意图 · 非实拍照片</text>
+  </g>
+</svg>

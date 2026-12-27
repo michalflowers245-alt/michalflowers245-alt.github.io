@@ -1,0 +1,111 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="蒜香百里香嫩煎口蘑芦笋原创矢量案例示意图">
+  <defs>
+    <radialGradient id="bg07" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FAF7F1"/>
+      <stop offset="100%" stop-color="#E6DFD2"/>
+    </radialGradient>
+    <filter id="sh07" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#53493B" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg07)"/>
+  <path d="M0 570 L1200 545 L1200 900 L0 900 Z" fill="#DBD3C4" opacity="0.48"/>
+
+  <!-- Dish -->
+  <g filter="url(#sh07)">
+    <ellipse cx="600" cy="465" rx="390" ry="235" fill="#FBF9F4" stroke="#DCD5C6" stroke-width="4"/>
+    <ellipse cx="600" cy="465" rx="350" ry="198" fill="#F4F0E7"/>
+  </g>
+
+  <!-- Diagonally cut bright green asparagus spears -->
+  <g stroke="#2C5E31" stroke-width="2">
+    <path d="M350 430 L500 365 L514 385 L364 450 Z" fill="#5DA34A"/>
+    <path d="M440 535 L600 445 L616 465 L456 555 Z" fill="#68B052"/>
+    <path d="M620 400 L785 352 L796 372 L631 420 Z" fill="#549942"/>
+    <path d="M565 552 L748 486 L760 506 L577 572 Z" fill="#5DA34A"/>
+    <path d="M490 422 L660 356 L672 374 L502 440 Z" fill="#68B052"/>
+    <!-- Asparagus tips -->
+    <ellipse cx="508" cy="374" rx="18" ry="9" fill="#3E7A34" transform="rotate(-24 508 374)"/>
+    <ellipse cx="792" cy="361" rx="19" ry="9" fill="#3E7A34" transform="rotate(-16 792 361)"/>
+    <ellipse cx="754" cy="495" rx="18" ry="9" fill="#3E7A34" transform="rotate(-20 754 495)"/>
+  </g>
+
+  <!-- Golden seared sliced cremini mushrooms (NOT gray/wet) -->
+  <g stroke="#7A4C24" stroke-width="2">
+    <!-- Mushroom slice 1 -->
+    <g transform="translate(425,470) rotate(-18)">
+      <path d="M-38 4 Q-38 -36 0 -36 Q38 -36 38 4 Q20 10 14 26 Q0 30 -14 26 Q-20 10 -38 4 Z" fill="#C99B63"/>
+      <path d="M-30 -2 Q-30 -26 0 -26 Q30 -26 30 -2" fill="none" stroke="#8C5828" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Mushroom slice 2 -->
+    <g transform="translate(565,455) rotate(14)">
+      <path d="M-40 4 Q-40 -38 0 -38 Q40 -38 40 4 Q22 10 14 28 Q0 32 -14 28 Q-22 10 -40 4 Z" fill="#BA8B52"/>
+      <path d="M-32 -2 Q-32 -28 0 -28 Q32 -28 32 -2" fill="none" stroke="#7A491E" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Mushroom slice 3 -->
+    <g transform="translate(682,442) rotate(-10)">
+      <path d="M-36 4 Q-36 -34 0 -34 Q36 -34 36 4 Q20 10 12 24 Q0 28 -12 24 Q-20 10 -36 4 Z" fill="#CFA16A"/>
+      <path d="M-28 -2 Q-28 -24 0 -24 Q28 -24 28 -2" fill="none" stroke="#8C5828" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Mushroom slice 4 -->
+    <g transform="translate(495,388) rotate(26)">
+      <path d="M-32 4 Q-32 -30 0 -30 Q32 -30 32 4 Q16 8 10 22 Q0 26 -10 22 Q-16 8 -32 4 Z" fill="#B58349"/>
+      <path d="M-24 -2 Q-24 -22 0 -22 Q24 -22 24 -2" fill="none" stroke="#75451C" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+    <!-- Mushroom slice 5 -->
+    <g transform="translate(612,534) rotate(-24)">
+      <path d="M-36 4 Q-36 -32 0 -32 Q36 -32 36 4 Q18 10 12 24 Q0 28 -12 24 Q-18 10 -36 4 Z" fill="#C99B63"/>
+      <path d="M-28 -2 Q-28 -22 0 -22 Q28 -22 28 -2" fill="none" stroke="#8C5828" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Mushroom slice 6 -->
+    <g transform="translate(768,465) rotate(18)">
+      <path d="M-34 4 Q-34 -32 0 -32 Q34 -32 34 4 Q18 8 12 24 Q0 28 -12 24 Q-18 8 -34 4 Z" fill="#BA8B52"/>
+      <path d="M-26 -2 Q-26 -22 0 -22 Q26 -22 26 -2" fill="none" stroke="#7A491E" stroke-width="3.5" stroke-linecap="round"/>
+    </g>
+  </g>
+
+  <!-- Fresh thyme sprigs & garlic bits -->
+  <g stroke="#3F6E42" stroke-width="2" fill="none">
+    <path d="M460 492 Q520 468 584 486"/>
+    <path d="M640 398 Q696 382 742 396"/>
+  </g>
+  <g fill="#4E8351">
+    <ellipse cx="484" cy="480" rx="6" ry="3"/><ellipse cx="512" cy="472" rx="6" ry="3"/>
+    <ellipse cx="542" cy="474" rx="6" ry="3"/><ellipse cx="566" cy="482" rx="6" ry="3"/>
+    <ellipse cx="662" cy="390" rx="6" ry="3"/><ellipse cx="692" cy="384" rx="6" ry="3"/>
+    <ellipse cx="722" cy="390" rx="6" ry="3"/>
+  </g>
+  <g fill="#E5BE75">
+    <circle cx="448" cy="456" r="4"/><circle cx="584" cy="436" r="4"/><circle cx="670" cy="470" r="3.5"/>
+    <circle cx="534" cy="518" r="3.5"/><circle cx="742" cy="442" r="3.5"/>
+  </g>
+
+  <!-- Lemon wedge -->
+  <g transform="translate(866,554) rotate(-20)">
+    <path d="M-44 20 A46 46 0 0 1 44 20 Z" fill="#F0C73E"/>
+    <path d="M-36 18 A38 38 0 0 1 36 18 Z" fill="#FBF8E9"/>
+    <path d="M-30 16 A30 30 0 0 1 30 16 Z" fill="#F6D95E"/>
+  </g>
+
+  <!-- Title & Callouts -->
+  <rect x="44" y="38" width="520" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#DCD5C6"/>
+  <text x="68" y="76" class="t" font-size="26" font-weight="700" fill="#232A26">蒜香百里香嫩煎口蘑芦笋（2 人份）</text>
+  <text x="68" y="106" class="t" font-size="14" fill="#5A655E">纯平底锅 12 分钟快煎 · 金棕干爽口蘑 + 亮绿脆嫩芦笋</text>
+
+  <g class="t" font-size="13" fill="#232A26">
+    <line x1="565" y1="420" x2="540" y2="210" stroke="#7A4C24" stroke-width="1.5"/>
+    <rect x="410" y="164" width="276" height="46" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E0CBB8"/>
+    <text x="426" y="192">单层静煎上色，出锅前再放盐防出水</text>
+
+    <line x1="696" y1="510" x2="770" y2="718" stroke="#3D6B4C" stroke-width="1.5"/>
+    <rect x="616" y="718" width="286" height="46" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CFDED3"/>
+    <text x="632" y="746">芦笋掰老根斜切，后下锅快煎 2–3 分钟</text>
+  </g>
+
+  <rect x="44" y="828" width="1112" height="40" rx="10" fill="#232A26" fill-opacity="0.82"/>
+  <text x="600" y="853" text-anchor="middle" class="t" font-size="13" fill="#FAF8F4">原创矢量案例示意图 · 仅作煎制色泽、切配形态与摆盘参考，非实拍照片</text>
+</svg>

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 30px; font-weight: 700; fill: #2C2420; }
+      .subtitle { font-size: 16px; fill: #6B5B50; }
+      .sec-title { font-size: 20px; font-weight: 700; }
+      .card-title { font-size: 16px; font-weight: 700; fill: #2C2420; }
+      .body { font-size: 13px; fill: #4A3F38; }
+      .small { font-size: 12px; fill: #6B5B50; }
+      .badge { font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+      .note { font-size: 12px; fill: #7D6E63; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="#FAF7F2"/>
+  <rect x="0" y="0" width="1200" height="8" fill="#4A6B4D"/>
+
+  <!-- Header -->
+  <text x="48" y="54" class="font title">西式早餐与轻甜点 · 营养定位与双人备餐总览</text>
+  <text x="48" y="82" class="font subtitle">区分「日常均衡早餐」与「偶尔享用的控量轻甜点」—— 甜点不是健康必需品，日常营养优先来自正餐</text>
+
+  <!-- Left Column: Daily Breakfast -->
+  <rect x="48" y="108" width="660" height="568" rx="18" fill="#FFFFFF" stroke="#D9E2D9" stroke-width="2"/>
+  <rect x="48" y="108" width="660" height="54" rx="18" fill="#4A6B4D"/>
+  <rect x="48" y="142" width="660" height="20" fill="#4A6B4D"/>
+  <text x="72" y="142" class="font sec-title" fill="#FFFFFF">A. 日常均衡西式早餐（4 道 · 适合工作日与周末轮换）</text>
+
+  <!-- Breakfast Card 1 -->
+  <rect x="70" y="182" width="616" height="90" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <rect x="86" y="198" width="38" height="26" rx="6" fill="#4A6B4D"/>
+  <text x="105" y="216" text-anchor="middle" class="font badge">01</text>
+  <text x="136" y="216" class="font card-title">牛油果水波蛋全麦酸种吐司</text>
+  <rect x="556" y="197" width="112" height="24" rx="12" fill="#E3ECE3"/>
+  <text x="612" y="214" text-anchor="middle" class="font small" fill="#365138">约 15 分钟 · 咸口</text>
+  <text x="86" y="242" class="font body">结构：全麦碳水 + 不饱和脂肪 + 优质蛋蛋白 + 芝麻菜与小番茄</text>
+  <text x="86" y="261" class="font small">技巧：细网筛滤稀蛋清，82–88°C 微沸 · 特殊人群改全熟或巴氏杀菌蛋</text>
+
+  <!-- Breakfast Card 2 -->
+  <rect x="70" y="286" width="616" height="90" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <rect x="86" y="302" width="38" height="26" rx="6" fill="#4A6B4D"/>
+  <text x="105" y="320" text-anchor="middle" class="font badge">02</text>
+  <text x="136" y="320" class="font card-title">希腊酸奶奇亚籽隔夜燕麦杯</text>
+  <rect x="556" y="301" width="112" height="24" rx="12" fill="#E3ECE3"/>
+  <text x="612" y="318" text-anchor="middle" class="font small" fill="#365138">备料 5 分钟 · 免火</text>
+  <text x="86" y="346" class="font body">结构：压片燕麦 + 奇亚籽纤维 + 希腊酸奶蛋白 + 次日鲜果坚果</text>
+  <text x="86" y="365" class="font small">技巧：燕麦:液加足防过稠；≤4°C 密封冷藏 8–12h，可省添加糖</text>
+
+  <!-- Breakfast Card 3 -->
+  <rect x="70" y="390" width="616" height="90" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <rect x="86" y="406" width="38" height="26" rx="6" fill="#4A6B4D"/>
+  <text x="105" y="424" text-anchor="middle" class="font badge">03</text>
+  <text x="136" y="424" class="font card-title">菠菜蘑菇羊乳酪平底锅烘蛋</text>
+  <rect x="556" y="405" width="112" height="24" rx="12" fill="#E3ECE3"/>
+  <text x="612" y="422" text-anchor="middle" class="font small" fill="#365138">约 25 分钟 · 一锅</text>
+  <text x="86" y="450" class="font body">结构：高蛋白 4 枚蛋 + 双蔬菜高饱腹 + 少量羊乳酪提鲜</text>
+  <text x="86" y="469" class="font small">技巧：蘑菇先炒干水分；支持烤箱炙烤或无烤箱加盖极小火收顶（中心 71°C）</text>
+
+  <!-- Breakfast Card 4 -->
+  <rect x="70" y="494" width="616" height="90" rx="12" fill="#F5F8F5" stroke="#D9E2D9" stroke-width="1.5"/>
+  <rect x="86" y="510" width="38" height="26" rx="6" fill="#4A6B4D"/>
+  <text x="105" y="528" text-anchor="middle" class="font badge">04</text>
+  <text x="136" y="528" class="font card-title">全麦香蕉燕麦松饼配蓝莓酸奶</text>
+  <rect x="556" y="509" width="112" height="24" rx="12" fill="#E3ECE3"/>
+  <text x="612" y="526" text-anchor="middle" class="font small" fill="#365138">约 25 分钟 · 周末</text>
+  <text x="86" y="554" class="font body">结构：全麦粉与燕麦全谷物 + 熟香蕉天然甜 + 希腊酸奶蓝莓淋面</text>
+  <text x="86" y="573" class="font small">技巧：轻拌至刚无干粉防起筋；中小火煎至气孔破裂翻面，禁尝生面糊</text>
+
+  <!-- Harvard Plate bar -->
+  <rect x="70" y="598" width="616" height="60" rx="10" fill="#EFF3EE" stroke="#C7D6C7" stroke-width="1"/>
+  <text x="88" y="622" class="font card-title" font-size="14" fill="#2F4A31">哈佛健康餐盘参考（早餐搭配四维平衡）</text>
+  <rect x="88" y="632" width="136" height="16" rx="4" fill="#4A6B4D"/>
+  <text x="156" y="644" text-anchor="middle" class="font badge" font-size="10">全谷物复合碳水</text>
+  <rect x="234" y="632" width="136" height="16" rx="4" fill="#C85A32"/>
+  <text x="302" y="644" text-anchor="middle" class="font badge" font-size="10">优质蛋白质</text>
+  <rect x="380" y="632" width="136" height="16" rx="4" fill="#6F8C58"/>
+  <text x="448" y="644" text-anchor="middle" class="font badge" font-size="10">蔬果与膳食纤维</text>
+  <rect x="526" y="632" width="136" height="16" rx="4" fill="#B5893D"/>
+  <text x="594" y="644" text-anchor="middle" class="font badge" font-size="10">适量健康脂肪</text>
+
+  <!-- Right Column: Occasional Light Desserts -->
+  <rect x="732" y="108" width="420" height="568" rx="18" fill="#FFFFFF" stroke="#E5D1D8" stroke-width="2"/>
+  <rect x="732" y="108" width="420" height="54" rx="18" fill="#8E3B56"/>
+  <rect x="732" y="142" width="420" height="20" fill="#8E3B56"/>
+  <text x="756" y="142" class="font sec-title" fill="#FFFFFF">B. 偶尔控量轻甜点（2 道 · 非必需品）</text>
+
+  <!-- Warning Box -->
+  <rect x="754" y="182" width="376" height="82" rx="12" fill="#FDF2F4" stroke="#E2B4C2" stroke-width="1.5"/>
+  <text x="772" y="207" class="font card-title" fill="#8E3B56">健康边界提示：甜点不是健康必需品</text>
+  <text x="772" y="230" class="font small" fill="#5E2D3D">即使减糖并加入酸奶或燕麦，依然含游离糖与额外热量。</text>
+  <text x="772" y="250" class="font small" fill="#5E2D3D">定位：偶尔享受的「更轻替代」，不替代日常水果与正餐。</text>
+
+  <!-- Dessert Card 5 -->
+  <rect x="754" y="280" width="376" height="114" rx="12" fill="#FAF6F7" stroke="#E5D1D8" stroke-width="1.5"/>
+  <rect x="770" y="296" width="38" height="26" rx="6" fill="#8E3B56"/>
+  <text x="789" y="314" text-anchor="middle" class="font badge">05</text>
+  <text x="820" y="314" class="font card-title">肉桂烤苹果燕麦酥杯</text>
+  <text x="770" y="342" class="font body">180ml 双人烤盅控量 · 整果苹果 + 燕麦酥顶</text>
+  <text x="770" y="362" class="font small">单人估算添加糖：约 7–9g（含苹果天然糖）</text>
+  <text x="770" y="381" class="font small">适配：烤箱 175°C / 空气炸锅 165°C · 配冷酸奶</text>
+
+  <!-- Dessert Card 6 -->
+  <rect x="754" y="408" width="376" height="114" rx="12" fill="#FAF6F7" stroke="#E5D1D8" stroke-width="1.5"/>
+  <rect x="770" y="424" width="38" height="26" rx="6" fill="#8E3B56"/>
+  <text x="789" y="442" text-anchor="middle" class="font badge">06</text>
+  <text x="820" y="442" class="font card-title">香草希腊酸奶奶冻配浆果酱</text>
+  <text x="770" y="470" class="font body">160ml 双人玻璃杯 · 希腊酸奶大幅替代淡奶油</text>
+  <text x="770" y="490" class="font small">单人估算添加糖：约 6–10g（免烤箱冷藏定型）</text>
+  <text x="770" y="509" class="font small">提示：含动物吉利丁，素食者可改琼脂（口感偏脆）</text>
+
+  <!-- WHO Free Sugar Gauge -->
+  <rect x="754" y="538" width="376" height="120" rx="12" fill="#FFF8F0" stroke="#E8D3BA" stroke-width="1.5"/>
+  <text x="772" y="563" class="font card-title" font-size="14" fill="#9E4222">WHO 成年人游离糖建议参考（2000 kcal/日）</text>
+  <text x="772" y="586" class="font small">游离糖包含：白糖、红糖、蜂蜜、枫糖浆及果汁糖分</text>
+  <rect x="772" y="598" width="336" height="16" rx="8" fill="#EFE5DA"/>
+  <rect x="772" y="598" width="168" height="16" rx="8" fill="#C85A32"/>
+  <rect x="772" y="598" width="84" height="16" rx="8" fill="#4A6B4D"/>
+  <text x="814" y="632" text-anchor="middle" class="font small" fill="#365138">&lt;5% (≈25g)</text>
+  <text x="900" y="632" text-anchor="middle" class="font small" fill="#9E4222">&lt;10% (≈50g 上限)</text>
+  <text x="1040" y="632" text-anchor="middle" class="font small">全天其他饮食亦计入</text>
+  <text x="772" y="650" class="font small" fill="#6B5B50">哈佛公卫学院提醒：人体不需要从添加糖中获取碳水。</text>
+
+  <!-- Footer -->
+  <line x1="48" y1="698" x2="1152" y2="698" stroke="#E6DDD2" stroke-width="1.5"/>
+  <text x="48" y="724" class="font note">原创教学示意图（非实拍照片） · 双人份健康西餐教学模块 · 营养与糖分范围均为市售通用食材估算</text>
+  <text x="1152" y="724" text-anchor="end" class="font note">依据：WHO / 哈佛健康餐盘 / FDA</text>
+</svg>

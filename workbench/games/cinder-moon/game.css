@@ -1,0 +1,164 @@
+* { box-sizing:border-box }
+[hidden] { display:none!important }
+html,body { margin:0; width:100%; height:100%; background:#040b15; color:#f9e8c6; overflow:hidden;
+  font-family:system-ui,"PingFang SC",sans-serif; overscroll-behavior:none }
+body { display:grid; place-items:center }
+
+/* main.js scales the entire surface. Convert viewport UI lengths (including
+   safe areas) to logical pixels only. Older engines use the upper bound of
+   each inverse-scale band and a conservative share of the letterbox. */
+html { --ui:1; --view-h:100vh; --outside:0px }
+@media (max-width:960px),(max-height:540px) { html { --ui:1.5 } }
+@media (max-width:640px),(max-height:360px) { html { --ui:2 } }
+@media (max-width:480px),(max-height:270px) { html { --ui:2.5 } }
+@media (max-width:384px),(max-height:216px) { html { --ui:3 } }
+@media (max-width:960px) { #surface { --outside:calc(var(--bar-y) * .66) } }
+@media (max-width:480px) { #surface { --outside:calc(var(--bar-y) * .80) } }
+@supports (height:100dvh) { html { --view-h:100dvh } }
+@supports (width:calc(1px * tan(atan2(1px, 1px)))) {
+  /* tan(atan2(a,b)) gives the unitless length ratio a/b. */
+  html { --ui:tan(atan2(960px, min(100vw, calc(var(--view-h) * 16 / 9)))) }
+  #surface { --outside:var(--bar-y) }
+}
+#surface { position:absolute; left:50%; top:50%; width:960px; height:540px; overflow:hidden;
+  user-select:none; -webkit-user-select:none; touch-action:none; transform:translate(-50%,-50%);
+  transform-origin:center; -webkit-tap-highlight-color:transparent; background:#071325;
+  --bar-x:max(0px, calc(50vw - var(--view-h) * 8 / 9));
+  --bar-y:max(0px, calc(var(--view-h) / 2 - 28.125vw));
+  --left:max(18px, calc((env(safe-area-inset-left,0px) + 8px - var(--bar-x)) * var(--ui)));
+  --right:max(18px, calc((env(safe-area-inset-right,0px) + 8px - var(--bar-x)) * var(--ui)));
+  --bottom:calc((env(safe-area-inset-bottom,0px) + 8px) * var(--ui));
+  --pause-y:max(86px, calc((env(safe-area-inset-top,0px) + 8px - var(--bar-y)) * var(--ui)));
+  --pause-size:clamp(46px, calc(44px * var(--ui)), 132px);
+  --ring:clamp(3px, calc(2px * var(--ui)), 6px);
+  --line:clamp(2px, calc(1.5px * var(--ui)), 4px);
+  --gold:#ffdd93; --jade:#7afae1; --paper:#fff2cf; --night:#081624;
+}
+canvas { width:100%; height:100%; display:block }
+button { appearance:none; font:inherit; cursor:pointer; touch-action:manipulation; padding:0 }
+.sr { position:absolute; top:0; left:0; width:1px; height:1px; overflow:hidden; clip-path:inset(50%) }
+#buttons button { position:absolute; background:transparent; border:0 }
+#surface :is(#buttons button, #pause, .pad button):focus-visible {
+  outline:var(--ring) solid var(--gold); outline-offset:0;
+  box-shadow:0 0 0 calc(2 * var(--ring)) var(--night), inset 0 0 0 var(--ring) var(--night)
+}
+#game:focus-visible { outline:var(--ring) solid var(--gold); outline-offset:calc(-1 * var(--ring)) }
+
+/* Leave the canvas heading and back button in their original slots.
+   The panel only scrolls internally when text wraps or is enlarged. */
+#settings { position:absolute; top:113px; left:0; right:0; margin:auto; touch-action:pan-y }
+#surface:has(#settings:not([hidden])) { touch-action:pan-y }
+html[data-compact="true"] #settings { --settings-width:820px; --cols:2; --row:92px }
+@media (max-width:800px),(max-height:450px) {
+  #settings { --settings-width:820px; --cols:2; --row:92px }
+}
+#surface #settings {
+  width:min(var(--settings-width,476px), calc(960px - 2 * max(var(--left),var(--right))));
+}
+#settings .cm-access { max-width:none }
+#settings:not([hidden]) + #buttons button::before { content:""; position:absolute; inset:-14px -12px -28px }
+
+.legend { position:absolute; left:0; right:0; bottom:0; display:flex; align-items:center; justify-content:center; gap:27px; height:45px;
+  background:linear-gradient(transparent,#030811eb); font-weight:500; font-size:14px; letter-spacing:1px; text-shadow:0 1px 3px #01020a; pointer-events:none }
+.legend b { color:#ffdc95; padding:2px 6px; border:1px solid #997c54; margin-right:4px; font-size:12px; background:#0d1824; border-radius:3px }
+#pause,.pad button {
+  display:flex; justify-content:center; align-items:center; border:var(--line) solid #ffe6a4bf;
+  color:var(--paper); background:#09162ac9; box-shadow:inset 0 0 0 2px #09162a88,0 2px 4px #0308118c;
+  font-weight:750; line-height:1; -webkit-touch-callout:none
+}
+#pause {
+  position:absolute; right:var(--right);
+  top:var(--pause-y); width:var(--pause-size); aspect-ratio:1;
+  gap:10%; border-radius:18%
+}
+#pause i { display:block; background:currentColor; width:11%; height:42%; border-radius:1px }
+.pad,#rotate { display:none }
+.pad {
+  position:absolute; left:var(--left); right:var(--right);
+  --floor:max(12px, var(--bottom));
+  bottom:max(var(--floor), calc(-2 * var(--key) - var(--gap) - 116px));
+  --gap:clamp(10px, calc(6px * var(--ui)), 18px);
+  --space:calc(960px - var(--left) - var(--right));
+  --key:min(clamp(78px, calc(46px * var(--ui)), 132px), calc(var(--space) / 6 - var(--gap)));
+  grid-template-columns:repeat(3,var(--key)) minmax(0,1fr) repeat(3,var(--key));
+  grid-template-areas:". . up . . skill ." "left right down . dash jump fire";
+  grid-template-rows:repeat(2,var(--key)); gap:var(--gap); pointer-events:none
+}
+.pad button {
+  width:100%; height:100%; min-width:0; min-height:0; border-radius:50%; pointer-events:auto; touch-action:none;
+  font-size:calc(.35 * var(--key)); text-shadow:0 1px 2px #040b15
+}
+.pad [data-key="left"] { grid-area:left }
+.pad [data-key="right"] { grid-area:right }
+.pad [data-key="down"] { grid-area:down }
+.pad [data-key="up"] { grid-area:up }
+.pad [data-key="dash"] { grid-area:dash }
+.pad [data-key="jump"] { grid-area:jump }
+.pad [data-key="fire"] { grid-area:fire; background:#a42c1eda; border-color:#ffc19a }
+.pad [data-key="skill"] { grid-area:skill; color:var(--jade); border-color:var(--jade); font-size:calc(.27 * var(--key)) }
+
+html[data-touch="true"] .pad { display:grid }
+html[data-touch="true"] .legend { display:none }
+@media (any-pointer:coarse) {
+  html:not([data-touch="false"]) .pad { display:grid }
+  html:not([data-touch="false"]) .legend { display:none }
+}
+
+/* On squarer screens, let the controls use the lower letterbox. Only the
+   buttons receive pointer events. No changes to the game or its scale. */
+@media (max-aspect-ratio:4/3) {
+  #surface { overflow:visible }
+  .pad { --floor:calc(var(--bottom) - var(--outside) * var(--ui)) }
+}
+@media (orientation:portrait), (max-width:479px) and (min-height:240px) {
+  .pad {
+    --gap:22px;
+    /* Both rows must clear the pause button, including in split-screen. */
+    --height:calc(540px - var(--pause-y) - var(--pause-size) - var(--floor));
+    --key:min(clamp(104px, calc(56px * var(--ui)), 156px),
+              calc(var(--space) / 4 - var(--gap)), calc(var(--height) / 2 - var(--gap)));
+    grid-template-columns:repeat(2,var(--key)) minmax(0,1fr) repeat(2,var(--key));
+    grid-template-areas:"up down . dash skill" "left right . jump fire"
+  }
+}
+@media (orientation:portrait) and (min-height:480px) {
+  #rotate {
+    position:fixed; bottom:calc(50% + 28.125vw + max(16px,5vw));
+    left:env(safe-area-inset-left,0px); right:env(safe-area-inset-right,0px); margin:0;
+    text-align:center; font-size:clamp(14px, 4vw, 18px); color:#d9e7ed; pointer-events:none
+  }
+  html[data-touch="true"] #rotate { display:block }
+}
+@media (orientation:portrait) and (min-height:480px) and (any-pointer:coarse) {
+  html:not([data-touch="false"]) #rotate { display:block }
+}
+
+@media (max-aspect-ratio:3/4) and (min-height:480px) {
+  #pause { top:auto; bottom:calc(100% + 12px); width:clamp(56px, calc(44px * var(--ui)), 136px) }
+  #rotate { padding-inline:19vw }
+}
+
+/* The selected state has a second edge as well as a different tone. */
+#surface:has(.cm-access[data-contrast="true"]) :is(#pause,.pad button,.legend,.legend b) {
+  background:#000; border-color:#fff; color:#fff; text-shadow:none
+}
+#surface #play :is(.pad button.active,.pad button:active,#pause:active,#pause:focus-visible) {
+  color:#09162a; background:#ffe2a5; border-color:#fff; text-shadow:none;
+  box-shadow:inset 0 0 0 var(--ring) #081624
+}
+@media (hover:hover) {
+  #pause:hover { color:#09162a; background:#ffe2a5 }
+}
+@media (prefers-reduced-motion:no-preference) {
+  #surface:has(.cm-access[data-reduce="false"][data-contrast="false"]) :is(.pad button,#pause):not(:active):not(.active) {
+    transition:background-color 90ms ease-out
+  }
+}
+@media (forced-colors:active) {
+  #surface #buttons button { forced-color-adjust:none; background:transparent }
+  #surface :is(#buttons button,#pause,.pad button,#game):focus-visible { outline-color:Highlight }
+  #surface #play :is(.pad button.active,.pad button:active,#pause:active) {
+    forced-color-adjust:none; color:HighlightText; background:Highlight; border-color:HighlightText
+  }
+  #pause i { forced-color-adjust:none; background:currentColor }
+}

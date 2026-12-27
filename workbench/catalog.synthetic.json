@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "catalogKind": "synthetic-test-fixture",
+  "updatedAt": "2026-12-27",
+  "note": "100% 合成测试数据，仅用于验证跨设备门户的筛选、状态区分、源码/网页分离和私有入口校验逻辑。",
+  "entries": [
+    {
+      "id": "demo-static-live",
+      "number": "01",
+      "name": "示例静态主页（合成）",
+      "subtitle": "公开在线静态网页",
+      "group": "个人项目",
+      "description": "用于测试已上线静态网页卡片的直接打开按钮与源码仓库分离展示。",
+      "runtimeTier": "static-live",
+      "liveUrl": "https://example.com/demo-live/",
+      "repoUrl": "https://example.com/source/demo-static-live",
+      "supportsPrivateEndpoint": false,
+      "backendDeps": "无后端",
+      "mobileNotes": "移动端可直接访问。",
+      "privacyBoundary": "合成公开样例。",
+      "plannedStaticPath": null
+    },
+    {
+      "id": "demo-private-wb",
+      "number": "02",
+      "name": "示例私有工作台（合成）",
+      "subtitle": "需私有 HTTPS 通道",
+      "group": "教学与学习",
+      "description": "用于测试用户自行配置 Tailscale Serve HTTPS 入口后从「待配置」切换为「打开私有网页」。",
+      "runtimeTier": "private-remote",
+      "liveUrl": null,
+      "repoUrl": "https://example.com/source/demo-private-wb",
+      "supportsPrivateEndpoint": true,
+      "backendDeps": "合成 Node + SQLite 服务",
+      "mobileNotes": "需配置私有 HTTPS 入口。",
+      "privacyBoundary": "不含真实数据。",
+      "plannedStaticPath": null
+    },
+    {
+      "id": "demo-local-sensitive",
+      "number": "03",
+      "name": "示例敏感内部看板（合成）",
+      "subtitle": "严格私有 / 仅本机",
+      "group": "经营与协作",
+      "description": "用于测试敏感项目无公开链接、无公开源码仓库时的诚实提示。",
+      "runtimeTier": "local-sensitive",
+      "liveUrl": null,
+      "repoUrl": null,
+      "supportsPrivateEndpoint": true,
+      "backendDeps": "合成内部 API + 本地库",
+      "mobileNotes": "仅限受控私有网络。",
+      "privacyBoundary": "仅合成占位。",
+      "plannedStaticPath": null
+    },
+    {
+      "id": "demo-license-hold",
+      "number": "04",
+      "name": "示例待核验游戏（合成）",
+      "subtitle": "授权核验中",
+      "group": "游戏",
+      "description": "用于测试因素材许可未确认而暂缓公开的项目卡片。",
+      "runtimeTier": "license-hold",
+      "liveUrl": null,
+      "repoUrl": null,
+      "supportsPrivateEndpoint": false,
+      "backendDeps": "无后端（待补授权）",
+      "mobileNotes": "授权完成后可静态托管。",
+      "privacyBoundary": "仅合成占位。",
+      "plannedStaticPath": "待确认素材许可"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750">
+  <defs>
+    <style>
+      .font { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #2C2420; }
+      .sub { font-size: 15px; fill: #6B5B50; }
+      .h2 { font-size: 18px; font-weight: 700; fill: #2C2420; }
+      .body { font-size: 13px; fill: #3E332C; }
+      .small { font-size: 12px; fill: #6B5B50; }
+      .note { font-size: 12px; fill: #7D6E63; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="750" fill="#FAF7F2"/>
+  <rect width="1200" height="8" fill="#8E3B56"/>
+
+  <text x="48" y="52" class="font title">05 肉桂烤苹果燕麦酥杯 · 烤盅分层与双器具控温示意</text>
+  <text x="48" y="79" class="font sub">两人份（2 个 180ml 烤盅）· 轻甜点（非健康必需品）· 偶尔享用、控量替代传统重油苹果派</text>
+
+  <!-- Left: Ramekin Cross-Section -->
+  <rect x="48" y="104" width="520" height="570" rx="18" fill="#FFFFFF" stroke="#E5D1D8" stroke-width="2"/>
+  <rect x="48" y="104" width="520" height="44" rx="18" fill="#FDF2F4"/>
+  <rect x="48" y="130" width="520" height="18" fill="#FDF2F4"/>
+  <text x="74" y="132" class="font body" font-weight="700" fill="#8E3B56">类别定位：偶尔轻甜点 ≠ 每日必需（单人估算添加糖约 7–9g）</text>
+
+  <text x="74" y="182" class="font h2">180ml 耐烤盅纵切结构（1 人 1 盅）</text>
+
+  <!-- Ramekin Graphic -->
+  <g transform="translate(148, 210)">
+    <!-- Yogurt Dollop -->
+    <path d="M96 42 Q122 10 150 40 Q162 56 130 62 L106 62 Q82 58 96 42 Z" fill="#FFFFFF" stroke="#D9D2C8" stroke-width="2"/>
+    <text x="122" y="12" text-anchor="middle" class="font small" fill="#4A6B4D" font-weight="700">冷希腊酸奶 30g（出炉后点缀）</text>
+    <!-- Crumble Topping (30%) -->
+    <path d="M36 62 Q68 46 98 60 Q138 48 176 62 Q204 52 224 66 L224 108 L36 108 Z" fill="#C99652" stroke="#8F632C" stroke-width="2"/>
+    <circle cx="62" cy="82" r="7" fill="#E0B675"/>
+    <circle cx="94" cy="76" r="8" fill="#A87439"/>
+    <circle cx="146" cy="86" r="7" fill="#E0B675"/>
+    <circle cx="186" cy="78" r="8" fill="#A87439"/>
+    <circle cx="204" cy="92" r="5" fill="#7D5025"/>
+    <!-- Apple Filling (70%) -->
+    <rect x="36" y="108" width="188" height="122" fill="#DC9A56"/>
+    <!-- Diced Apples -->
+    <rect x="48" y="120" width="38" height="28" rx="6" fill="#F0C77C" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="94" y="118" width="44" height="32" rx="6" fill="#E8B86A" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="148" y="124" width="38" height="26" rx="6" fill="#F0C77C" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="192" y="120" width="24" height="28" rx="6" fill="#E8B86A" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="54" y="158" width="46" height="30" rx="6" fill="#E8B86A" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="110" y="160" width="42" height="32" rx="6" fill="#F0C77C" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="162" y="156" width="48" height="34" rx="6" fill="#E8B86A" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="66" y="196" width="44" height="26" rx="6" fill="#F0C77C" stroke="#B67C35" stroke-width="1.5"/>
+    <rect x="122" y="198" width="48" height="24" rx="6" fill="#E8B86A" stroke="#B67C35" stroke-width="1.5"/>
+    <!-- Ceramic Ramekin Rim -->
+    <path d="M22 102 L36 102 L44 236 Q46 250 62 250 L198 250 Q214 250 216 236 L224 102 L238 102 L228 242 Q226 262 204 262 L56 262 Q34 262 32 242 Z" fill="#EFEAE2" stroke="#BDB2A3" stroke-width="2"/>
+    <!-- Percent Brackets -->
+    <text x="250" y="90" class="font small" font-weight="700" fill="#8F632C">30% 燕麦坚果酥顶</text>
+    <text x="250" y="176" class="font small" font-weight="700" fill="#9E4222">70% 肉桂苹果丁馅</text>
+  </g>
+
+  <rect x="74" y="500" width="468" height="148" rx="12" fill="#FAF6F7" stroke="#E5D1D8" stroke-width="1.5"/>
+  <text x="94" y="528" class="font body" font-weight="700" fill="#8E3B56">双人份核心配比（整果增纤维、大幅减糖）</text>
+  <text x="94" y="556" class="font body">• 苹果馅：中号偏脆甜酸苹果 2 个（280–300g，切 1.5cm 丁）</text>
+  <text x="108" y="576" class="font small">+ 肉桂粉 ½ 小勺 + 柠檬汁 5ml + 玉米淀粉 3g + 枫糖浆 0–8g</text>
+  <text x="94" y="604" class="font body">• 酥顶层：压片燕麦 40g + 全麦/杏仁粉 15g + 核桃碎 15g</text>
+  <text x="108" y="624" class="font small">+ 红糖/椰糖 10g + 肉桂 ¼ 小勺 + 橄榄油或黄油 12–15g</text>
+
+  <!-- Right: Oven vs Air Fryer + Safety -->
+  <rect x="592" y="104" width="560" height="570" rx="18" fill="#FFFFFF" stroke="#E6DDD2" stroke-width="2"/>
+  <text x="618" y="142" class="font h2">双器具控温方案与熟度验收</text>
+
+  <!-- Oven Box -->
+  <rect x="618" y="168" width="508" height="128" rx="12" fill="#FAF6F2" stroke="#D9C5B2" stroke-width="1.5"/>
+  <rect x="634" y="184" width="128" height="28" rx="6" fill="#C85A32"/>
+  <text x="698" y="203" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">方案 A：烤箱版</text>
+  <text x="778" y="203" class="font body" font-weight="700" fill="#9E4222">175°C 中层 · 25–30 分钟</text>
+  <text x="634" y="236" class="font body">• 烤盅垫在浅烤盘上入炉，防苹果糖汁沸腾溢出滴脏炉底。</text>
+  <text x="634" y="260" class="font body">• 若 20 分钟后燕麦酥顶上色偏深，轻盖一层铝箔纸防焦苦。</text>
+  <text x="634" y="282" class="font small">优点：受热柔和均匀，苹果透软出汁充分。</text>
+
+  <!-- Air Fryer Box -->
+  <rect x="618" y="314" width="508" height="128" rx="12" fill="#F5F8F5" stroke="#C7D6C7" stroke-width="1.5"/>
+  <rect x="634" y="330" width="150" height="28" rx="6" fill="#4A6B4D"/>
+  <text x="709" y="349" text-anchor="middle" class="font body" font-weight="700" fill="#FFFFFF">方案 B：空气炸锅版</text>
+  <text x="800" y="349" class="font body" font-weight="700" fill="#365138">165°C · 15–18 分钟</text>
+  <text x="634" y="382" class="font body">• 空气炸锅热风直吹顶部，开烤前 10 分钟建议先虚盖铝箔纸。</text>
+  <text x="634" y="406" class="font body">• 最后 5–8 分钟揭开箔纸，让燕麦坚果酥顶烤至香脆金黄。</text>
+  <text x="634" y="428" class="font small">优点：免预热大烤箱，小份双人快手省电。</text>
+
+  <!-- Doneness & Burn Warning -->
+  <rect x="618" y="462" width="508" height="186" rx="12" fill="#FDF2F4" stroke="#E2B4C2" stroke-width="1.5"/>
+  <text x="638" y="490" class="font body" font-weight="700" fill="#8E3B56">熟度判据与防烫安全提示</text>
+  <text x="638" y="518" class="font body">✓ 汁水判据：烤盅边缘出现细密冒起的浓稠苹果气泡汁。</text>
+  <text x="638" y="544" class="font body">✓ 软度判据：叉子或牙签插入苹果丁顺滑穿透、无生脆阻力。</text>
+  <text x="638" y="570" class="font body">✓ 酥顶判据：燕麦呈浅金黄琥珀色，坚果飘出烘焙香气。</text>
+  <line x1="638" y1="588" x2="1106" y2="588" stroke="#E5C5CF"/>
+  <text x="638" y="614" class="font body" font-weight="700" fill="#B13A3A">⚠ 防烫提醒：刚出炉苹果糖汁可达 95°C 以上，极易烫伤口腔！</text>
+  <text x="638" y="636" class="font small">务必用隔热手套端出，静置散热 5–8 分钟再放冷酸奶享用。勿用普通非耐烤玻璃碗。</text>
+
+  <line x1="48" y1="698" x2="1152" y2="698" stroke="#E6DDD2" stroke-width="1.5"/>
+  <text x="48" y="724" class="font note">原创教学示意图（非实拍照片） · 双人份健康西餐教学模块 · 核对：Love &amp; Lemons / BBC Good Food</text>
+  <text x="1152" y="724" text-anchor="end" class="font note">过敏原提示：小麦/杏仁粉、树坚果(可省)、牛奶(酸奶/黄油)</text>
+</svg>

@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-label="案例04 高山草甸云海极简小人构图图解">
+  <title>案例04 高山草甸云海极简小人构图图解</title>
+  <desc>人物只占画面约 1/4 高度，置于左下三分交点，衬托壮阔山脊与云海。</desc>
+  <defs>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#C96A3A"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2F6F5E"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#D99B26"/>
+    </marker>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#1C242B" flood-opacity="0.06"/>
+    </filter>
+    <clipPath id="frameClip32"><rect x="0" y="0" width="540" height="360" rx="12"/></clipPath>
+    <clipPath id="frameClip45"><rect x="0" y="0" width="320" height="400" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, -apple-system, sans-serif; }
+    .title { font-size: 26px; font-weight: 700; fill: #1C242B; }
+    .subtitle { font-size: 13.5px; fill: #5E6B75; }
+    .sec { font-size: 15px; font-weight: 700; fill: #1C242B; }
+    .lbl { font-size: 12px; font-weight: 600; }
+    .small { font-size: 11px; fill: #5E6B75; }
+    .chip { font-size: 11.5px; font-weight: 600; }
+  </style>
+  <rect width="1200" height="680" fill="#F7F4EE"/>
+
+  <g transform="translate(40, 26)">
+    <g>
+      <rect x="0" y="0" width="91" height="24" rx="12" fill="#F6E7DE"/>
+      <text x="45.5" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">山景 · 04</text>
+    </g>
+    <g>
+      <rect x="108" y="0" width="91" height="24" rx="12" fill="#E3EFEA"/>
+      <text x="153.5" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">横构图 3:2</text>
+    </g>
+    <g>
+      <rect x="208" y="0" width="141" height="24" rx="12" fill="#EEEAE2"/>
+      <text x="278.5" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1C242B">极简留白 + 对比色</text>
+    </g>
+    <text x="0" y="54" class="title">案例 04 · 高山草甸：极简“小人+大景”环境人像</text>
+    <text x="0" y="76" class="subtitle">核心原则：人退远变小（占高 1/5–1/4），穿暖色外套做视觉锚点，把壮阔还给山海</text>
+  </g>
+  <rect x="40" y="122" width="600" height="518" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+  <text x="64" y="152" class="sec">① 取景框构图示意（主体落位 · 辅线 · 留白 · 光线）</text>
+  <rect x="660" y="122" width="500" height="518" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+  <text x="684" y="152" class="sec">② 俯视机位与拍摄方向图（距离 · 角度 · 光源）</text>
+
+  <g transform="translate(70, 178)">
+    <g clip-path="url(#frameClip32)">
+      <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0%" stop-color="#9EB7CC"/><stop offset="65%" stop-color="#DCE6ED"/><stop offset="100%" stop-color="#F2E4CF"/>
+      </linearGradient>
+      <rect width="540" height="360" fill="url(#sky4)"/>
+      <!-- layered mountain ridges -->
+      <path d="M 0,210 L 95,162 L 196,192 L 318,128 L 430,174 L 540,118 L 540,360 L 0,360 Z" fill="#7D95A3"/>
+      <path d="M 0,248 Q 160,185 320,226 T 540,172 L 540,360 L 0,360 Z" fill="#5F7E6B"/>
+      <!-- low mist band -->
+      <ellipse cx="380" cy="212" rx="165" ry="18" fill="#FFFFFF" opacity="0.48"/>
+      <!-- foreground grassy slope -->
+      <path d="M 0,266 Q 150,240 278,296 L 540,360 L 0,360 Z" fill="#476645"/>
+      <!-- small hiker bottom-left intersection (x=162, feet y=282, height ~84 = 23% frame) -->
+      <g transform="translate(162, 232)">
+        <rect x="-24" y="-36" width="48" height="90" rx="6" fill="none" stroke="#C96A3A" stroke-width="2.2" stroke-dasharray="5 4"/>
+        <!-- backpack -->
+        <rect x="-12" y="-12" width="13" height="24" rx="4" fill="#2A343B"/>
+        <!-- legs -->
+        <path d="M -5,22 L -7,48 M 5,22 L 7,48" stroke="#2D363D" stroke-width="5.5" stroke-linecap="round"/>
+        <!-- bright ochre jacket -->
+        <path d="M -6,-14 L 11,-14 L 12,24 L -7,24 Z" fill="#D97B29"/>
+        <!-- head -->
+        <circle cx="2" cy="-22" r="7.5" fill="#2F3740"/>
+      </g>
+      <g stroke="#FFFFFF" stroke-width="1.4" stroke-dasharray="6 5" opacity="0.75">
+      <line x1="180.0" y1="0" x2="180.0" y2="360"/>
+      <line x1="360.0" y1="0" x2="360.0" y2="360"/>
+      <line x1="0" y1="120.0" x2="540" y2="120.0"/>
+      <line x1="0" y1="240.0" x2="540" y2="240.0"/>
+    </g>
+      <!-- gaze/facing arrow to vast mountain right -->
+      <line x1="184" y1="214" x2="350" y2="178" stroke="#C96A3A" stroke-width="2.6" marker-end="url(#arrowAccent)"/>
+      <!-- height ruler -->
+      <line x1="122" y1="196" x2="122" y2="286" stroke="#FFFFFF" stroke-width="1.8"/>
+      <line x1="116" y1="196" x2="128" y2="196" stroke="#FFFFFF" stroke-width="1.8"/>
+      <line x1="116" y1="286" x2="128" y2="286" stroke="#FFFFFF" stroke-width="1.8"/>
+    </g>
+    <rect width="540" height="360" rx="12" fill="none" stroke="#DED8CC" stroke-width="1.5"/>
+    <g>
+      <rect x="232" y="34" width="212" height="24" rx="12" fill="rgba(255,255,255,0.9)"/>
+      <text x="338.0" y="50.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#1C242B">右上 2/3 留给层叠山脊与云海</text>
+    </g>
+    <g>
+      <rect x="24" y="154" width="134" height="24" rx="12" fill="#C96A3A"/>
+      <text x="91.0" y="170.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#FFFFFF">人物仅占画高 1/4</text>
+    </g>
+    <g>
+      <rect x="246" y="146" width="176" height="24" rx="12" fill="rgba(255,255,255,0.92)"/>
+      <text x="334.0" y="162.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">背影朝向引导目光看远山</text>
+    </g>
+    <g>
+      <rect x="20" y="314" width="241" height="24" rx="12" fill="rgba(255,255,255,0.9)"/>
+      <text x="140.5" y="330.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#9A6B10">暖橙外套 vs 青绿山景 = 清晰锚点</text>
+    </g>
+    <text x="0" y="392" font-size="12.5" font-weight="700" fill="#1C242B">安全底线：</text>
+    <text x="72" y="392" font-size="12" fill="#5E6B75">严禁为了“震撼”站在无护栏悬崖边；利用低机位草坡就能拍出大气层叠感</text>
+    <text x="0" y="416" font-size="12.5" font-weight="700" fill="#2F6F5E">穿搭公式：</text>
+    <text x="72" y="416" font-size="12" fill="#5E6B75">山景以青绿/灰蓝为主，人物穿陶土橙、姜黄、米白或正红最跳脱上镜</text>
+  </g>
+
+  <g>
+    <rect x="684" y="170" width="452" height="314" rx="12" fill="#FBF9F5" stroke="#DED8CC"/>
+    <!-- subtle grid -->
+    <g stroke="#EAE4D8" stroke-width="1">
+      <line x1="774" y1="170" x2="774" y2="484"/><line x1="864" y1="170" x2="864" y2="484"/>
+      <line x1="954" y1="170" x2="954" y2="484"/><line x1="1044" y1="170" x2="1044" y2="484"/>
+      <line x1="684" y1="248" x2="1136" y2="248"/><line x1="684" y1="326" x2="1136" y2="326"/>
+      <line x1="684" y1="404" x2="1136" y2="404"/>
+    </g>
+    <path d="M 684,218 Q 840,174 960,210 T 1136,184 L 1136,170 L 684,170 Z" fill="#C9D8DE"/><text x="952" y="198" text-anchor="middle" font-size="12" font-weight="700" fill="#4C6978">绵延远山与云海（500m+ 纵深背景）</text><ellipse cx="912" cy="300" rx="115" ry="26" fill="#DCE8D4" opacity="0.7" stroke="#5F7E6B" stroke-dasharray="4 4"/>
+    <g>
+      <circle cx="1068" cy="250" r="8" fill="#D99B26"/>
+      <line x1="1079.0" y1="250.0" x2="1084.0" y2="250.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1075.8" y1="257.8" x2="1079.3" y2="261.3" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1068.0" y1="261.0" x2="1068.0" y2="266.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1060.2" y1="257.8" x2="1056.7" y2="261.3" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1057.0" y1="250.0" x2="1052.0" y2="250.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1060.2" y1="242.2" x2="1056.7" y2="238.7" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1068.0" y1="239.0" x2="1068.0" y2="234.0" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/><line x1="1075.8" y1="242.2" x2="1079.3" y2="238.7" stroke="#D99B26" stroke-width="2" stroke-linecap="round"/>
+      <text x="1068" y="280" text-anchor="middle" font-size="11" font-weight="600" fill="#9A6B10">低角度侧光</text>
+    </g><line x1="1044" y1="258" x2="942" y2="286" stroke="#D99B26" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrowGold)"/>
+    <!-- sightline cam -> subj -->
+    <line x1="864" y1="446" x2="912" y2="292" stroke="#2F6F5E" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#arrowGreen)"/>
+    <g transform="translate(864,446) rotate(18)">
+      <polygon points="0,-16 -38,-68 38,-68" fill="#2F6F5E" opacity="0.11"/>
+      <line x1="0" y1="-16" x2="-38" y2="-68" stroke="#2F6F5E" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"/>
+      <line x1="0" y1="-16" x2="38" y2="-68" stroke="#2F6F5E" stroke-width="1" stroke-dasharray="4 4" opacity="0.45"/>
+      <rect x="-18" y="-12" width="36" height="24" rx="5" fill="#2F6F5E"/>
+      <polygon points="-9,-12 -6,-18 6,-18 9,-12" fill="#2F6F5E"/>
+      <circle cx="0" cy="0" r="7" fill="#FFFFFF" opacity="0.92"/>
+      <circle cx="0" cy="0" r="3.5" fill="#1C242B"/>
+    </g>
+    <g transform="translate(912,292) rotate(35)">
+      <path d="M 0,-22 L -16,-48 L 16,-48 Z" fill="#C96A3A" opacity="0.16"/>
+      <ellipse cx="0" cy="2" rx="22" ry="11" fill="#C96A3A" opacity="0.28" stroke="#C96A3A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="10.5" fill="#C96A3A"/>
+      <line x1="0" y1="-10" x2="0" y2="-28" stroke="#C96A3A" stroke-width="2.5" marker-end="url(#arrowAccent)"/>
+    </g>
+    <!-- labels -->
+    <rect x="848.0" y="356.0" width="80" height="22" rx="11" fill="#FFFFFF" stroke="#2F6F5E" stroke-width="1.2"/>
+    <text x="888.0" y="371.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2F6F5E">6–10 m</text>
+    <text x="864" y="476" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2F6F5E">摄影师机位</text>
+    <text x="912" y="326" text-anchor="middle" font-size="11.5" font-weight="600" fill="#C96A3A">人物站位</text>
+    <!-- parameter pills row -->
+    <rect x="684" y="496" width="144" height="36" rx="8" fill="#E3EFEA"/>
+    <text x="756" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">建议焦段 / 手机倍率</text>
+    <text x="756" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#2F6F5E">28–35mm (手机 1x)</text>
+    <rect x="838" y="496" width="144" height="36" rx="8" fill="#F6E7DE"/>
+    <text x="910" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">机位高度与角度</text>
+    <text x="910" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#C96A3A">膝至腰 · 微仰</text>
+    <rect x="992" y="496" width="144" height="36" rx="8" fill="#FBF2DB"/>
+    <text x="1064" y="511" text-anchor="middle" font-size="10.5" fill="#5E6B75">推荐拍摄距离</text>
+    <text x="1064" y="526" text-anchor="middle" font-size="12" font-weight="700" fill="#9A6B10">6–10 m</text>
+    <circle cx="692" cy="552" r="3.5" fill="#2F6F5E"/><text x="704" y="556" font-size="12" fill="#1C242B">广角端 1x 退远 6–10 米，让人物自然缩小至画面 1/4 高。</text><circle cx="692" cy="576" r="3.5" fill="#2F6F5E"/><text x="704" y="580" font-size="12" fill="#1C242B">摄影师蹲低至草尖齐平，前景青草能自然托起画面层次。</text><circle cx="692" cy="600" r="3.5" fill="#2F6F5E"/><text x="704" y="604" font-size="12" fill="#1C242B">人物采用 3/4 侧背影扶背包带，避免正面呆站像景点打卡。</text>
+  </g>
+<text x="1160" y="664" text-anchor="end" font-size="11" fill="#5E6B75">纯矢量构图教学图解 · 供摄影构图演示网站整合复用（非实拍照片）</text></svg>

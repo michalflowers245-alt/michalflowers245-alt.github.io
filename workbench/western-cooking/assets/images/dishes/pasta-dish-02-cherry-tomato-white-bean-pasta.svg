@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="烤爆浆樱桃番茄白豆罗勒意面 原创教学示意图">
+  <style>
+    text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif; }
+    .badge { font-size: 13px; font-weight: 600; }
+    .small-muted { font-size: 12.5px; fill: #585D57; }
+    .section-title { font-size: 15px; font-weight: 700; fill: #2E4C3B; }
+  </style>
+  <!-- Background -->
+  <rect width="1200" height="720" fill="#FAF7F2"/>
+  <rect x="28" y="24" width="1144" height="672" rx="22" fill="#FFFDF9" stroke="#E5DEC9" stroke-width="2"/>
+
+  <!-- Header -->
+  <rect x="64" y="54" width="116" height="30" rx="15" fill="#3F624D"/>
+  <text x="122" y="74" class="badge" fill="#FFFFFF" text-anchor="middle">菜谱 02 · 2人份</text>
+  <rect x="192" y="54" width="118" height="30" rx="15" fill="#F2EDE3" stroke="#D9D0C1" stroke-width="1"/>
+  <text x="251" y="74" class="badge" fill="#4B504A" text-anchor="middle">约 25 分钟</text>
+  <rect x="322" y="54" width="104" height="30" rx="15" fill="#F2EDE3" stroke="#D9D0C1" stroke-width="1"/>
+  <text x="374" y="74" class="badge" fill="#4B504A" text-anchor="middle">新手友好</text>
+
+  <text x="64" y="122" font-size="31" font-weight="800" fill="#222422">烤爆浆樱桃番茄白豆罗勒意面</text>
+  <text x="64" y="150" font-size="15" fill="#5D625C">鲜甜番茄自然成酱｜一锅爆汁与豆类绵密结合</text>
+  <rect x="926" y="56" width="206" height="32" rx="8" fill="#FFF4E5" stroke="#DFC08E" stroke-width="1"/>
+  <text x="1029" y="77" font-size="12.5" font-weight="600" fill="#8C6018" text-anchor="middle">估算 440–520 kcal/人 · 蛋白 18–22 g</text>
+
+  <!-- Left panel: Overhead plate schematic -->
+  <rect x="64" y="178" width="440" height="414" rx="18" fill="#F6F1E8" stroke="#E5DEC9" stroke-width="1.5"/>
+  <text x="88" y="208" class="section-title">俯视餐盘结构示意（1/4 全谷物 + 蔬菜 + 蛋白）</text>
+  
+      <ellipse cx="265" cy="404" rx="176" ry="166" fill="#E6DFD3" opacity="0.55"/>
+      <circle cx="265" cy="388" r="168" fill="#FFFFFF" stroke="#D9D0C1" stroke-width="2.5"/>
+      <circle cx="265" cy="388" r="142" fill="#FBF8F2" stroke="#E8E1D5" stroke-width="1.5"/>
+    
+          <!-- Tomato emulsion base pool -->
+          <circle cx="265" cy="388" r="118" fill="#F3C6B8" opacity="0.55"/>
+          <!-- Penne tubes -->
+          <g stroke="#B88B48" stroke-width="1.5" fill="#D2AA67">
+            <rect x="190" y="332" width="44" height="16" rx="6" transform="rotate(24 212 340)"/>
+            <rect x="242" y="318" width="46" height="16" rx="6" transform="rotate(-18 265 326)"/>
+            <rect x="290" y="352" width="44" height="16" rx="6" transform="rotate(42 312 360)"/>
+            <rect x="174" y="392" width="46" height="16" rx="6" transform="rotate(-32 197 400)"/>
+            <rect x="232" y="388" width="48" height="16" rx="6" transform="rotate(14 256 396)"/>
+            <rect x="276" y="418" width="46" height="16" rx="6" transform="rotate(-25 299 426)"/>
+            <rect x="205" y="438" width="44" height="16" rx="6" transform="rotate(22 227 446)"/>
+            <rect x="260" y="356" width="42" height="15" rx="6" transform="rotate(-8 281 363)"/>
+          </g>
+          <!-- White beans -->
+          <g fill="#F6F1E4" stroke="#CCC2AF" stroke-width="1.3">
+            <ellipse cx="222" cy="366" rx="13" ry="8" transform="rotate(-25 222 366)"/>
+            <ellipse cx="298" cy="390" rx="13" ry="8" transform="rotate(18 298 390)"/>
+            <ellipse cx="250" cy="432" rx="13" ry="8" transform="rotate(-12 250 432)"/>
+            <ellipse cx="204" cy="414" rx="12" ry="7.5" transform="rotate(35 204 414)"/>
+            <ellipse cx="296" cy="328" rx="12" ry="7.5" transform="rotate(-30 296 328)"/>
+          </g>
+          <!-- Blistered whole cherry tomatoes -->
+          <g>
+            <circle cx="236" cy="320" r="16" fill="#C9452C" stroke="#962C19" stroke-width="1.5"/>
+            <circle cx="231" cy="315" r="4" fill="#F29482" opacity="0.7"/>
+            <circle cx="332" cy="392" r="17" fill="#D44D32" stroke="#962C19" stroke-width="1.5"/>
+            <circle cx="326" cy="386" r="4" fill="#F29482" opacity="0.7"/>
+            <circle cx="206" cy="456" r="16" fill="#BE3D26" stroke="#8C2514" stroke-width="1.5"/>
+            <circle cx="201" cy="451" r="3.8" fill="#F29482" opacity="0.7"/>
+            <circle cx="272" cy="462" r="15" fill="#D85B3B" stroke="#962C19" stroke-width="1.5"/>
+            <!-- Halved tomato showing seeds -->
+            <circle cx="252" cy="368" r="15" fill="#DC5337" stroke="#962C19" stroke-width="1.5"/>
+            <circle cx="252" cy="368" r="10.5" fill="#F08A6C"/>
+            <circle cx="249" cy="366" r="2" fill="#FCE7A2"/><circle cx="256" cy="370" r="2" fill="#FCE7A2"/>
+          </g>
+          <!-- Fresh basil leaves -->
+          <g fill="#3E7A4C" stroke="#285433" stroke-width="1.2">
+            <path d="M276,348 C272,324 300,310 310,330 C316,344 294,358 276,348 Z"/>
+            <path d="M196,356 C174,344 176,318 198,322 C214,326 212,348 196,356 Z"/>
+            <path d="M268,426 C266,448 292,458 302,438 C306,426 286,416 268,426 Z"/>
+          </g>
+        
+  <text x="284" y="574" font-size="12" fill="#6F746D" text-anchor="middle">结构示意仅供参考，不代表实拍外观或精准体积</text>
+
+  <!-- Right panel: Heat & timing timeline -->
+  <text x="548" y="168" class="section-title" style="display:none">火候时间轴</text>
+  
+          <rect x="548" y="178" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="178" width="8" height="64" rx="4" fill="#3F624D"/>
+          <circle cx="584" cy="210" r="15" fill="#3F624D"/>
+          <text x="584" y="215" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+          <text x="614" y="204" font-size="15.5" font-weight="700" fill="#222422">第一批番茄加盖焖软出汁</text>
+          <text x="1116" y="203" font-size="12.5" font-weight="600" fill="#3F624D" text-anchor="end">中火 → 中小火加盖 · 6–7 分钟</text>
+          <text x="614" y="225" class="small-muted"><tspan x="614" dy="0">番茄皮皱缩脱落、锅底析出橘红色浓汁</tspan></text>
+        
+          <rect x="548" y="254" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="254" width="8" height="64" rx="4" fill="#C98A1C"/>
+          <circle cx="584" cy="286" r="15" fill="#C98A1C"/>
+          <text x="584" y="291" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+          <text x="614" y="280" font-size="15.5" font-weight="700" fill="#222422">下蒜片与第二批整颗番茄</text>
+          <text x="1116" y="279" font-size="12.5" font-weight="600" fill="#C98A1C" text-anchor="end">中火 · 3–4 分钟</text>
+          <text x="614" y="301" class="small-muted"><tspan x="614" dy="0">整颗番茄外皮刚绷紧裂开小口但仍饱满</tspan></text>
+        
+          <rect x="548" y="330" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="330" width="8" height="64" rx="4" fill="#C45735"/>
+          <circle cx="584" cy="362" r="15" fill="#C45735"/>
+          <text x="584" y="367" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+          <text x="614" y="356" font-size="15.5" font-weight="700" fill="#222422">合面、白豆与乳化</text>
+          <text x="1116" y="355" font-size="12.5" font-weight="600" fill="#C45735" text-anchor="end">中小火 · 2–3 分钟</text>
+          <text x="614" y="377" class="small-muted"><tspan x="614" dy="0">汁液包裹笔管面/细扁面，呈现柔和橘粉挂汁</tspan></text>
+        
+          <rect x="548" y="406" width="584" height="64" rx="12" fill="#FFFFFF" stroke="#E5DEC9" stroke-width="1.4"/>
+          <rect x="548" y="406" width="8" height="64" rx="4" fill="#3B647A"/>
+          <circle cx="584" cy="438" r="15" fill="#3B647A"/>
+          <text x="584" y="443" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+          <text x="614" y="432" font-size="15.5" font-weight="700" fill="#222422">离火拌罗勒与酸味</text>
+          <text x="1116" y="431" font-size="12.5" font-weight="600" fill="#3B647A" text-anchor="end">关火 · 30 秒</text>
+          <text x="614" y="453" class="small-muted"><tspan x="614" dy="0">罗勒刚受热变深翠绿且香气释放</tspan></text>
+        
+
+  <!-- Doneness box -->
+  <rect x="548" y="488" width="584" height="58" rx="12" fill="#F2F6F0" stroke="#B9CCB8" stroke-width="1.3"/>
+  <text x="568" y="513" class="badge"><tspan x="568" dy="0">熟度核心判据：番茄状态：切半番茄已完全化入酱汁；整颗番茄表皮微皱或刚好小口爆裂，</tspan><tspan x="568" dy="19">咬开温热多汁。</tspan></text>
+
+  <!-- Allergen box -->
+  <rect x="548" y="556" width="584" height="36" rx="10" fill="#FFF5F1" stroke="#E5BFB0" stroke-width="1.2"/>
+  <text x="568" y="579" font-size="12.5" font-weight="600" fill="#9A3F23">明确过敏原：小麦 / 麸质（全麦意面）｜可选：乳制品（若加帕玛森或菲达奶酪） / 豆类（</text>
+
+  <!-- Footer & mandatory original-diagram label -->
+  <line x1="64" y1="622" x2="1132" y2="622" stroke="#E6DEC8" stroke-width="1.2"/>
+  <text x="64" y="652" font-size="12.5" fill="#696D67">参考哈佛《健康餐盘》结构 · 营养区间均为常见食材估算，实际随品牌与调味波动 · 剩食 2 小时内浅盘冷藏，复热 ≥ 74°C</text>
+  <rect x="876" y="632" width="256" height="34" rx="17" fill="#222422"/>
+  <text x="1004" y="654" font-size="13" font-weight="700" fill="#FAF7F2" text-anchor="middle">原创教学示意图 · 非实拍照片</text>
+</svg>

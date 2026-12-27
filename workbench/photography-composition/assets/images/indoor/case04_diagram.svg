@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  
+  <defs>
+    <style>
+      text { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', -apple-system, sans-serif; fill: #1E1D1B; }
+      .title { font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+      .sub { font-size: 13px; fill: #66615A; }
+      .tag { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+      .panel-title { font-size: 14px; font-weight: 700; fill: #1E1D1B; }
+      .label { font-size: 12px; font-weight: 600; }
+      .label-sm { font-size: 11px; fill: #66615A; }
+      .label-gold { font-size: 11.5px; font-weight: 700; fill: #C98A3C; }
+      .label-teal { font-size: 11.5px; font-weight: 700; fill: #2F667A; }
+      .label-red { font-size: 11.5px; font-weight: 700; fill: #B84A39; }
+      .label-green { font-size: 11.5px; font-weight: 700; fill: #2F7A5B; }
+      .mono { font-family: 'SF Mono', Menlo, monospace; font-size: 11px; }
+    </style>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C98A3C"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F667A"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E1D1B"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B84A39"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F7A5B"/>
+    </marker>
+    <linearGradient id="light-cone-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-l" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-diag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="floor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ECE6DC" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="660" fill="#F7F4EF"/>
+
+  <!-- Header -->
+  <rect x="30" y="24" width="1140" height="72" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <rect x="46" y="39" width="76" height="42" rx="8" fill="#1E1D1B"/>
+  <text x="84" y="56" text-anchor="middle" style="font-size:10px;font-weight:600;fill:#D8C3A5;letter-spacing:1px;">CASE</text>
+  <text x="84" y="74" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#FFFFFF;">04</text>
+  <text x="140" y="55" class="title">靠窗木桌引导线与反光近景</text>
+  <text x="140" y="79" class="sub">透视引导线 + 前景虚化层 + 天然白桌布补光</text>
+  <rect x="920" y="42" width="232" height="36" rx="18" fill="#E1ECEF" stroke="#2F667A" stroke-width="1"/>
+  <text x="1036" y="64" text-anchor="middle" class="label-teal">等效 50mm · 拍距 1.2–1.8m</text>
+
+  <!-- Left Panel: Viewfinder Composition -->
+  <rect x="30" y="114" width="560" height="456" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="52" y="144" class="panel-title">取景器构图解析（3:2 横版）</text>
+  <text x="568" y="144" text-anchor="end" class="label-sm">纯矢量教学示意 · 非实拍照片</text>
+  <g transform="translate(52,162)">
+    
+  <rect x="0" y="0" width="516" height="344" rx="6" fill="#EFEAE1"/>
+  <!-- Left window soft glow -->
+  <rect x="0" y="0" width="90" height="250" fill="#F8FAFB"/>
+  <polygon points="90,0 410,120 410,300 90,250" fill="url(#light-cone-r)"/>
+  
+    <line x1="172.0" y1="0" x2="172.0" y2="344" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="344.0" y1="0" x2="344.0" y2="344" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="0" y1="114.7" x2="516" y2="114.7" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="0" y1="229.3" x2="516" y2="229.3" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+  <!-- Wood table receding diagonally -->
+  <polygon points="0,344 0,210 390,176 516,236 516,344" fill="#E8D9C6" stroke="#A9825A" stroke-width="1.5"/>
+  <!-- White linen runner (reflector!) -->
+  <polygon points="78,344 198,200 412,210 390,344" fill="#FFFFFF" opacity="0.88" stroke="#E1DBD0" stroke-width="1"/>
+  <!-- Leading lines -->
+  <line x1="0" y1="210" x2="365" y2="178" stroke="#2F667A" stroke-width="2.6" marker-end="url(#arr-teal)"/>
+  <line x1="78" y1="344" x2="322" y2="188" stroke="#2F667A" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr-teal)"/>
+  <!-- Foreground cup & book blurred -->
+  <ellipse cx="96" cy="298" rx="34" ry="18" fill="#E8E3DC" stroke="#BDB4A7" stroke-width="1.5"/>
+  <rect x="148" y="294" width="76" height="30" rx="3" transform="rotate(-12 186 309)" fill="#FAF7F2" stroke="#CEC5B8" stroke-width="1.2"/>
+  <!-- Person at right third -->
+  <path d="M 278,242 C 284,186 298,164 338,160 C 378,164 394,192 400,252 Z" fill="#C9BCA8"/>
+  <ellipse cx="342" cy="112" rx="30" ry="37" fill="#5D5146"/>
+  <path d="M 342,75 A 30,37 0 0,0 342,149 Z" fill="#E8CFB8"/>
+  <circle cx="328" cy="108" r="3" fill="#1E1D1B"/>
+  <!-- Cup held -->
+  <rect x="304" y="182" width="22" height="22" rx="4" fill="#FFFFFF" stroke="#BDB4A7" stroke-width="1.2"/>
+  <!-- Bounce light arrows from linen -->
+  <line x1="296" y1="252" x2="328" y2="162" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+  <line x1="336" y1="258" x2="342" y2="164" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+  <!-- Labels -->
+  <rect x="12" y="156" width="132" height="24" rx="12" fill="#FFFFFF" opacity="0.92"/>
+  <text x="78" y="172" text-anchor="middle" class="label-teal">桌沿透视引导线</text>
+  <rect x="172" y="256" width="144" height="24" rx="12" fill="#F4E5CE" stroke="#C98A3C" stroke-width="1"/>
+  <text x="244" y="272" text-anchor="middle" class="label-gold">白桌布天然底部反光</text>
+  <rect x="16" y="308" width="114" height="24" rx="12" fill="#FFFFFF" opacity="0.92"/>
+  <text x="73" y="324" text-anchor="middle" class="label-sm">前景虚化杯与书</text>
+  <text x="0" y="368" class="label-sm">构图要点：相机贴桌沿斜拍制造引导线；白桌布自然淡化眼袋与法令纹。</text>
+
+  </g>
+
+  <!-- Right Panel: Top-Down Floor Plan -->
+  <rect x="610" y="114" width="560" height="456" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="632" y="144" class="panel-title">俯视机位与布光平面图（Top-Down）</text>
+  <text x="1148" y="144" text-anchor="end" class="label-sm">标注拍摄方向与三大距离</text>
+  <g transform="translate(632,162)">
+    <rect x="0" y="0" width="516" height="386" rx="10" fill="url(#floor-grid)" stroke="#DDD6CB" stroke-width="1.2"/>
+    
+  <!-- Window top-left -->
+  <rect x="16" y="54" width="14" height="190" fill="#CBE0E6" stroke="#2F667A" stroke-width="1.5"/>
+  <text x="40" y="72" class="label-teal">侧窗柔光</text>
+  <polygon points="30,60 360,115 360,235 30,240" fill="url(#light-cone-r)"/>
+  <line x1="48" y1="150" x2="250" y2="150" stroke="#C98A3C" stroke-width="2.5" marker-end="url(#arr-gold)"/>
+  <!-- Wood Table -->
+  <rect x="116" y="138" width="220" height="118" rx="8" fill="#E8D9C6" stroke="#A9825A" stroke-width="2"/>
+  <rect x="160" y="138" width="132" height="118" fill="#FFFFFF" opacity="0.88" stroke="#DDD4C7" stroke-width="1"/>
+  <text x="226" y="200" text-anchor="middle" class="label-gold">白亚麻桌布（天然反光板）</text>
+  <!-- Foreground props -->
+  <circle cx="138" cy="236" r="10" fill="#FFFFFF" stroke="#2F667A" stroke-width="1.4"/>
+  <text x="138" y="274" text-anchor="middle" class="label-sm">前景杯/书</text>
+  <!-- Person seated -->
+  
+    <g transform="translate(288,108) rotate(-75)">
+      <ellipse cx="0" cy="3" rx="22" ry="11" fill="#E8E1D6" stroke="#1E1D1B" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="11" fill="#5D554B" stroke="#1E1D1B" stroke-width="1.6"/>
+      <path d="M 0,-11 A 11,11 0 0,0 0,11 Z" fill="#F4E5CE" stroke="none"/>
+      <polygon points="0,-19 -5,-12 5,-12" fill="#C98A3C"/>
+      <line x1="0" y1="-19" x2="0" y2="-36" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    </g>
+    <text x="288" y="140" text-anchor="middle" class="label">人物（坐桌侧微前倾）</text>
+  <!-- Camera low-left shooting across table -->
+  <line x1="126" y1="306" x2="266" y2="138" stroke="#2F667A" stroke-width="3" marker-end="url(#arr-teal)"/>
+  <rect x="28" y="280" width="110" height="24" rx="12" fill="#2F667A"/>
+  <text x="83" y="296" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#FFFFFF;">沿桌角斜拍 ↗</text>
+  
+    <g transform="translate(114,330) rotate(38)">
+      <polygon points="0,-16 14,-28 -14,-28" fill="#2F667A" fill-opacity="0.16" stroke="none"/>
+      <rect x="-15" y="-10" width="30" height="20" rx="4" fill="#1E1D1B" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="-6" y="-14" width="12" height="5" rx="1.5" fill="#2F667A"/>
+      <circle cx="0" cy="0" r="6" fill="#F7F4EF" stroke="#2F667A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="2.2" fill="#1E1D1B"/>
+    </g>
+    <text x="114" y="356" text-anchor="middle" class="label-teal">相机机位</text>
+    <text x="114" y="370" text-anchor="middle" class="label-sm">50mm · 贴桌面+15cm</text>
+  <!-- Distances -->
+  
+    <line x1="36" y1="108" x2="256" y2="108" stroke="#C98A3C" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="106.0" y="74.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#C98A3C" stroke-width="1"/>
+    <text x="146.0" y="87.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#C98A3C;">离窗 1.2–1.8m</text>
+  
+    <line x1="292" y1="26" x2="292" y2="82" stroke="#2F667A" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="318.0" y="44.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#2F667A" stroke-width="1"/>
+    <text x="358.0" y="57.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#2F667A;">离后墙 ≥1.5m</text>
+  
+    <line x1="146" y1="294" x2="276" y2="152" stroke="#2F667A" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="237.0" y="239.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#2F667A" stroke-width="1"/>
+    <text x="277.0" y="252.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#2F667A;">拍距 1.2–1.8m</text>
+
+  </g>
+
+  <!-- Footer strip -->
+  <rect x="30" y="586" width="1140" height="52" rx="10" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <line x1="406" y1="598" x2="406" y2="626" stroke="#DDD6CB" stroke-width="1"/>
+  <line x1="786" y1="598" x2="786" y2="626" stroke="#DDD6CB" stroke-width="1"/>
+  <text x="54" y="608" class="label-teal">机位高度</text>
+  <text x="54" y="625" class="label-sm">桌面以上 15–25cm 平拍或微俯 5°</text>
+  <text x="426" y="608" class="label-gold">测光与曝光</text>
+  <text x="426" y="625" class="label-sm">桌布会自动提亮下颌阴影，适当 +0.3 EV 更通透</text>
+  <text x="806" y="608" class="label-red">核心避坑</text>
+  <text x="806" y="625" class="label-sm">手捧杯别挡住下巴；桌沿别出现杂乱餐巾纸/手机</text>
+</svg>

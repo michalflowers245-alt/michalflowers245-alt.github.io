@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eeeae2">
+  <meta name="description" content="张熙工作台跨设备总入口候选版：严格区分可直接打开的在线网页链接、GitHub 源码仓库链接、需私有 HTTPS 通道的本机工作台，以及待授权核验的静态项目。">
+  <title>工作台总入口 · 跨设备导航</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231e1d1a'/%3E%3Cg fill='%23eeeae2'%3E%3Cpath d='M14 14H5Q5 3 16 3Z'/%3E%3Cpath d='M18 14V3Q29 5 29 16Z' fill='%23d48c3b'/%3E%3Cpath d='M18 18H29Q27 29 16 29Z'/%3E%3Cpath d='M14 18V29Q3 27 3 16Z'/%3E%3C/g%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">ZX</span>
+        <div class="brand-copy">
+          <h1>工作台跨设备总入口</h1>
+          <p class="subtitle">手机与电脑通用 · 区分在线静态网页、源码仓库与私有工作台</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <a class="ghost-btn" href="/" style="text-decoration:none;display:inline-flex;align-items:center;">← 个人主页</a>
+        <span id="dataset-badge" class="dataset-badge" hidden>合成数据预览</span>
+        <button id="open-settings-btn" class="ghost-btn" type="button" aria-expanded="false" aria-controls="private-settings">
+          私有入口设置
+        </button>
+      </div>
+    </header>
+
+    <section class="honest-banner" aria-label="链接类型说明">
+      <div class="banner-title">打开前请注意：三种链接含义不同</div>
+      <ul class="banner-list">
+        <li><span class="dot dot-live"></span><strong>可运行网页（HTTPS）</strong>：手机/外网点击即可打开使用，不依赖本机回环地址。</li>
+        <li><span class="dot dot-private"></span><strong>私有 HTTPS 通道 / 本机运行</strong>：含后端、数据库或个人/公司数据，须通过本人私有 Tailscale HTTPS 或受鉴权自托管服务访问。</li>
+        <li><span class="dot dot-repo"></span><strong>GitHub 源码仓库</strong>：仅展示代码与说明文档，<em>不是</em>可直接运行的手机网页。</li>
+        <li><span class="dot dot-hold"></span><strong>授权核验中 / 待整理</strong>：素材或剧情再分发权未核清，暂不公开上线可运行版。</li>
+      </ul>
+    </section>
+
+    <section class="summary-strip" aria-label="入口状态统计">
+      <div class="stat-card">
+        <span class="stat-value" id="stat-total">—</span>
+        <span class="stat-label">全部入口</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value is-live" id="stat-live">—</span>
+        <span class="stat-label">当前在线网页</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value is-private" id="stat-private">—</span>
+        <span class="stat-label">私有/本机服务</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value is-repo" id="stat-repos">—</span>
+        <span class="stat-label">已有源码仓库</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value is-hold" id="stat-hold">—</span>
+        <span class="stat-label">待授权/待同步</span>
+      </div>
+    </section>
+
+    <section id="private-settings" class="settings-drawer" hidden aria-label="本设备私有 HTTPS 入口设置">
+      <div class="settings-head">
+        <div>
+          <h2>本设备私有 HTTPS 入口设置</h2>
+          <p class="settings-note">
+            仅保存在当前浏览器 <code>localStorage</code> 中，不会上传到服务器或写入 Git。
+            仅接受非本机的 <code>https://</code> 地址（例如本人 Tailscale Serve 私人域名）；自动拒绝 <code>http://</code>、回环地址、<code>file://</code> 与 <code>javascript:</code>。
+          </p>
+        </div>
+        <button id="close-settings-btn" class="ghost-btn" type="button">收起</button>
+      </div>
+      <form id="settings-form" class="settings-form" novalidate>
+        <div id="settings-fields" class="settings-fields"></div>
+        <p id="settings-feedback" class="settings-feedback" role="status" aria-live="polite"></p>
+        <div class="settings-actions">
+          <button class="primary-btn" type="submit">保存本机浏览器配置</button>
+          <button id="clear-settings-btn" class="danger-btn" type="button">清空全部自定义入口</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="controls" aria-label="筛选与搜索">
+      <div class="search-wrap">
+        <label class="sr-only" for="search-input">搜索入口</label>
+        <input id="search-input" type="search" placeholder="搜索项目名称、用途、依赖或状态…" autocomplete="off">
+      </div>
+      <nav id="filter-bar" class="filter-bar" aria-label="分类筛选"></nav>
+    </section>
+
+    <main id="catalog-main">
+      <div id="error-banner" class="error-banner" role="alert" hidden></div>
+      <div id="cards-container" class="cards-grid" aria-live="polite"></div>
+      <p id="empty-state" class="empty-state" hidden>
+        没有匹配的入口。<button id="reset-filters-btn" class="inline-btn" type="button">清除筛选</button>
+      </p>
+    </main>
+
+    <footer class="footer">
+      <p>工作台跨设备总入口 · 纯静态零依赖 · 不含凭据、学生/客户/公司数据及本机私有路径。</p>
+      <p id="catalog-meta" class="footer-meta">清单加载中…</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" role="img" aria-label="户外旅行人像 4 组常见构图错误与改进对照图">
+  <title>户外旅行人像 4 组常见构图错误与改进对照图</title>
+  <desc>包含海平线穿头、居中呆站、顶光杂背景、切边剪刀手四组对比。</desc>
+  <defs>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#C96A3A"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#2F6F5E"/>
+    </marker>
+    <marker id="arrowGold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#D99B26"/>
+    </marker>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="4" stdDeviation="10" flood-color="#1C242B" flood-opacity="0.06"/>
+    </filter>
+    <clipPath id="frameClip32"><rect x="0" y="0" width="540" height="360" rx="12"/></clipPath>
+    <clipPath id="frameClip45"><rect x="0" y="0" width="320" height="400" rx="12"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: PingFang SC, Hiragino Sans GB, Microsoft YaHei, -apple-system, sans-serif; }
+    .title { font-size: 26px; font-weight: 700; fill: #1C242B; }
+    .subtitle { font-size: 13.5px; fill: #5E6B75; }
+    .sec { font-size: 15px; font-weight: 700; fill: #1C242B; }
+    .lbl { font-size: 12px; font-weight: 600; }
+    .small { font-size: 11px; fill: #5E6B75; }
+    .chip { font-size: 11.5px; font-weight: 600; }
+  </style>
+  <rect width="1200" height="760" fill="#F7F4EE"/>
+
+  <g transform="translate(40, 26)">
+    <g>
+      <rect x="0" y="0" width="176" height="24" rx="12" fill="#F9E5E3"/>
+      <text x="88.0" y="16.0" text-anchor="middle" font-size="11.5" font-weight="600" fill="#B84238">初学者必看 · 避坑对照</text>
+    </g>
+    <text x="0" y="54" class="title">户外旅行人像 · 4 组常见错误 ✕ 与立刻改进 ✓</text>
+    <text x="0" y="76" class="subtitle">拍照前花 3 秒对照下面四张图，立刻避开 90% 的游客照翻车问题</text>
+  </g>
+
+  <g transform="translate(40, 122)">
+    <rect width="548" height="292" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+    <text x="22" y="34" font-size="15.5" font-weight="700" fill="#1C242B">01. 海平线 / 地平线穿头切脖子</text>
+    <!-- BAD box -->
+    <g transform="translate(22, 50)">
+      <rect width="236" height="158" rx="10" fill="#F9E5E3" stroke="#B84238" stroke-width="1.8"/>
+      <rect x="2" y="54" width="232" height="102" rx="0" fill="#89B4C7" opacity="0.5"/>
+      <line x1="2" y1="54" x2="234" y2="54" stroke="#B84238" stroke-width="3"/>
+      <circle cx="118" cy="54" r="18" fill="#1C242B"/><rect x="98" y="72" width="40" height="84" rx="10" fill="#5E6B75"/>
+      <rect x="142" y="32" width="82" height="18" rx="9" fill="#FFFFFF" opacity="0.92"/><text x="183" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B84238">线切过头颈！</text>
+      <circle cx="24" cy="24" r="12" fill="#B84238"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✕</text>
+    </g>
+    <text x="22" y="232" font-size="12" font-weight="700" fill="#B84238">常见错误</text>
+    <text x="22" y="252" font-size="11.5" fill="#5E6B75">水平线正穿过眼睛或脖子，视觉像被割开。</text>
+    <!-- GOOD box -->
+    <g transform="translate(290, 50)">
+      <rect width="236" height="158" rx="10" fill="#E3EFEA" stroke="#2F6F5E" stroke-width="1.8"/>
+      <rect x="2" y="112" width="232" height="44" rx="0" fill="#6B9AB0" opacity="0.6"/>
+      <line x1="2" y1="112" x2="234" y2="112" stroke="#2F6F5E" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <circle cx="156" cy="58" r="17" fill="#1C242B"/><rect x="138" y="75" width="36" height="81" rx="10" fill="#C96A3A" opacity="0.85"/>
+      <text x="16" y="106" font-size="10.5" font-weight="700" fill="#2F6F5E">压在下 1/3 线</text>
+      <circle cx="24" cy="24" r="12" fill="#2F6F5E"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✓</text>
+    </g>
+    <text x="290" y="232" font-size="12" font-weight="700" fill="#2F6F5E">立刻改进</text>
+    <text x="290" y="252" font-size="11.5" fill="#5E6B75">蹲低或抬高机位，把海平线移到下 1/3 处。</text>
+    <!-- center arrow -->
+    <text x="274" y="136" text-anchor="middle" font-size="22" font-weight="700" fill="#5E6B75">→</text>
+  </g>
+
+  <g transform="translate(612, 122)">
+    <rect width="548" height="292" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+    <text x="22" y="34" font-size="15.5" font-weight="700" fill="#1C242B">02. 人物正中呆站无留白</text>
+    <!-- BAD box -->
+    <g transform="translate(22, 50)">
+      <rect width="236" height="158" rx="10" fill="#F9E5E3" stroke="#B84238" stroke-width="1.8"/>
+      <line x1="118" y1="8" x2="118" y2="150" stroke="#B84238" stroke-width="1" stroke-dasharray="4 4"/>
+      <circle cx="118" cy="56" r="18" fill="#1C242B"/><rect x="94" y="74" width="48" height="82" rx="10" fill="#5E6B75"/>
+      <rect x="44" y="131" width="148" height="18" rx="9" fill="#FFFFFF" opacity="0.92"/><text x="118" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B84238">直瞪镜头 + 左右无方向</text>
+      <circle cx="24" cy="24" r="12" fill="#B84238"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✕</text>
+    </g>
+    <text x="22" y="232" font-size="12" font-weight="700" fill="#B84238">常见错误</text>
+    <text x="22" y="252" font-size="11.5" fill="#5E6B75">正面居中像证件照，两边风景被均匀切碎。</text>
+    <!-- GOOD box -->
+    <g transform="translate(290, 50)">
+      <rect width="236" height="158" rx="10" fill="#E3EFEA" stroke="#2F6F5E" stroke-width="1.8"/>
+      <line x1="158" y1="4" x2="158" y2="154" stroke="#2F6F5E" stroke-width="1.3" stroke-dasharray="4 4"/>
+      <circle cx="158" cy="60" r="16" fill="#1C242B"/><path d="M 142,76 L 176,76 L 180,156 L 138,156 Z" fill="#C96A3A" opacity="0.85"/>
+      <line x1="138" y1="60" x2="54" y2="60" stroke="#2F6F5E" stroke-width="2.5" marker-end="url(#arrowGreen)"/>
+      <text x="36" y="80" font-size="10.5" font-weight="700" fill="#2F6F5E">视线前方留白</text>
+      <circle cx="24" cy="24" r="12" fill="#2F6F5E"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✓</text>
+    </g>
+    <text x="290" y="232" font-size="12" font-weight="700" fill="#2F6F5E">立刻改进</text>
+    <text x="290" y="252" font-size="11.5" fill="#5E6B75">站三分线、侧身 45° 朝向大片留白区域。</text>
+    <!-- center arrow -->
+    <text x="274" y="136" text-anchor="middle" font-size="22" font-weight="700" fill="#5E6B75">→</text>
+  </g>
+
+  <g transform="translate(40, 434)">
+    <rect width="548" height="292" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+    <text x="22" y="34" font-size="15.5" font-weight="700" fill="#1C242B">03. 正午顶光“熊猫眼”与杂背景</text>
+    <!-- BAD box -->
+    <g transform="translate(22, 50)">
+      <rect width="236" height="158" rx="10" fill="#F9E5E3" stroke="#B84238" stroke-width="1.8"/>
+      <circle cx="118" cy="24" r="10" fill="#D99B26"/>
+      <line x1="118" y1="36" x2="118" y2="50" stroke="#D99B26" stroke-width="2"/>
+      <circle cx="118" cy="74" r="20" fill="#ECCAB2"/>
+      <ellipse cx="111" cy="71" rx="5" ry="4" fill="#3A2F2A"/><ellipse cx="125" cy="71" rx="5" ry="4" fill="#3A2F2A"/>
+      <rect x="172" y="66" width="26" height="82" fill="#7D858C"/><line x1="56" y1="16" x2="56" y2="154" stroke="#4D5459" stroke-width="5"/>
+      <rect x="108" y="133" width="122" height="18" rx="9" fill="#FFFFFF" opacity="0.92"/><text x="169" y="146" text-anchor="middle" font-size="10" font-weight="700" fill="#B84238">电线杆插头 + 眼窝黑影</text>
+      <circle cx="24" cy="24" r="12" fill="#B84238"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✕</text>
+    </g>
+    <text x="22" y="232" font-size="12" font-weight="700" fill="#B84238">常见错误</text>
+    <text x="22" y="252" font-size="11.5" fill="#5E6B75">正午阳光直砸头顶形成黑眼圈，背后电线杆杂乱。</text>
+    <!-- GOOD box -->
+    <g transform="translate(290, 50)">
+      <rect width="236" height="158" rx="10" fill="#E3EFEA" stroke="#2F6F5E" stroke-width="1.8"/>
+      <path d="M 16,18 Q 118,4 220,18 L 220,40 Q 118,28 16,40 Z" fill="#2F6F5E" opacity="0.35"/>
+      <circle cx="118" cy="78" r="20" fill="#F2D8C4"/>
+      <circle cx="111" cy="76" r="2.2" fill="#1C242B"/><circle cx="125" cy="76" r="2.2" fill="#1C242B"/>
+      <path d="M 111,86 Q 118,91 125,86" fill="none" stroke="#8C5A48" stroke-width="1.8"/>
+      <circle cx="186" cy="96" r="14" fill="#FBF2DB" opacity="0.7"/><circle cx="62" cy="108" r="11" fill="#FBF2DB" opacity="0.6"/>
+      <text x="118" y="144" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2F6F5E">退入树荫开放阴影 + 换净背景</text>
+      <circle cx="24" cy="24" r="12" fill="#2F6F5E"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✓</text>
+    </g>
+    <text x="290" y="232" font-size="12" font-weight="700" fill="#2F6F5E">立刻改进</text>
+    <text x="290" y="252" font-size="11.5" fill="#5E6B75">挪步进树荫，横移半步避开杂物电线杆。</text>
+    <!-- center arrow -->
+    <text x="274" y="136" text-anchor="middle" font-size="22" font-weight="700" fill="#5E6B75">→</text>
+  </g>
+
+  <g transform="translate(612, 434)">
+    <rect width="548" height="292" rx="16" fill="#FFFFFF" stroke="#DED8CC" filter="url(#cardShadow)"/>
+    <text x="22" y="34" font-size="15.5" font-weight="700" fill="#1C242B">04. 关节切边 / 头顶贴边 / 僵硬剪刀手</text>
+    <!-- BAD box -->
+    <g transform="translate(22, 50)">
+      <rect width="236" height="158" rx="10" fill="#F9E5E3" stroke="#B84238" stroke-width="1.8"/>
+      <circle cx="118" cy="22" r="20" fill="#1C242B"/>
+      <rect x="92" y="42" width="52" height="114" fill="#5E6B75"/>
+      <line x1="146" y1="68" x2="162" y2="52" stroke="#5E6B75" stroke-width="5"/><line x1="162" y1="52" x2="156" y2="36" stroke="#5E6B75" stroke-width="3"/><line x1="162" y1="52" x2="170" y2="38" stroke="#5E6B75" stroke-width="3"/>
+      <rect x="34" y="133" width="168" height="18" rx="9" fill="#FFFFFF" opacity="0.92"/><text x="118" y="146" text-anchor="middle" font-size="10.5" font-weight="700" fill="#B84238">头顶贴死 + 膝/脚踝乱切边</text>
+      <circle cx="24" cy="24" r="12" fill="#B84238"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✕</text>
+    </g>
+    <text x="22" y="232" font-size="12" font-weight="700" fill="#B84238">常见错误</text>
+    <text x="22" y="252" font-size="11.5" fill="#5E6B75">压迫感强，站在原地比 V 字表情僵硬。</text>
+    <!-- GOOD box -->
+    <g transform="translate(290, 50)">
+      <rect width="236" height="158" rx="10" fill="#E3EFEA" stroke="#2F6F5E" stroke-width="1.8"/>
+      <circle cx="122" cy="52" r="15" fill="#1C242B"/>
+      <path d="M 108,68 L 136,68 L 138,112 L 106,112 Z" fill="#C96A3A" opacity="0.88"/>
+      <path d="M 114,112 L 102,146 M 128,112 L 146,144" stroke="#2F6F5E" stroke-width="7" stroke-linecap="round"/>
+      <line x1="60" y1="28" x2="180" y2="28" stroke="#2F6F5E" stroke-width="1.2" stroke-dasharray="3 3"/>
+      <text x="166" y="34" font-size="9.5" font-weight="700" fill="#2F6F5E">留呼吸边</text>
+      <text x="122" y="152" text-anchor="middle" font-size="10" font-weight="700" fill="#2F6F5E">走动抓拍更自然 · 完整入画</text>
+      <circle cx="24" cy="24" r="12" fill="#2F6F5E"/><text x="24" y="29" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">✓</text>
+    </g>
+    <text x="290" y="232" font-size="12" font-weight="700" fill="#2F6F5E">立刻改进</text>
+    <text x="290" y="252" font-size="11.5" fill="#5E6B75">头顶留 1/6、脚下留白；靠走动/拿道具抓拍。</text>
+    <!-- center arrow -->
+    <text x="274" y="136" text-anchor="middle" font-size="22" font-weight="700" fill="#5E6B75">→</text>
+  </g>
+<text x="1160" y="744" text-anchor="end" font-size="11" fill="#5E6B75">纯矢量构图教学图解 · 供摄影构图演示网站整合复用（非实拍照片）</text></svg>

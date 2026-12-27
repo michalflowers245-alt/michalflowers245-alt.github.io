@@ -1,0 +1,111 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="烤箱脆烤三铁律对比图：控水与单层留缝 vs 挤锅焖软">
+  <defs>
+    <style>
+      .title { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 28px; font-weight: 700; fill: #232A26; }
+      .subtitle { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 14px; fill: #5A655E; }
+      .sec { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 18px; font-weight: 700; }
+      .label { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 14px; font-weight: 700; fill: #232A26; }
+      .small { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 12.5px; fill: #4A544E; }
+      .badge { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .foot { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; font-size: 11px; fill: #6C7670; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="720" fill="#FAF8F4" rx="16"/>
+  <rect x="24" y="24" width="1152" height="672" fill="#FFFFFF" stroke="#E3DFD5" stroke-width="1.5" rx="14"/>
+
+  <text x="56" y="72" class="title">为什么你烤的西兰花/红薯总发软？一张图看懂脆烤三铁律</text>
+  <text x="56" y="98" class="subtitle">烤箱烤蔬菜的本质是“表面快速脱水 + 高温焦糖化/美拉德反应”，水汽散不出去就会变成清蒸水煮感</text>
+  <line x1="56" y1="116" x2="1144" y2="116" stroke="#E8E4DA" stroke-width="1.5"/>
+
+  <!-- Left: WRONG (Crowded & Wet) -->
+  <rect x="56" y="140" width="522" height="360" rx="14" fill="#FDF6F4" stroke="#EBCBC3" stroke-width="2"/>
+  <rect x="56" y="140" width="522" height="44" rx="14" fill="#C8553D"/>
+  <rect x="56" y="164" width="522" height="20" fill="#C8553D"/>
+  <text x="317" y="168" text-anchor="middle" class="badge">✗ 失败模式：洗完没擦干 + 堆太满 + 低温</text>
+
+  <!-- Baking Tray Side Cross-section -->
+  <path d="M 108 380 L 122 414 L 512 414 L 526 380" fill="none" stroke="#5A605C" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="122" y1="414" x2="512" y2="414" stroke="#5A605C" stroke-width="4"/>
+
+  <!-- Stacked veggies -->
+  <ellipse cx="185" cy="390" rx="34" ry="18" fill="#6F7D63"/>
+  <ellipse cx="235" cy="388" rx="36" ry="18" fill="#657359"/>
+  <ellipse cx="288" cy="391" rx="38" ry="17" fill="#707E64"/>
+  <ellipse cx="342" cy="388" rx="35" ry="19" fill="#647258"/>
+  <ellipse cx="395" cy="390" rx="36" ry="18" fill="#6F7D63"/>
+  <ellipse cx="448" cy="391" rx="34" ry="17" fill="#637057"/>
+  <!-- second layer -->
+  <ellipse cx="215" cy="364" rx="32" ry="17" fill="#77856A"/>
+  <ellipse cx="272" cy="360" rx="35" ry="18" fill="#6D7A61"/>
+  <ellipse cx="330" cy="362" rx="34" ry="17" fill="#768469"/>
+  <ellipse cx="385" cy="365" rx="33" ry="16" fill="#6A785E"/>
+  <ellipse cx="302" cy="336" rx="30" ry="15" fill="#7C8A6F"/>
+
+  <!-- Trapped Steam cloud -->
+  <path d="M 190 326 Q 210 296 240 310 Q 260 278 300 290 Q 335 272 368 296 Q 405 288 422 320" fill="none" stroke="#9AA8AF" stroke-width="3" stroke-dasharray="6,5"/>
+  <text x="317" y="266" text-anchor="middle" class="label" fill="#68767D">水汽被困在食材缝隙（≈100°C 闷蒸）</text>
+  <text x="317" y="446" text-anchor="middle" class="small" fill="#9E3B28">结果：颜色发灰橄榄绿 · 口感软烂出水 · 边缘无法焦香</text>
+  <text x="317" y="472" text-anchor="middle" class="small">常见于：小烤盘硬塞两颗西兰花、180°C 温吞烤、洗后直接倒油</text>
+
+  <!-- Right: RIGHT (Dry & Spaced) -->
+  <rect x="622" y="140" width="522" height="360" rx="14" fill="#F4F8F4" stroke="#C5DCC8" stroke-width="2"/>
+  <rect x="622" y="140" width="522" height="44" rx="14" fill="#3D6B4C"/>
+  <rect x="622" y="164" width="522" height="20" fill="#3D6B4C"/>
+  <text x="883" y="168" text-anchor="middle" class="badge">✓ 成功模式：彻底擦干 + 单层留缝 + 220°C 高温</text>
+
+  <!-- Baking Tray Side Cross-section -->
+  <path d="M 674 380 L 688 414 L 1078 414 L 1092 380" fill="none" stroke="#3B423E" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="688" y1="414" x2="1078" y2="414" stroke="#3B423E" stroke-width="4"/>
+
+  <!-- Evenly spaced crispy veggies with golden edges -->
+  <g>
+    <ellipse cx="745" cy="390" rx="31" ry="18" fill="#467E4D" stroke="#9B6620" stroke-width="2.5"/>
+    <ellipse cx="837" cy="390" rx="31" ry="18" fill="#4A8351" stroke="#9B6620" stroke-width="2.5"/>
+    <ellipse cx="929" cy="390" rx="31" ry="18" fill="#467E4D" stroke="#9B6620" stroke-width="2.5"/>
+    <ellipse cx="1021" cy="390" rx="31" ry="18" fill="#4A8351" stroke="#9B6620" stroke-width="2.5"/>
+  </g>
+  <!-- Air gap indicators -->
+  <text x="791" y="400" text-anchor="middle" class="small" fill="#3D6B4C">↔</text>
+  <text x="883" y="400" text-anchor="middle" class="small" fill="#3D6B4C">↔</text>
+  <text x="975" y="400" text-anchor="middle" class="small" fill="#3D6B4C">↔</text>
+
+  <!-- Heat arrows & escaping steam -->
+  <g stroke="#D97B48" stroke-width="2.5" fill="none">
+    <path d="M 745 316 L 745 358"/>
+    <path d="M 837 316 L 837 358"/>
+    <path d="M 929 316 L 929 358"/>
+    <path d="M 1021 316 L 1021 358"/>
+  </g>
+  <g fill="#D97B48">
+    <polygon points="739,356 751,356 745,367"/>
+    <polygon points="831,356 843,356 837,367"/>
+    <polygon points="923,356 935,356 929,367"/>
+    <polygon points="1015,356 1027,356 1021,367"/>
+  </g>
+  <text x="883" y="266" text-anchor="middle" class="label" fill="#3D6B4C">热风直达四面 · 水汽瞬间散逸（&gt;150°C 焦香）</text>
+  <text x="883" y="290" text-anchor="middle" class="small" fill="#B65B29">↑ 高温热空气在每块蔬菜间自由对流 ↑</text>
+  <text x="883" y="446" text-anchor="middle" class="small" fill="#2A5438">结果：鲜亮翠绿/金橙色 · 边缘焦香脆 · 内芯嫩甜多汁</text>
+  <text x="883" y="472" text-anchor="middle" class="small">同样适用于平底锅煎口蘑：切记分批铺单层，出锅前再放盐</text>
+
+  <!-- Bottom 3 Golden Rules Strip -->
+  <rect x="56" y="524" width="346" height="124" rx="12" fill="#F7F6F1" stroke="#DFDBD0"/>
+  <text x="76" y="554" class="label">铁律 1 · 彻底控干水汽</text>
+  <text x="76" y="580" class="small">西兰花洗后甩干再用厨房纸按压；</text>
+  <text x="76" y="602" class="small">红薯切角后擦干表面游离水；</text>
+  <text x="76" y="624" class="small">口蘑快冲后立刻擦干或直接刷净。</text>
+
+  <rect x="427" y="524" width="346" height="124" rx="12" fill="#F7F6F1" stroke="#DFDBD0"/>
+  <text x="447" y="554" class="label">铁律 2 · 均匀切块 + 单层留缝</text>
+  <text x="447" y="580" class="small">块头大小一致才能同步熟透；</text>
+  <text x="447" y="602" class="small">每块之间至少留 0.5–1 cm 间距；</text>
+  <text x="447" y="624" class="small">烤盘不够大就宁可分两批或用两盘。</text>
+
+  <rect x="798" y="524" width="346" height="124" rx="12" fill="#F7F6F1" stroke="#DFDBD0"/>
+  <text x="818" y="554" class="label">铁律 3 · 充分预热 + 蒜/酸后放</text>
+  <text x="818" y="580" class="small">烤箱提前预热至 220°C 再入炉；</text>
+  <text x="818" y="602" class="small">红薯烤到一半务必翻面贴盘上色；</text>
+  <text x="818" y="624" class="small">柠檬汁出锅后再挤，保留清香防发软。</text>
+
+  <text x="56" y="676" class="foot">原创矢量教学示意图 · 温度以实际家用烤箱表现微调（不同品牌烤箱存在 ±10–15°C 温差），建议首次制作最后 5 分钟勤观察上色。</text>
+</svg>

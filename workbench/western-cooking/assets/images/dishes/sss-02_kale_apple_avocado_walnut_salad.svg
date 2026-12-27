@@ -1,0 +1,107 @@
+<svg preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="按摩羽衣甘蓝苹果牛油果核桃沙拉原创矢量案例示意图">
+  <defs>
+    <radialGradient id="bg02" cx="48%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#F6F5F0"/>
+      <stop offset="100%" stop-color="#E2E4DF"/>
+    </radialGradient>
+    <radialGradient id="bowl02" cx="45%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#FCFBF8"/>
+      <stop offset="88%" stop-color="#E6E4DC"/>
+      <stop offset="100%" stop-color="#CECBC2"/>
+    </radialGradient>
+    <filter id="sh02" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#3E443E" flood-opacity="0.16"/>
+    </filter>
+    <style>
+      .t { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#bg02)"/>
+  <!-- Linen band -->
+  <rect x="0" y="540" width="1200" height="360" fill="#DCDFD9" opacity="0.55"/>
+
+  <!-- Bowl -->
+  <g filter="url(#sh02)">
+    <ellipse cx="570" cy="465" rx="300" ry="262" fill="url(#bowl02)" stroke="#CCC9BF" stroke-width="3"/>
+    <ellipse cx="570" cy="465" rx="268" ry="230" fill="#2A4D33"/>
+  </g>
+
+  <!-- Glossy massaged kale leaves -->
+  <g>
+    <path d="M350 470 Q380 350 490 320 Q560 300 650 320 Q760 350 795 450 Q785 560 670 618 Q560 660 440 612 Q345 560 350 470 Z" fill="#2E5F39"/>
+    <path d="M378 440 Q430 375 510 390 Q545 430 490 485 Q420 510 378 440 Z" fill="#3B7546"/>
+    <path d="M510 342 Q595 316 680 368 Q655 435 568 422 Q520 395 510 342 Z" fill="#41814C"/>
+    <path d="M620 420 Q708 380 765 446 Q742 528 656 516 Q612 478 620 420 Z" fill="#376F42"/>
+    <path d="M402 528 Q472 482 545 538 Q522 612 444 590 Q398 566 402 528 Z" fill="#3D7948"/>
+    <path d="M538 504 Q626 488 688 552 Q646 620 554 606 Q518 564 538 504 Z" fill="#468751"/>
+    <!-- soft oil sheen highlights -->
+    <path d="M430 412 Q470 396 502 418" fill="none" stroke="#85B88E" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    <path d="M652 444 Q692 426 724 452" fill="none" stroke="#85B88E" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+    <path d="M562 542 Q608 526 644 550" fill="none" stroke="#85B88E" stroke-width="4.5" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Crisp red apple slices fanned -->
+  <g transform="translate(468,395) rotate(-26)">
+    <path d="M-76 16 Q0 -44 76 16 Q0 42 -76 16 Z" fill="#FBF4DF" stroke="#C84639" stroke-width="6"/>
+    <path d="M-66 40 Q10 -20 86 40 Q10 66 -66 40 Z" fill="#FAF0D6" stroke="#C84639" stroke-width="6"/>
+    <path d="M-56 64 Q20 4 96 64 Q20 90 -56 64 Z" fill="#FBF4DF" stroke="#C84639" stroke-width="6"/>
+  </g>
+
+  <!-- Creamy avocado cubes -->
+  <g stroke="#6C8C3A" stroke-width="1.5">
+    <rect x="612" y="382" width="44" height="38" rx="8" fill="#A9C75E" transform="rotate(14 634 401)"/>
+    <rect x="668" y="424" width="42" height="38" rx="8" fill="#B5D16B" transform="rotate(-10 689 443)"/>
+    <rect x="598" y="456" width="46" height="40" rx="8" fill="#9EBE54" transform="rotate(22 621 476)"/>
+    <rect x="466" y="518" width="44" height="36" rx="8" fill="#B5D16B" transform="rotate(-16 488 536)"/>
+    <rect x="530" y="546" width="42" height="36" rx="8" fill="#A5C35B" transform="rotate(10 551 564)"/>
+  </g>
+
+  <!-- Toasted walnuts -->
+  <g fill="#A8743E" stroke="#6E451F" stroke-width="1.5">
+    <ellipse cx="566" cy="368" rx="18" ry="13" transform="rotate(20 566 368)"/>
+    <ellipse cx="708" cy="498" rx="20" ry="14" transform="rotate(-18 708 498)"/>
+    <ellipse cx="420" cy="494" rx="18" ry="13" transform="rotate(12 420 494)"/>
+    <ellipse cx="634" cy="566" rx="19" ry="13" transform="rotate(-10 634 566)"/>
+    <ellipse cx="546" cy="462" rx="16" ry="12" transform="rotate(34 546 462)"/>
+  </g>
+
+  <!-- Shaved Parmesan ribbons -->
+  <g fill="#FBF5DF" stroke="#DDD0AE" stroke-width="1">
+    <path d="M490 462 Q522 446 544 468 Q514 480 490 462 Z"/>
+    <path d="M642 518 Q674 504 696 522 Q668 538 642 518 Z"/>
+    <path d="M582 328 Q610 318 626 336 Q598 346 582 328 Z"/>
+  </g>
+
+  <!-- Small Dijon vinaigrette glass bowl -->
+  <g transform="translate(970,515)" filter="url(#sh02)">
+    <circle cx="0" cy="0" r="88" fill="#FFFFFF" fill-opacity="0.82" stroke="#D2D5CE" stroke-width="3"/>
+    <circle cx="0" cy="0" r="72" fill="#EBD06E"/>
+    <ellipse cx="-16" cy="-16" rx="30" ry="14" fill="#F8E7A2" opacity="0.65" transform="rotate(-24 -16 -16)"/>
+    <circle cx="14" cy="18" r="2.5" fill="#7C5E22"/>
+    <circle cx="-18" cy="22" r="2" fill="#7C5E22"/>
+    <circle cx="26" cy="-12" r="2" fill="#7C5E22"/>
+  </g>
+
+  <!-- Title & Callouts -->
+  <rect x="44" y="38" width="540" height="86" rx="14" fill="#FFFFFF" fill-opacity="0.9" stroke="#D9DDD6"/>
+  <text x="68" y="76" class="t" font-size="26" font-weight="700" fill="#232A26">按摩羽衣甘蓝苹果牛油果核桃沙拉</text>
+  <text x="68" y="106" class="t" font-size="14" fill="#5A655E">2 人份 · 2:1 柠檬第戎乳化油醋汁 · 15 分钟免烤箱</text>
+
+  <g class="t" font-size="13" fill="#232A26">
+    <line x1="970" y1="427" x2="970" y2="365" stroke="#B08926" stroke-width="1.5"/>
+    <rect x="862" y="318" width="218" height="46" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#E7D8B0"/>
+    <text x="878" y="346">第戎芥末辅助油水稳定乳化</text>
+
+    <line x1="708" y1="498" x2="862" y2="690" stroke="#6E451F" stroke-width="1.5"/>
+    <rect x="836" y="676" width="256" height="46" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#DFCBB8"/>
+    <text x="852" y="704">核桃干锅小火焙香 3 分钟（可换南瓜子）</text>
+
+    <line x1="398" y1="468" x2="230" y2="310" stroke="#3D6B4C" stroke-width="1.5"/>
+    <rect x="64" y="264" width="254" height="46" rx="8" fill="#FFFFFF" fill-opacity="0.92" stroke="#CFDED3"/>
+    <text x="80" y="292">去硬梗后揉捏 2 分钟至翠绿油润</text>
+  </g>
+
+  <rect x="44" y="828" width="1112" height="40" rx="10" fill="#232A26" fill-opacity="0.82"/>
+  <text x="600" y="853" text-anchor="middle" class="t" font-size="13" fill="#FAF8F4">原创矢量案例示意图 · 仅作食材组成、质地特征与摆盘参考，非实拍照片</text>
+</svg>
