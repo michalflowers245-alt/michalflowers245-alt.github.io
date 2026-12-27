@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680">
+  
+  <defs>
+    <style>
+      text { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', -apple-system, sans-serif; fill: #1E1D1B; }
+      .title { font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+      .sub { font-size: 13px; fill: #66615A; }
+      .tag { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+      .panel-title { font-size: 14px; font-weight: 700; fill: #1E1D1B; }
+      .label { font-size: 12px; font-weight: 600; }
+      .label-sm { font-size: 11px; fill: #66615A; }
+      .label-gold { font-size: 11.5px; font-weight: 700; fill: #C98A3C; }
+      .label-teal { font-size: 11.5px; font-weight: 700; fill: #2F667A; }
+      .label-red { font-size: 11.5px; font-weight: 700; fill: #B84A39; }
+      .label-green { font-size: 11.5px; font-weight: 700; fill: #2F7A5B; }
+      .mono { font-family: 'SF Mono', Menlo, monospace; font-size: 11px; }
+    </style>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C98A3C"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F667A"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E1D1B"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B84A39"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F7A5B"/>
+    </marker>
+    <linearGradient id="light-cone-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-l" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-diag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="floor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ECE6DC" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="680" fill="#F7F4EF"/>
+  <rect x="30" y="24" width="1140" height="72" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="56" y="57" class="title">室内自然光四大窗光角度与机位矩阵</text>
+  <text x="56" y="80" class="sub">先定窗户方位，再转人物朝向，最后挪相机机位——牢记：不要一进屋先开黄顶灯</text>
+  <rect x="932" y="42" width="214" height="36" rx="18" fill="#F4E5CE" stroke="#C98A3C" stroke-width="1"/>
+  <text x="1039" y="64" text-anchor="middle" class="label-gold">金色箭头=光向 · 青蓝=拍摄方向</text>
+
+  
+  <g transform="translate(30,114)">
+    <rect x="0" y="0" width="556" height="260" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="18" y="16" width="32" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="34" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">01</text>
+    <text x="60" y="33" class="panel-title">45° 前侧短光（最推荐）</text>
+    <text x="538" y="32" text-anchor="end" class="label-gold">光比 ≈ 1:3</text>
+    <line x1="18" y1="50" x2="538" y2="50" stroke="#DDD6CB" stroke-width="1"/>
+    <!-- Left floor plan mini -->
+    <rect x="18" y="64" width="260" height="176" rx="8" fill="url(#floor-grid)" stroke="#DDD6CB" stroke-width="1"/>
+    
+  <rect x="10" y="36" width="10" height="96" fill="#CBE0E6" stroke="#2F667A" stroke-width="1.2"/>
+  <polygon points="20,42 150,62 150,118 20,126" fill="url(#light-cone-r)"/>
+  <line x1="28" y1="84" x2="112" y2="84" stroke="#C98A3C" stroke-width="2" marker-end="url(#arr-gold)"/>
+  
+    <g transform="translate(146,86) rotate(-45)">
+      <ellipse cx="0" cy="3" rx="22" ry="11" fill="#E8E1D6" stroke="#1E1D1B" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="11" fill="#5D554B" stroke="#1E1D1B" stroke-width="1.6"/>
+      <path d="M 0,-11 A 11,11 0 0,0 0,11 Z" fill="#F4E5CE" stroke="none"/>
+      <polygon points="0,-19 -5,-12 5,-12" fill="#C98A3C"/>
+      <line x1="0" y1="-19" x2="0" y2="-36" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    </g>
+    <text x="146" y="118" text-anchor="middle" class="label">脸向窗45°</text>
+  <line x1="196" y1="140" x2="162" y2="108" stroke="#2F667A" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <circle cx="206" cy="148" r="9" fill="#1E1D1B"/>
+  <text x="218" y="164" class="label-teal">相机</text>
+  <text x="24" y="28" class="label-teal">窗</text>
+    <!-- Right explanation -->
+    <text x="298" y="92" class="label">光影特征</text>
+    <text x="298" y="114" class="label-sm">亮面占小侧、暗面朝向镜头，立体度最高</text>
+    <text x="298" y="132" class="label-sm">脸颊出现柔和三角形伦勃朗亮区，最显脸瘦</text>
+    <text x="298" y="164" class="label">适合人群与题材</text>
+    <text x="298" y="186" class="label-sm">日常半身、情绪人像、杂志肖像</text>
+    <rect x="298" y="204" width="234" height="28" rx="6" fill="#E1ECEF"/>
+    <text x="415" y="222" text-anchor="middle" class="label-teal">相机在暗侧拍摄，补偿 -0.3 EV</text>
+  </g>
+  
+  <g transform="translate(614,114)">
+    <rect x="0" y="0" width="556" height="260" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="18" y="16" width="32" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="34" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">02</text>
+    <text x="60" y="33" class="panel-title">90° 纯侧光（戏剧感）</text>
+    <text x="538" y="32" text-anchor="end" class="label-gold">光比 ≈ 1:4–1:6</text>
+    <line x1="18" y1="50" x2="538" y2="50" stroke="#DDD6CB" stroke-width="1"/>
+    <!-- Left floor plan mini -->
+    <rect x="18" y="64" width="260" height="176" rx="8" fill="url(#floor-grid)" stroke="#DDD6CB" stroke-width="1"/>
+    
+  <rect x="10" y="36" width="10" height="96" fill="#CBE0E6" stroke="#2F667A" stroke-width="1.2"/>
+  <polygon points="20,42 150,62 150,118 20,126" fill="url(#light-cone-r)"/>
+  <line x1="28" y1="84" x2="112" y2="84" stroke="#C98A3C" stroke-width="2" marker-end="url(#arr-gold)"/>
+  
+    <g transform="translate(146,86) rotate(0)">
+      <ellipse cx="0" cy="3" rx="22" ry="11" fill="#E8E1D6" stroke="#1E1D1B" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="11" fill="#5D554B" stroke="#1E1D1B" stroke-width="1.6"/>
+      <path d="M 0,-11 A 11,11 0 0,0 0,11 Z" fill="#F4E5CE" stroke="none"/>
+      <polygon points="0,-19 -5,-12 5,-12" fill="#C98A3C"/>
+      <line x1="0" y1="-19" x2="0" y2="-36" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    </g>
+    <text x="146" y="118" text-anchor="middle" class="label">面朝相机</text>
+  <line x1="146" y1="140" x2="146" y2="114" stroke="#2F667A" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <circle cx="146" cy="150" r="9" fill="#1E1D1B"/>
+  <text x="166" y="156" class="label-teal">相机</text>
+  <text x="24" y="28" class="label-teal">窗</text>
+    <!-- Right explanation -->
+    <text x="298" y="92" class="label">光影特征</text>
+    <text x="298" y="114" class="label-sm">明暗各半分割，皮肤纹理与骨相极为突出</text>
+    <text x="298" y="132" class="label-sm">背景远离窗户自然压暗，空间安静克制</text>
+    <text x="298" y="164" class="label">适合人群与题材</text>
+    <text x="298" y="186" class="label-sm">电影感肖像、硬朗男/女骨相照</text>
+    <rect x="298" y="204" width="234" height="28" rx="6" fill="#E1ECEF"/>
+    <text x="415" y="222" text-anchor="middle" class="label-teal">若暗部过黑，对面铺白墙/白纸补光</text>
+  </g>
+  
+  <g transform="translate(30,394)">
+    <rect x="0" y="0" width="556" height="260" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="18" y="16" width="32" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="34" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">03</text>
+    <text x="60" y="33" class="panel-title">柔和顺光（最讨喜皮肤）</text>
+    <text x="538" y="32" text-anchor="end" class="label-gold">光比 ≈ 1:1.5</text>
+    <line x1="18" y1="50" x2="538" y2="50" stroke="#DDD6CB" stroke-width="1"/>
+    <!-- Left floor plan mini -->
+    <rect x="18" y="64" width="260" height="176" rx="8" fill="url(#floor-grid)" stroke="#DDD6CB" stroke-width="1"/>
+    
+  <rect x="86" y="156" width="96" height="10" fill="#CBE0E6" stroke="#2F667A" stroke-width="1.2"/>
+  <polygon points="92,156 112,72 156,72 176,156" fill="#C98A3C" fill-opacity="0.16"/>
+  <line x1="134" y1="144" x2="134" y2="100" stroke="#C98A3C" stroke-width="2" marker-end="url(#arr-gold)"/>
+  
+    <g transform="translate(134,62) rotate(180)">
+      <ellipse cx="0" cy="3" rx="22" ry="11" fill="#E8E1D6" stroke="#1E1D1B" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="11" fill="#5D554B" stroke="#1E1D1B" stroke-width="1.6"/>
+      <path d="M -11,0 A 11,11 0 0,1 11,0 Z" fill="#F4E5CE" stroke="none"/>
+      <polygon points="0,-19 -5,-12 5,-12" fill="#C98A3C"/>
+      <line x1="0" y1="-19" x2="0" y2="-36" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    </g>
+    <text x="134" y="94" text-anchor="middle" class="label">正对窗面</text>
+  <line x1="100" y1="128" x2="122" y2="86" stroke="#2F667A" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <circle cx="94" cy="136" r="9" fill="#1E1D1B"/>
+  <text x="64" y="140" class="label-teal">相机</text>
+  <text x="188" y="165" class="label-teal">窗</text>
+    <!-- Right explanation -->
+    <text x="298" y="92" class="label">光影特征</text>
+    <text x="298" y="114" class="label-sm">人物正对大窗站立，摄影师背窗侧斜拍</text>
+    <text x="298" y="132" class="label-sm">光线均匀填平毛孔与法令纹，肤色通透</text>
+    <text x="298" y="164" class="label">适合人群与题材</text>
+    <text x="298" y="186" class="label-sm">清透日系、妆面特写、新手零翻车</text>
+    <rect x="298" y="204" width="234" height="28" rx="6" fill="#E1ECEF"/>
+    <text x="415" y="222" text-anchor="middle" class="label-teal">注意别让相机影子落在人物身上</text>
+  </g>
+  
+  <g transform="translate(614,394)">
+    <rect x="0" y="0" width="556" height="260" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+    <rect x="18" y="16" width="32" height="24" rx="6" fill="#1E1D1B"/>
+    <text x="34" y="32" text-anchor="middle" style="font-size:12px;font-weight:700;fill:#FFFFFF;">04</text>
+    <text x="60" y="33" class="panel-title">白纱逆光（空气轮廓光）</text>
+    <text x="538" y="32" text-anchor="end" class="label-gold">逆光高调</text>
+    <line x1="18" y1="50" x2="538" y2="50" stroke="#DDD6CB" stroke-width="1"/>
+    <!-- Left floor plan mini -->
+    <rect x="18" y="64" width="260" height="176" rx="8" fill="url(#floor-grid)" stroke="#DDD6CB" stroke-width="1"/>
+    
+  <rect x="66" y="14" width="128" height="10" fill="#CBE0E6" stroke="#2F667A" stroke-width="1.2"/>
+  <polygon points="72,24 188,24 170,120 90,120" fill="url(#light-cone-d)"/>
+  <line x1="130" y1="30" x2="130" y2="66" stroke="#C98A3C" stroke-width="2" marker-end="url(#arr-gold)"/>
+  
+    <g transform="translate(130,88) rotate(-90)">
+      <ellipse cx="0" cy="3" rx="22" ry="11" fill="#E8E1D6" stroke="#1E1D1B" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="11" fill="#5D554B" stroke="#1E1D1B" stroke-width="1.6"/>
+      <path d="M -11,0 A 11,11 0 0,0 11,0 Z" fill="#F4E5CE" stroke="none"/>
+      <polygon points="0,-19 -5,-12 5,-12" fill="#C98A3C"/>
+      <line x1="0" y1="-19" x2="0" y2="-36" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    </g>
+    <text x="130" y="120" text-anchor="middle" class="label">侧身迎光</text>
+  <line x1="168" y1="142" x2="144" y2="112" stroke="#2F667A" stroke-width="2.2" marker-end="url(#arr-teal)"/>
+  <circle cx="176" cy="150" r="9" fill="#1E1D1B"/>
+  <text x="188" y="156" class="label-teal">相机</text>
+  <text x="200" y="24" class="label-teal">纱窗</text>
+    <!-- Right explanation -->
+    <text x="298" y="92" class="label">光影特征</text>
+    <text x="298" y="114" class="label-sm">午后柔和逆光透纱帘，发丝肩背自带发光边</text>
+    <text x="298" y="132" class="label-sm">务必用浅色床单/白墙把光反射回正面脸部</text>
+    <text x="298" y="164" class="label">适合人群与题材</text>
+    <text x="298" y="186" class="label-sm">卧室飘窗、温柔治愈风、大留白封面</text>
+    <rect x="298" y="204" width="234" height="28" rx="6" fill="#E1ECEF"/>
+    <text x="415" y="222" text-anchor="middle" class="label-teal">对脸点测光，主动 +0.7 至 +1.3 EV</text>
+  </g>
+</svg>

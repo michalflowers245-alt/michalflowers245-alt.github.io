@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#050d18">
+  <title>炽月 · CINDER MOON ｜ 网页试玩 RC1</title>
+  <link rel="stylesheet" href="game.css">
+  <link rel="icon" href="art/mark.svg" type="image/svg+xml">
+</head>
+<body>
+  <main id="surface" aria-label="炽月，二轮 RC1，独立存档，横版忍者动作游戏">
+    <canvas id="game" width="960" height="540" tabindex="-1" role="img"
+      aria-label="炽月" aria-describedby="instructions">请用支持 Canvas 的浏览器运行炽月。</canvas>
+    <p class="sr" id="instructions">菜单用方向键选择，回车确认。标题页按 T 进入不写入进度的练习场。向右前进，击败头目。AD 移动，WS 瞄准，空格或 K 二段跳，按住 J 攻击，L 冲刺，I 奥义，Esc 暂停。可在设置中启用辅助模式和自动开火。</p>
+    <p id="resultHelp" hidden>方向键选择，回车、空格或点选确认。结算时 J 不确认。</p>
+    <div id="settings" hidden></div>
+    <nav id="buttons" aria-label="游戏菜单"></nav>
+    <div id="play" hidden>
+      <button id="pause" aria-label="暂停游戏" title="暂停 (Esc)"><i></i><i></i></button>
+      <div class="pad">
+        <button data-key="left" aria-label="向左">◀</button>
+        <button data-key="right" aria-label="向右">▶</button>
+        <button data-key="down" aria-label="向下">▼</button>
+        <button data-key="up" aria-label="向上">▲</button>
+        <button data-key="skill" aria-label="施放奥义">奥义</button><button data-key="dash" aria-label="冲刺">冲</button>
+        <button data-key="jump" aria-label="跳跃与二段跳">跳</button><button data-key="fire" aria-label="按住攻击">攻</button>
+      </div>
+      <div class="legend" aria-hidden="true"><span><b>A D</b> 移动</span><span><b>W S</b> 瞄准</span><span><b>J</b> 攻击</span><span><b>K</b> 二段跳</span><span><b>L</b> 冲刺</span><span><b>I</b> 奥义</span><span><b>ESC</b> 暂停</span></div>
+    </div>
+  </main>
+  <p id="rotate">横屏游玩，操作更舒适</p>
+  <noscript>请启用 JavaScript 后打开游戏。</noscript>
+  <script src="js/core.js"></script>
+  <script src="js/heroes.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/levels.js"></script>
+  <script src="js/combat.js"></script>
+  <script src="js/actors.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/hud.js"></script>
+  <script src="js/access.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/sentry.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/practice.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

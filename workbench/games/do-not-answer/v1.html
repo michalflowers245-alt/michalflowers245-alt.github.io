@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-7wH7/paktCB5RrFIOD4NLrEY9XPQPNrID01m+TMqMqY=' 'sha256-T55ytilxD4BHrV53rLk8RVpmHuefQ0xPn6qojp4xdNc=' 'sha256-GiaFc287h0YGrf4TwrPEMNO6fCh8pT3v3JcWJ1o/Xi4=' 'sha256-f0pU1Yp9CYMMd/1FIf+ynkof4yVSajvfAtltfFByONQ='; style-src 'unsafe-inline'; img-src 'self' data: file:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>请勿代答 · 芦汀渡口 · 本地独立档</title>
+<style>:root {
+  color-scheme: dark;
+  --background:#081011; --ink:#eee7d4; --dim:#afbdb5; --line:#374641; --warm:#e2bf88;
+  --copper:#e3785e; --glow:#98c0b1; --panel:#101c1c; --button:#142221;
+  --serif:"Songti SC","STSong","Source Han Serif SC","Noto Serif CJK SC","SimSun",serif;
+  --mono:ui-monospace,"SFMono-Regular",Consolas,monospace;
+  font-family: -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;
+  background:#050b0c; color:var(--ink); font-size:16px;
+}
+:root.large{font-size:20px}
+:root.contrast {
+  --background:#000;--ink:#fff;--dim:#eef6f2;--line:#a3bdbb;--warm:#ffdf89;--glow:#81ffda;
+  --panel:#000;--button:#0b1212;--copper:#ff9774;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:auto;max-width:1620px;min-height:100vh;background:var(--background);--edge:clamp(20px,5.6vw,94px)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:600}
+button,textarea,select{font:inherit;color:inherit}
+button{background:none;border:1px solid var(--line);padding:.6rem .95rem;min-height:44px;cursor:pointer;line-height:1.6;text-align:left;border-radius:2px}
+button:not(:disabled):hover,button[aria-pressed="true"],button[aria-expanded="true"]{color:var(--warm);border-color:var(--warm);background:#302d23}
+button:disabled{opacity:.55;cursor:default}
+button:focus-visible,select:focus-visible,textarea:focus-visible,.skip:focus{outline:3px solid var(--warm);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+.skip{position:fixed;z-index:5;top:-100px;left:1rem;background:#000;color:#fff;padding:1rem}
+.skip:focus{top:.5rem}
+header,.bar,footer,.brand,nav,.controls,.tabs{display:flex;align-items:center;flex-wrap:wrap}
+header,.bar,footer{justify-content:space-between;gap:.65rem}
+header,footer{padding:.78rem var(--edge);border-bottom:1px solid var(--line)}
+.brand{gap:.85rem}
+.brand svg{color:var(--copper);transform:rotate(-5deg)}
+h1{font-size:1.44rem;letter-spacing:.2em}
+.brand small{font-size:.78rem;letter-spacing:.12em;color:var(--dim);padding-left:1rem;border-left:1px solid var(--line)}
+nav{gap:.3rem}
+nav button{font-size:.92rem;letter-spacing:.04em;border-color:transparent;padding:.5rem .8rem;color:var(--dim)}
+#total{font: .82rem var(--mono);color:var(--warm);margin-left:.25rem}
+#vista{position:relative;isolation:isolate;overflow:hidden;height:clamp(260px,min(35vw,48vh),545px);background:#101b1c}
+#art,#art svg,#vista:after{position:absolute;inset:0;width:100%;height:100%;display:block}
+#art{z-index:-2}
+#vista:after{content:"";z-index:-1;background:linear-gradient(90deg,rgba(3,10,10,.66),transparent 51%),linear-gradient(0deg,rgba(3,10,10,.65),transparent 22%)}
+.caption{position:absolute;left:var(--edge);top:50%;transform:translateY(-50%);max-width:52%;text-shadow:0 2px 10px #000;color:#f1ebdc}
+.overline{font:.87rem var(--mono);letter-spacing:.22em;color:#f0cf9f}
+.caption h2{font-size:clamp(2.1rem,4.85vw,5rem);letter-spacing:.125em;line-height:1.26;margin:1rem 0 1.3rem}
+.place{display:flex;align-items:center;gap:.7rem;letter-spacing:.16em;font:.96rem var(--mono);color:#d3dbcc}
+.beacon{height:7px;width:7px;border-radius:50%;background:#f2704e;box-shadow:0 0 12px #c33c24}
+#pickup{position:absolute;bottom:1.5rem;right:var(--edge);max-width:76%;padding:.55rem 1rem;background:#0b1414ec;color:#eac999;border-left:2px solid #e3785e;font-size:.9rem}
+#pickup:empty,#assist:empty,#panelStatus:empty,#goal:empty,#puzzleTools:empty,#step:empty{display:none}
+#progress{position:absolute;bottom:0;left:0;right:0;display:grid;grid-template-columns:repeat(20,1fr);gap:4px}
+#progress i{height:3px;background:var(--line)}
+#progress .past{background:var(--glow)}
+#progress .now{background:var(--copper)}
+#dialogue{display:grid;grid-template-columns:1.12fr 1fr;gap:clamp(1.4rem,5vw,6rem);padding:clamp(24px,4.2vh,58px) var(--edge);min-height:250px}
+#speaker{font-size:1.12rem;letter-spacing:.18em;color:var(--warm);display:flex;align-items:center;gap:.85rem}
+#speaker:before{content:"";height:1px;width:2rem;background:var(--copper)}
+#step{color:var(--glow);font-size:.85rem}
+#line{font:500 1.32rem/1.92 var(--serif);letter-spacing:.055em;margin:1rem 0 1.45rem;white-space:pre-line;overflow-wrap:anywhere}
+#line p+p{margin-top:.8rem}
+#goal{font-size:.9rem;line-height:1.8;color:var(--dim);border-top:1px solid var(--line);padding-top:.85rem}
+#goal b{font-weight:500;color:var(--glow);margin-right:.8rem;letter-spacing:.12em}
+#actions{display:grid;gap:.72rem}
+#actions button{display:grid;grid-template-columns:2rem 1fr 1rem;gap:.65rem;align-items:center;background:linear-gradient(110deg,var(--button),var(--background));padding:.95rem 1.18rem;min-height:62px;letter-spacing:.03em}
+#actions button:enabled:hover,#actions button[aria-pressed="true"]{background:linear-gradient(90deg,#383326,#1b211c);border-color:var(--warm)}
+#actions button[aria-pressed="true"]{opacity:1}
+#actions button span:first-child{color:var(--warm);font:.9rem var(--mono)}
+#actions button span:last-child{color:var(--glow);font-size:1.2rem}
+#assist,#puzzleTools,#panelStatus{font-size:.94rem;color:var(--warm);line-height:1.85;margin-top:1rem}
+#assist p+p{margin-top:.6rem}
+#assist .wrong,#warn{color:#ffa48d}
+.controls,.tabs{gap:.6rem;margin:.8rem 0}
+.controls button,.tabs button{font-size:.9rem}
+.controls .primary{background:var(--warm);color:#101713}
+#panel,#warn{padding:1.6rem var(--edge);background:var(--panel);border-bottom:1px solid var(--line)}
+#panel h2{font-size:1.4rem;letter-spacing:.12em}
+#panelBody{line-height:1.85;max-height:56vh;overflow:auto;padding:.4rem .4rem .6rem;scrollbar-color:var(--line) var(--panel)}
+#panelBody p{color:var(--dim);max-width:60rem;margin:.6rem 0}
+#panelBody h3{font-size:1.08rem;color:var(--warm);margin:1.05rem 0 .3rem}
+#panelBody article{padding:.4rem 0;border-bottom:1px dotted var(--line);break-inside:avoid}
+#panelBody article strong{font:1rem/1.8 var(--serif);color:var(--warm)}
+#panelBody article small{display:inline-block;margin-right:1em;color:var(--glow)}
+#panelBody article p{margin:.3rem 0 .7rem}
+#panelBody textarea{display:block;background:var(--background);border:1px solid var(--line);width:100%;max-width:58rem;padding:.7rem;height:6rem;font: .85rem/1.5 var(--mono)}
+#panelBody .list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.6rem;margin:1rem 0}
+#panelBody .list button:disabled{opacity:1;color:var(--dim);border-style:dotted}
+footer{font-size:.79rem;line-height:1.7;color:var(--dim);border-top:1px solid var(--line);border-bottom:none}
+@keyframes rain{from{transform:translate(0,0)}to{transform:translate(-15px,60px)}}
+@media(prefers-reduced-motion:no-preference){html:not(.still) .rain{animation:rain .95s linear infinite}}
+.contrast .caption{background:#000;padding:1rem}
+@media(max-width:900px){
+  header{gap:.2rem}.brand small{display:none}nav{gap:.12rem}nav button{padding:.5rem .56rem}
+  #dialogue{grid-template-columns:1fr 1fr;gap:1.5rem}#line{font-size:1.17rem}
+}
+@media(max-width:740px){
+  body{--edge:5vw}header{padding-top:.9rem;padding-bottom:.25rem}header,nav{justify-content:space-between}
+  .brand{width:100%;gap:.65rem}.brand small{display:inline-block;margin-left:auto}.brand svg{width:28px;height:28px}h1{font-size:1.23rem}
+  nav{width:100%}nav button{padding:.35rem .2rem;font-size:.85rem;letter-spacing:0}
+  #dialogue{grid-template-columns:1fr;padding-block:1.35rem;gap:1.2rem}
+  #vista{height:clamp(195px,52vw,295px)}
+  #art{left:auto;right:-8%;width:143%}
+  .caption{max-width:67%;text-shadow:0 1px 4px #000,0 1px 14px #000}
+  .caption h2{font-size:clamp(1.7rem,7vw,2.5rem);margin:.55rem 0 .7rem}
+  .overline,.place{font-size:.77rem;letter-spacing:.12em}
+  #line{margin:.6rem 0 .92rem;line-height:1.75}
+  #actions button{padding:.72rem .85rem;min-height:52px;grid-template-columns:1.45rem 1fr 1rem}
+  #pickup{bottom:.55rem;max-width:90%;font-size:.81rem;padding:.3rem .6rem}
+  footer span:last-child{display:none}#panel{padding-block:.8rem}
+}
+@media(max-width:420px){
+  .large .brand small{display:none}.large nav button{font-size:.78rem}
+  .large .caption h2{font-size:1.34rem}.large .caption{max-width:90%}
+}
+</style>
+
+
+
+
+</head>
+<body>
+<a href="#line" class="skip">跳到对话</a>
+<header>
+  <div class="brand"><svg aria-hidden="true" viewBox="0 0 44 44" width="36" height="36">
+    <rect x="2" y="2" width="40" height="40" rx="2" stroke="currentColor" stroke-width="2" fill="none"/>
+    <path d="M11 10v24m7-24v24m7-24v24m7-24v24M7 29l30-15" stroke="currentColor" stroke-width="2.8"/>
+  </svg><h1>请勿代答</h1><small id="edition"></small></div>
+  <nav aria-label="游戏工具">
+    <button data-panel="notes" aria-controls="panel" aria-expanded="false" aria-keyshortcuts="N">线索簿 <span id="total">0</span></button>
+    <button data-panel="log" aria-controls="panel" aria-expanded="false">回看</button>
+    <button data-panel="chapters" aria-controls="panel" aria-expanded="false">章节</button>
+    <button data-panel="saves" aria-controls="panel" aria-expanded="false">存读档</button>
+    <button data-panel="options" aria-controls="panel" aria-expanded="false">设置</button>
+  </nav>
+</header>
+<div id="warn" role="alert" hidden></div>
+<section id="panel" hidden aria-labelledby="panelTitle">
+  <div class="bar"><h2 id="panelTitle" tabindex="-1"></h2><button id="close">收起　×</button></div>
+  <div id="panelBody"></div>
+  <p id="panelStatus" role="status"></p>
+</section>
+<main id="play">
+  <div id="vista">
+    <div id="art" aria-hidden="true"></div>
+    <div class="caption">
+      <p class="overline" id="stamp"></p>
+      <h2 id="title"></h2>
+      <p class="place"><span aria-hidden="true" class="beacon"></span><span id="location"></span></p>
+    </div>
+    <div id="pickup" role="status"></div>
+    <div id="progress" aria-hidden="true"></div>
+  </div>
+  <section id="dialogue" aria-label="当前剧情">
+    <div>
+      <div class="bar"><h3 id="speaker"></h3><span id="step"></span></div>
+      <div id="line" tabindex="-1" aria-live="polite" aria-atomic="true"><p>正在接线。若一直停在这里，请检查 data/edition.js 是否已打包。</p></div>
+      <div id="goal"></div>
+      <div id="assist" role="status"></div>
+    </div>
+    <div><div id="actions" role="group" aria-label="行动选项"></div><div id="puzzleTools"></div></div>
+  </section>
+</main>
+<footer><span id="storage" role="status"></span><span>数字键选择　·　Tab 切换　·　N 查线索　·　Esc 收起</span></footer>
+<noscript>请启用本地 JavaScript 来运行游戏。</noscript>
+<script>/* 同一份纯逻辑用于离线网页、编剧校验和 Node 测试。 */
+(function (root) {
+  'use strict';
+  const witnesses = { '05': '广播副条', '10': '四人签名摹本', '15': '捞救复联' };
+  const own = (obj, key) => Object.prototype.hasOwnProperty.call(obj, key);
+  function check(ok, msg) { if (!ok) throw new Error(msg); }
+  function shape(obj, required, optional = []) {
+    check(obj && typeof obj === 'object' && !Array.isArray(obj), '需要对象');
+    for (const k of required) check(own(obj, k), '缺少字段 ' + k);
+    for (const k of Object.keys(obj)) check(required.includes(k) || optional.includes(k), '未知字段 ' + k);
+  }
+  function line(str, max) {
+    check(typeof str === 'string' && str.trim() && [...str].length <= max && !/[<>\u0000-\u0008]/.test(str),
+      '文字为空、含标记或超长（最多 ' + max + ' 字） ' + String(str).slice(0, 45));
+  }
+  function keys(obj, min, max) {
+    check(obj && typeof obj === 'object' && !Array.isArray(obj), '需要字典');
+    const list = Object.keys(obj);
+    check(list.length >= min && list.length <= max, '键数须在 ' + min + '–' + max + ' 之间，实际 ' + list.length);
+    for (const key of list) check(/^[a-z][a-z0-9_]{0,23}$/.test(key) && !['constructor','prototype'].includes(key), '非法局部键 ' + key);
+    return list;
+  }
+  function array(list, min, max) {
+    check(Array.isArray(list) && list.length >= min && list.length <= max && new Set(list).size === list.length, '数组长度不合或有重复值');
+  }
+  const visible = (c, have) => (c.need || []).every(k => have.includes(k)) &&
+    !(c.unless || []).some(k => have.includes(k));
+  const grant = (have, c) => [...new Set(have.concat(c.give || []))];
+  const same = (a, b) => a.length === b.length && a.every((v, i) => v === b[i]);
+  function validate(ch, plan) {
+    shape(ch, ['id','version','objective','entries','nodes']);
+    check(ch.version === 1 && ch.id === plan.id, '章节编号或版本不符');
+    line(ch.objective, 46);
+    const entries = keys(ch.entries, 3, 7), nodes = keys(ch.nodes, 12, 28);
+    check(nodes.includes('open'), '没有 open 入口');
+    check(ch.entries.proof?.name === plan.proof, '主证应为 ' + plan.proof);
+    check(entries.includes('witness') === own(witnesses, ch.id), '旁证章号不符');
+    if (entries.includes('witness')) {
+      check(ch.entries.witness.kind === 'item' && ch.entries.witness.name === witnesses[ch.id], '旁证名称或种类不符');
+    }
+    check(entries.some(k => ch.entries[k]?.kind === 'item'), '缺少物件');
+    for (const item of Object.values(ch.entries)) {
+      shape(item, ['kind','name','text']);
+      check(['item','clue'].includes(item.kind), '未知条目类型');
+      line(item.name, 24); line(item.text, 130);
+    }
+    let puzzles = 0;
+    for (const [id, node] of Object.entries(ch.nodes)) {
+      try {
+        shape(node, ['speaker','text', own(node, 'puzzle') ? 'puzzle' : 'choices']);
+        line(node.speaker, 12); line(node.text, 130);
+        if (own(node, 'puzzle')) {
+          puzzles++;
+          const p = node.puzzle;
+          shape(p, ['type','options','answer','wrong','hint','to']);
+          check(['pick','order'].includes(p.type), '谜题类型错误');
+          line(p.wrong, 90); line(p.hint, 90);
+          array(p.options, 3, 5); p.options.forEach(s => line(s, 42));
+          const size = p.type === 'pick' ? 1 : p.options.length;
+          array(p.answer, size, size);
+          check(p.answer.every(x => Number.isInteger(x) && x >= 0 && x < p.options.length), '非法谜底');
+          check(nodes.includes(p.to), '谜题目标不存在');
+        } else {
+          array(node.choices, 1, 6);
+          for (const c of node.choices) {
+            shape(c, ['label','to'], ['need','unless','give']);
+            line(c.label, 42);
+            check(c.to === 'END' || nodes.includes(c.to), '选择目标不存在 ' + c.to);
+            for (const k of ['need','unless','give']) if (own(c, k)) {
+              array(c[k], 1, 6);
+              check(c[k].every(v => v !== 'proof' && entries.includes(v)), '非法条件或发放 ' + c[k]);
+            }
+          }
+        }
+      } catch (err) { throw new Error(id + ' / ' + err.message); }
+    }
+    check(puzzles === 1, '须恰有一个谜题');
+    // 按持有物集合区分同名节点，从所有合法出口反向检查，允许可退出的回看环。
+    const queue = [], reverse = new Map(), found = new Set(), acquired = new Set(), ends = new Set();
+    const live = new Set(), solvedRoutes = [];
+    function visit(from, id, have, solved) {
+      const key = [id, +solved, ...have.slice().sort()].join('.');
+      if (!reverse.has(key)) { reverse.set(key, []); queue.push({id, have, solved, key}); }
+      if (from) reverse.get(key).push(from);
+    }
+    visit(null, 'open', [], false);
+    for (const {id, have, solved, key} of queue) {
+      if (id === 'END') {
+        check(solved, '存在绕谜出口');
+        ends.add(have.includes('witness')); live.add(key); solvedRoutes.push(key);
+        continue;
+      }
+      found.add(id);
+      const node = ch.nodes[id];
+      if (node.puzzle) {
+        check(!solved && have.length >= 2 && !have.includes('witness'), '重复解谜或证据不足 ' + key);
+        visit(key, node.puzzle.to, have, true);
+      } else {
+        const choices = node.choices.filter(c => visible(c, have));
+        check(new Set(choices.map(c => c.label)).size === choices.length, '同行选项重名 ' + key);
+        for (const c of choices) {
+          const next = grant(have, c);
+          next.forEach(k => acquired.add(k));
+          check(solved || !next.includes('witness'), '提前发放旁证');
+          visit(key, c.to, next, solved);
+        }
+      }
+    }
+    for (const k of solvedRoutes) for (const prev of reverse.get(k)) {
+      if (!live.has(prev)) { live.add(prev); solvedRoutes.push(prev); }
+    }
+    for (const k of reverse.keys()) check(live.has(k), '无法抵达出口 ' + k);
+    for (const k of nodes) check(found.has(k), '不可达节点 ' + k);
+    for (const k of entries) check(k === 'proof' || acquired.has(k), '无法取得 ' + k);
+    check(ends.has(false) && ends.has(true) === entries.includes('witness'), '旁证须可保留也可放弃');
+    return {nodes: found.size, states: queue.length, entries: entries.length, exits: ends.size};
+  }
+
+  const finales = {
+    seal: {name:'照旧交班', action:'封存交班簿，照旧交班', lines:[
+      '林照把原带绕回白色引头。簿子合上时，里面有一页还在动。',
+      '“东下，已清。”对岸把十八年前的笔画，一笔一笔抄进了今天。',
+      '她已经走到堤上。楼里有人替她说了一声：“到了。”']},
+    play: {name:'留下原声', action:'在候船室放完原带，署名留证', lines:[
+      '候船室的空椅子一把挨着一把。罗棠、周木、白杏。第四个人吸了口气，才说林汀。',
+      '这一次，没人把那口气剪掉。林照在副页写下自己的名字，把带盒留在家属取件窗。',
+      '公簿还等人核对。清早来换班的船员停在门口，从头听了一遍。']},
+    amend: {name:'更正回执', action:'附上三份旁证，把分栏更正单送到对岸', lines:[
+      '广播副条、四人签名摹本、捞救复联。林照压平纸角，把自己的代答列在呼救的旁边。',
+      '“罗棠。周木。白杏。林汀。”对岸逐个复诵。水没有退，四个人的名字终于上了同一张纸。',
+      '“递单人，请报姓名。”那头安静地等着。她松开一直捏住的白键。“林照。我自己答。”']}
+  };
+  function createGame(pack) {
+    check(Array.isArray(pack.chapters) && pack.chapters.length === 20, '须有二十章');
+    const book = pack.chapters;
+    for (let i = 0; i < book.length; i++) {
+      const id = String(i+1).padStart(2,'0');
+      check(book[i].meta.id === id && book[i].story.id === id, '章序错误');
+    }
+    // 快照仅含按顺序的操作。恢复时从起点重放，绝不信任存档里的物品或解锁标志。
+    const initial = () => ({index:0,node:'open',have:[],records:[],complete:[],solved:false,
+      selection:[],hint:false,misses:0,wrong:false,ending:null,phase:'story'});
+    const current = s => book[s.index].story;
+    const node = s => s.phase === 'story' ? current(s).nodes[s.node] : null;
+    const options = s => (node(s)?.choices || []).map((c,i) => ({...c,i})).filter(c => visible(c,s.have));
+    const count = s => s.records.filter(x => x.endsWith('.witness')).length;
+    const endings = s => s.phase !== 'choice' ? [] : ['seal','play', ...(count(s) === 3 ? ['amend'] : [])];
+    function step(s, action) {
+      check(Array.isArray(action) && action.length >= 1 && action.length <= 2, '操作格式错误');
+      const [op, v] = action;
+      check(action.length === (['choose','select','end'].includes(op) ? 2 : 1), '操作参数错误');
+      if (op === 'end') {
+        check(endings(s).includes(v), '结局未开放');
+        return {...s,phase:'ending',ending:v};
+      }
+      const here = node(s);
+      check(here, '不在正文章节中');
+      if (op === 'choose') {
+        const choice = options(s).find(c => c.i === v);
+        check(choice, '无法作此选择');
+        const have = grant(s.have, choice);
+        const records = s.records.concat(have.filter(k => !s.have.includes(k)).map(k => current(s).id+'.'+k));
+        if (choice.to !== 'END') return {...s,have,records,node:choice.to};
+        check(s.solved, '本章尚未解谜');
+        const id = current(s).id;
+        const next = s.index + 1;
+        return {...initial(),index:Math.min(next,book.length-1),phase:next === book.length ? 'choice' : 'story',
+          records:records.concat(id+'.proof'),complete:s.complete.concat(id)};
+      }
+      const p = here.puzzle;
+      check(p, '当前没有谜题');
+      if (op === 'hint') return {...s,hint:true};
+      if (op === 'undo') return {...s,selection:s.selection.slice(0,-1),wrong:false};
+      if (op === 'select') {
+        check(Number.isInteger(v) && v >= 0 && v < p.options.length && !s.selection.includes(v), '非法选项');
+        return {...s,selection:p.type === 'pick' ? [v] : s.selection.concat(v),wrong:false};
+      }
+      check(op === 'submit' && s.selection.length === p.answer.length, '请完成作答');
+      if (!same(s.selection,p.answer)) return {...s,selection:[],wrong:true,misses:s.misses+1};
+      return {...s,node:p.to,selection:[],solved:true,hint:false,wrong:false};
+    }
+    const limit = 50000;
+    function replay(actions) {
+      check(Array.isArray(actions) && actions.length <= limit, '存档操作记录超出范围');
+      return actions.reduce(step,initial());
+    }
+    function save(actions) {
+      check(actions.length <= limit, '存档过长');
+      return JSON.stringify({format:1,revision:pack.revision,actions});
+    }
+    function restore(text) {
+      check(typeof text === 'string' && text.length <= 1500000, '存档为空或超过大小限制');
+      let data;
+      try { data = JSON.parse(text); } catch { throw new Error('存档无法解析'); }
+      shape(data,['format','revision','actions']);
+      check(data.format === 1 && data.revision === pack.revision, '存档版本与这份章节快照不一致');
+      return {state:replay(data.actions),actions:data.actions};
+    }
+    function rewind(actions, index) {
+      check(Number.isInteger(index) && index >= 0 && index < 20, '章号无效');
+      let state = initial();
+      for (let i=0; i<=actions.length; i++) {
+        if (state.index === index) return {state,actions:actions.slice(0,i)};
+        if (i < actions.length) state = step(state,actions[i]);
+      }
+      throw new Error('尚未抵达该章');
+    }
+    function entry(key) {
+      const [id,k] = key.split('.');
+      return {...book[Number(id)-1].story.entries[k],id,key};
+    }
+    return {initial,current,node,options,count,endings,step,replay,save,restore,rewind,entry};
+  }
+  const api = {validate,createGame,witnesses,finales};
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.Ferry = api;
+})(globalThis);
+</script>
+<script>/* 以固定种子绘制渡口。所有图形均为本项目的路径、渐变和程序纹理。 */
+(function (root) {
+  'use strict';
+  function draw(index, phase='story', solved=false) {
+    const chapter = index + 1, dawn = phase !== 'story', tunnel = chapter>=6 && chapter<=9;
+    let seed=9149+index;
+    const rand=()=>((seed=seed*16807%2147483647)/2147483647);
+    const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
+    const path=(d,stroke,w=1,fill='none',attrs='') => '<path d="'+d+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+w+'" '+attrs+'/>';
+    const rect=(x,y,w,h,fill,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+rx+'" fill="'+fill+'"/>';
+    const dot=(x,y,r,f)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+f+'"/>';
+    const g=(transform,inner)=>'<g transform="'+transform+'">'+inner+'</g>';
+    const hazy = dawn?'#d1ad83':tunnel?'#517366':chapter>15?'#9ba69a':'#91aaa1';
+    const ink='#081315',metal='#3a504d',paper='#d4be91';
+    const light=(x,y,r)=>dot(x,y,r,'url(#red)')+dot(x,y,4,'#ff664a')+dot(x,y,1.8,'#ffe2a4');
+    const defs=`<defs>
+      <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0c1e23"/><stop offset=".53" stop-color="${hazy}"/><stop offset=".68" stop-color="#456769"/><stop offset="1" stop-color="#102426"/></linearGradient>
+      <linearGradient id="sea" x2="0" y2="1"><stop stop-color="${hazy}"/><stop offset=".33" stop-color="#4d6b6a"/><stop offset="1" stop-color="#142828"/></linearGradient>
+      <linearGradient id="wood" x2=".1" y2="1"><stop stop-color="#5e5441"/><stop offset=".38" stop-color="#352e25"/><stop offset="1" stop-color="#0b1312"/></linearGradient>
+      <linearGradient id="brass" x2=".12" y2="1"><stop stop-color="#b29769"/><stop offset=".5" stop-color="#645a46"/><stop offset="1" stop-color="#29271f"/></linearGradient>
+      <linearGradient id="black" x2=".2" y2="1"><stop stop-color="#52615a"/><stop offset=".09" stop-color="#182a29"/><stop offset=".65" stop-color="#081011"/><stop offset="1" stop-color="#030909"/></linearGradient>
+      <linearGradient id="wing"><stop stop-color="#071011"/><stop offset=".22" stop-color="#091110" stop-opacity=".8"/><stop offset=".49" stop-color="#071011" stop-opacity="0"/><stop offset=".86" stop-color="#071011" stop-opacity="0"/><stop offset="1" stop-color="#080e0d" stop-opacity=".8"/></linearGradient>
+      <radialGradient id="red"><stop stop-color="#ff6b37" stop-opacity=".88"/><stop offset="1" stop-color="#cf2409" stop-opacity="0"/></radialGradient>
+      <radialGradient id="lamp"><stop stop-color="#ffdfa0" stop-opacity=".93"/><stop offset=".34" stop-color="#e7b447" stop-opacity=".38"/><stop offset="1" stop-color="#e3af57" stop-opacity="0"/></radialGradient>
+      <radialGradient id="shade" r=".7"><stop offset=".48" stop-color="#03090c" stop-opacity="0"/><stop offset="1" stop-color="#020606" stop-opacity=".85"/></radialGradient>
+      <filter id="grain"><feTurbulence baseFrequency=".68" numOctaves="3" seed="44" stitchTiles="stitch"/></filter>
+      <filter id="fog"><feTurbulence baseFrequency=".007 .024" numOctaves="4" seed="21"/><feColorMatrix type="saturate" values="0"/></filter>
+      <pattern id="etch" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 2H4" stroke="#020708" stroke-width=".55" opacity=".46"/></pattern>
+    </defs>`;
+    const hills=repeat(3,i=>{
+      const y=185+i*32;
+      let d='M0 320';
+      for(let x=0;x<=1450;x+=10) d+=' L'+x+' '+Math.floor(y+30*Math.sin(x*.011+i)+12*Math.sin(x*.036+i)+rand()*9);
+      return path(d+'V320Z','none',0,['#64817e','#4a6866','#365454'][i]);
+    });
+    const town=repeat(82,i=>{
+      const x=i*18,y=250+Math.round(rand()*31),h=298-y;
+      return rect(x,y,24,h,'#233d3d')+path('M'+(x-5)+' '+(y+2)+'l16 -10 17 10z','none',0,'#223b3c')+
+        (rand()>.79?rect(x+4,y+7,4,3,'#e0bc78'):'');
+    });
+    const tower=g('translate(809 133)',rect(-8,22,16,132,'#182e30')+rect(-16,26,32,5,ink)+rect(-13,9,26,17,ink)+
+      path('M-21 10L0 -5 21 10Z M0 0V-26 M-22 24H22M-18 18V29M18 18V29',ink,2,ink)+
+      rect(-7,36,3,50,'#5c7771')+rect(-8,14,16,8,'#a43929')+light(0,17,35));
+    const water=rect(0,294,1440,208,'url(#sea)')+repeat(240,i=>{
+      const x=rand()*1440,y=rand()*154+293,w=5+rand()*78;
+      return path('M'+x+' '+y+'l'+w+' -0.3',i%3===0?'#a5b9a4':'#142f31',rand()*1.7,'none','opacity=".45"');
+    })+repeat(17,i=>rect(804+rand()*9-i/2,295+i*4,rand()*i+2,1.7,'#df8963'));
+    const rain='<g class="rain">'+repeat(300,()=>path('M'+Math.floor(rand()*1500)+' '+Math.floor(rand()*490-60)+'l-6 24','#d2e8db',.8,'none','opacity="'+(.1+rand()*.34)+'"'))+'</g>';
+    function pole(x,y,s) {
+      return g('translate('+x+' '+y+') scale('+s+')',rect(-5,0,11,400,ink)+rect(-53,15,106,7,ink)+
+        path('M-40 20L0 54 40 20 M-26 5V16M26 5V16M-46 5V16 M46 5V16',ink,3)+
+        repeat(4,i=>rect([-51,-31,21,41][i],4,10,8,ink,2)));
+    }
+    const wires=pole(520,89,1)+pole(688,192,.52)+
+      path('M100 -30Q346 147 474 95Q584 208 664 195Q792 270 1000 177 M210 -30Q395 92 546 96Q613 198 701 195Q834 254 1160 108 M258 -30Q412 116 566 95Q631 186 712 195Q895 237 1170 90',ink,2)+
+      path('M0 16Q380 178 525 135Q617 238 690 222Q823 284 1104 195',ink,1.3);
+    const windowFrame=rect(0,364,1440,24,ink)+rect(0,360,1440,5,metal)+
+      repeat(4,i=>g('translate('+[250,456,918,1270][i]+' 0)',rect(-14,-2,34,372,ink)+rect(-14,0,3,362,'#354544')+rect(12,0,2,362,'#1c2c2d')))+
+      rect(0,0,1440,32,ink)+rect(0,47,1440,8,ink)+
+      repeat(16,()=>{const x=rand()*1400,y=rand()*240+40;return path('M'+x+' '+y+'v'+rand()*98,'#afc8bf',1,'none','opacity=".28"')+dot(x,y,1.8,'#b8ccc0');});
+    const pipes=rect(0,0,1440,58,ink)+repeat(3,i=>rect(0,54+i*22,1440,19,'url(#black)',7))+
+      repeat(7,i=>rect(i*256,46,12,80,'#0a1313'))+
+      path('M358 390V238Q358 85 542 85H930Q1115 85 1115 237V390',ink,78)+
+      path('M358 390V238Q358 85 542 85H930Q1115 85 1115 237V390','#2d4140',5)+
+      repeat(8,i=>rect(414+i*92,92,7,278,ink))+
+      repeat(6,i=>rect(330,230+i*15,820,4,'#284241'));
+    const lamp=g('translate(1070 0)',rect(-5,0,10,90,ink)+rect(-19,71,38,36,'url(#black)',6)+
+      path('M-18 90Q-72 101 -91 147H91Q72 101 18 90Z','#36433b',3,'url(#black)')+
+      dot(0,161,160,'url(#lamp)')+'<ellipse cx="0" cy="147" rx="90" ry="9" fill="#1a2018"/><ellipse cx="0" cy="149" rx="78" ry="6" fill="#f3cc81"/>'+dot(0,150,16,'#fff0b0'));
+    const board=g('translate(1180 48) skewY(-6)',rect(-16,-6,310,422,ink,5)+rect(-6,4,290,400,'url(#wood)')+
+      repeat(4,row=>g('translate(0 '+(row*87+16)+')',rect(6,0,262,76,'#121d1a',5)+repeat(6,i=>{
+        const x=27+i*42;
+        return dot(x,20,9,'url(#brass)')+dot(x,20,6,'#0c1716')+dot(x,20,3,'#473d2a')+
+          dot(x,47,10,metal)+dot(x,47,7,'#030908')+rect(x-9,62,18,4,'#827960')+
+          ((row*6+i)===(solved?18:(index+1)%18)?light(x,20,26):'');
+      })))+
+      path('M69 63C-21 170 220 425 27 323 M153 150C20 225 250 560 195 237 M111 237Q181 355 32 439',ink,8)+
+      path('M69 63C-21 170 220 425 27 323 M153 150C20 225 250 560 195 237','#70604a',1.7));
+    const desk=rect(0,390,1440,120,'url(#wood)')+repeat(54,()=>rect(rand()*1440,391+rand()*105,rand()*400,rand()*2,'#201e19'))+
+      '<ellipse cx="1020" cy="411" rx="412" ry="86" fill="url(#lamp)" opacity=".52"/>';
+    const phone=g('translate(1030 357) rotate(-5)',
+      '<ellipse cx="0" cy="83" rx="198" ry="22" fill="#0b100d" opacity=".8"/>'+
+      path('M-140 59L-91 -42Q-89 -52 -69 -54H71Q95 -54 98 -38L142 61L145 84H-144Z',ink,6,'url(#black)')+
+      path('M-142 71H144M-80 -32L-115 38 M84 -34L120 38','#5a6356',2)+
+      rect(-84,-92,22,49,'url(#black)',7)+rect(62,-92,22,49,'url(#black)',7)+
+      path('M-158 -74C-144 -133 -100 -128 -61 -125Q0 -121 63 -125C113 -132 147 -120 158 -74L97 -45L72 -86Q0 -77 -72 -86L-92 -43Z',ink,5,'url(#black)')+
+      path('M-137 -100C-112 -133 -50 -110 20 -115S124 -126 146 -95','#7e8a76',3)+
+      [-1,1].map(side=>g('scale('+side+' 1) rotate(-22 126 -60)',rect(80,-84,91,51,'url(#black)',13)+rect(77,-55,98,18,'url(#black)',7)+rect(80,-52,91,2,'#666954'))).join('')+
+      g('translate(0 14) scale(1 .76)',dot(0,0,68,ink)+dot(0,0,63,'url(#brass)')+dot(0,0,56,'#192220')+dot(0,0,49,'url(#brass)')+
+        repeat(10,i=>g('rotate('+(i*31-61)+')',dot(0,-43,9,ink)+dot(0,-45,6,'#101918')))+
+        dot(0,0,30,ink)+dot(0,0,24,paper)+path('M-18 -6H18M-18 6H18','#6f684f',1)+
+        '<text y="4" text-anchor="middle" font-size="11" fill="#161815" font-family="monospace">04</text>')+
+      path('M-143 -59C-235 -63 -248 63 -169 83C-33 130 229 63 248 178',ink,9)+
+      path('M-143 -61C-235 -65 -248 61 -169 81C-33 128 229 61 248 176','#384540',2));
+    function sheet(x,y,angle,s=1) {
+      return g('translate('+x+' '+y+') rotate('+angle+') skewX(-26) scale('+s+' '+s*.56+')',
+        rect(0,0,144,152,'#504940')+rect(0,-5,140,150,paper)+rect(11,12,55,6,'#504935')+
+        repeat(8,i=>rect(11,32+i*12,118,1,'#756544'))+rect(39,30,1,88,'#756544')+
+        path('M11 38l9 -4 7 4 5 -4 M44 63l23 -3 6 3 28 -5M44 87l12 -5 12 6 19 -5','#5d5448',2)+
+        '<circle cx="108" cy="108" r="19" fill="none" stroke="#a4442c" stroke-width="4"/>'+rect(96,105,24,5,'#a4442c'));
+    }
+    const deck=g('translate(867 180)',rect(-8,-4,368,258,ink,12)+rect(0,0,350,236,'url(#brass)',8)+rect(9,6,332,214,'#26302b',6)+
+      [90,256].map((x,i)=>g('translate('+x+' 89) rotate('+(index*49+i*17)+')',dot(0,0,78,ink)+dot(0,0,73,'url(#brass)')+dot(0,0,68,'#776e54')+
+        repeat(3,i=>g('rotate('+i*120+')',dot(0,-43,20,'#181a18')))+dot(0,0,25,ink)+dot(0,0,12,paper)+dot(0,0,6,ink))).join('')+
+      path('M25 119L100 188H257L328 114',ink,4)+repeat(6,i=>rect(79+i*31,190,25,21,i===0?'#8c412b':'url(#brass)',2))+light(311,195,15));
+    const cases=g('translate(909 186)',rect(-7,-10,343,265,ink,5)+rect(0,0,327,242,'url(#wood)')+
+      repeat(6,i=>g('translate('+(i%2*159+7)+' '+(Math.floor(i/2)*78+5)+')',rect(0,0,153,74,ink)+rect(3,3,146,66,'url(#wood)')+rect(45,12,65,22,'url(#brass)')+rect(49,16,57,14,paper)+rect(56,22,43,3,'#594931')+rect(54,45,47,10,ink,5))));
+    const umbrella=g('translate(1012 132) rotate(14)',path('M0 300V-6C-2 -52 52 -42 39 -12',ink,12)+
+      path('M-49 42L0 300 49 42Q26 54 0 30Q-27 53 -49 42Z',ink,4,'url(#black)')+
+      path('M-39 48L0 284 26 46M0 38V273M-13 50L0 264',metal,3)+rect(-24,164,46,13,'url(#brass)'));
+    const seat=repeat(3,i=>g('translate('+(478+i*180)+' 207)',rect(0,0,166,128,ink,16)+
+      repeat(7,j=>rect(9,10+j*16,150,13,'url(#wood)',3))+rect(8,136,152,14,ink)+rect(13,140,10,50,ink)+rect(137,140,10,50,ink)));
+    const shadow=g('translate('+(solved?601:646)+' 241)',dot(0,0,15,'#142324')+
+      path('M-19 21Q0 10 17 21L24 117H-29Z','#102021',3,'#142324'));
+    // 远景是当夜的河，中景是各间屋内的实物。场景不承担解谜信息。
+    const staircase=g('translate(427 0)',repeat(11,i=>rect(i*40,358-i*30,80,12,'url(#wood)'))+
+      repeat(11,i=>rect(i*40+24,250-i*30,5,115,ink))+path('M7 259L461 -80 M0 410L489 44',ink,17));
+    const rail=g('translate(557 171) rotate(-9)',path('M-46 218L357 78 M-67 156L343 16',ink,12)+
+      repeat(8,i=>rect(i*48-48,158-i*17,7,68,ink))+
+      repeat(5,i=>path('M'+(i*55+27)+' '+(181-i*19)+'l-23 33h57',ink,5)));
+    const gauge=g('translate(817 105)',rect(0,0,36,254,'url(#brass)')+
+      repeat(25,i=>rect(0,4+i*10,i%5===0?27:14,3,ink))+rect(-4,158,46,5,'#ab533a'));
+    const gate=repeat(15,i=>rect(392+i*38,30,9,330,'url(#black)'))+rect(382,180,569,18,ink)+rect(382,280,569,18,ink);
+    const door=g('translate(535 -12)',rect(-20,-10,330,425,ink)+rect(0,0,290,398,'url(#wood)')+
+      rect(18,25,253,189,ink)+rect(29,35,232,168,'#49605b')+
+      '<rect x="29" y="35" width="232" height="168" filter="url(#fog)" opacity=".3"/>'+
+      dot(108,139,39,'#1e2c2b')+path('M44 203Q100 123 168 203Z','none',0,'#1d2c2c')+
+      rect(140,30,10,174,ink)+rect(24,112,238,10,ink)+rect(18,232,253,134,'#121b1b')+
+      rect(26,240,237,119,'url(#wood)')+dot(42,257,16,ink)+dot(42,255,10,'url(#brass)')+
+      rect(44,394,245,5,paper));
+    const bunk=g('translate(368 50)',rect(0,205,533,45,'#293b35',12)+rect(9,180,142,35,'#7f8070',17)+
+      path('M175 204Q221 158 271 174T529 201L529 275 190 292Z',ink,3,'#435752')+
+      repeat(12,i=>path('M'+(196+i*28)+' 201l8 57','#667363',2))+
+      rect(0,45,530,27,ink)+rect(0,241,530,24,ink)+rect(18,0,13,380,ink)+rect(509,0,13,380,ink)+
+      repeat(5,i=>rect(415,i*63+7,79,8,'url(#black)'))+rect(407,0,11,325,ink)+rect(492,0,11,325,ink)+
+      rect(109,35,83,42,ink)+rect(115,40,71,32,paper)+rect(126,53,49,6,'#625d48'));
+    const satchel=g('translate(866 204) rotate(-7 164 130)',path('M4 117Q10 74 41 47L69 40 63 10 273 18 249 55Q321 101 315 239H9Z',ink,6,'#434734')+
+      path('M24 162Q136 202 300 115M83 52Q40 117 51 200M201 51Q263 106 270 174','#242922',9)+
+      path('M52 47Q174 72 267 51 M55 56Q172 73 261 60','#a28b63',5)+
+      rect(81,89,149,104,'#b0a17c',4)+rect(90,96,131,90,'#6d6452')+rect(94,99,123,84,paper)+
+      repeat(4,i=>rect(109,117+14*i,89,3,'#70634e'))+
+      g('translate(144 -20) rotate(7)',rect(0,0,112,65,paper)+path('M0 0L56 44 112 0','#696148',2)+dot(55,42,9,'#93432e')));
+    const ledger=g('translate(849 267) skewX(-10)',rect(-8,-7,382,188,'#241b13',8)+
+      repeat(2,i=>g('translate('+(i*181)+' 0)',rect(0,0,179,165,'#776b51',3)+rect(0,-7,177,161,'#d2bd8e',3)+
+        repeat(9,j=>rect(11,j*15+12,153,1,'#766952'))+rect(44,9,1,128,'#766952')+
+        repeat(6,j=>path('M53 '+(23+j*15)+'l18 -4 5 2 30 -2 15 2 9 -4','#5b5748',2))))+
+      rect(179,-7,4,170,'#9c8053')+g('rotate(-32 231 100)',rect(250,26,9,145,ink,4)+rect(250,39,9,3,paper))+
+      dot(306,116,25,'#752e20')+dot(306,109,17,'#a43a22')+rect(286,44,40,61,'url(#wood)',8));
+    const keys=g('translate(870 280) skewX(-14)',rect(0,0,365,172,'url(#wood)',6)+rect(10,10,346,148,ink,6)+
+      repeat(16,i=>g('translate('+(38+(i%8)*41)+' '+(46+Math.floor(i/8)*71)+')',dot(0,0,18,'url(#brass)')+dot(0,-4,14,'url(#black)')+
+        rect(-10,-9,20,10,(i===11 && chapter>=13)?'#ecdfbd':'#344040',3)+rect(-9,25,18,5,'#aa956c'))));
+    const poles=repeat(4,i=>g('translate('+(479+i*96)+' '+(i*26-60)+')',rect(0,0,5,420,ink)+
+      repeat(5,j=>rect(-39-i*4,74+j*22,82+i*8,4,ink))+path('M0 200L-90 412 M0 200L100 412',ink,2)));
+    const foreground = {
+      1:phone,2:keys,3:cases,4:ledger,5:deck,6:keys,7:umbrella,8:umbrella,9:satchel,10:cases,
+      11:phone,12:phone,13:keys,14:ledger,15:cases,16:deck,17:deck,18:keys,19:deck,20:ledger
+    };
+    const middle = {
+      2:g('translate(-692,12)',board),3:seat,4:gate,5:seat,6:gauge,7:rail+gauge,
+      8:g('translate(-372 121) scale(.89)',cases),9:g('translate(-261 78) scale(.86)',cases),
+      10:staircase,11:bunk,12:door,13:g('translate(-254 -8) scale(.92)',cases),
+      14:poles,15:gate,16:g('translate(-314 0)',cases)+g('translate(-324 -166)',cases),
+      17:g('translate(-676 71) scale(.94)',board),18:poles,19:g('translate(-620 30) scale(.95)',board),
+      20:g('translate(-75 99) scale(.72)',phone)
+    };
+    const prop=foreground[chapter];
+    return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 500" preserveAspectRatio="xMidYMid slice" width="1440" height="500">'+
+      defs+rect(0,0,1440,500,'url(#sky)')+hills+town+tower+water+
+      '<rect width="1440" height="390" opacity=".25" filter="url(#fog)"/>'+wires+rain+
+      ([4,7,12,17].includes(chapter)?shadow:'')+(tunnel?pipes:windowFrame)+
+      (middle[chapter]||'')+lamp+board+desk+sheet(669,403,4,1.12)+sheet(749,380,-11,.84)+
+      prop+rect(0,0,1440,500,'url(#wing)')+rect(0,0,1440,500,'url(#shade)')+
+      '<rect width="1440" height="500" opacity=".18" filter="url(#grain)" style="mix-blend-mode:screen"/>'+
+      rect(0,0,1440,500,'url(#etch)')+'</svg>';
+  }
+  if (typeof module !== 'undefined' && module.exports) module.exports=draw;
+  else root.drawFerry=draw;
+})(globalThis);
+</script>
+<script>// 由 tools/build.cjs 生成，勿手改。
+globalThis.FerryBook = {"revision":"437f38019489d239","chapters":[{"meta":{"id":"01","title":"湿来话","time":"22:10","place":"前厅"},"draft":false,"story":{"id":"01","version":1,"objective":"核对两枚章，查出这通电话从哪儿打到哪儿。","entries":{"slip":{"kind":"item","name":"湿纸条上的圆章","text":"前厅来话机吐出的纸条，骑缝号「乙十二」。圆章里是「前厅」。柜台刻着「方章记发，圆章记收」。"},"stub":{"kind":"clue","name":"存根上的方章","text":"来话机齿口里还夹着半张存根，骑缝号「乙十二」。方章里是「号房」。柜台刻着「方章记发，圆章记收」。"},"sheet":{"kind":"item","name":"今夜的清点单","text":"前厅柜台的清点单，清点人林照，守楼人邱茂。试机一项预印着「前厅呼号房」。验讫栏还空着。"},"proof":{"kind":"item","name":"反向来话条","text":"把「乙十二」的两半拼起来，号房发，前厅收，跟清点单上规定的试机方向正好相反。听筒里有个像姐姐的声音，只说了半句。"}},"nodes":{"open":{"speaker":"旁白","text":"雨把芦汀渡口电话局的拆除告示泡开了。天亮就断电，我只剩一夜清点旧机器。刚合上电闸，前厅柜台就吐出一截湿纸，贴在我手背上。","choices":[{"label":"托住湿纸，伸手去摸出纸口","to":"bell"}]},"bell":{"speaker":"旁白","text":"守楼人邱茂正把伞搁进铁桶。笃，笃。第三下响在我手心底下，是电话铃。","choices":[{"label":"接起来","to":"half"},{"label":"先掀开盖着电话的防尘布","to":"cloth"}]},"cloth":{"speaker":"旁白","text":"布面上积着一层细灰。只有听筒贴耳朵的那一头，湿出了一小块月牙。","choices":[{"label":"用袖口垫着听筒，贴近耳朵","to":"half"}]},"half":{"speaker":"听筒","text":"这回，你能等我——","choices":[{"label":"姐？","to":"sister"},{"label":"咬住嘴唇，等她说完","to":"wait"}]},"sister":{"speaker":"旁白","text":"那个「姐」字从我嘴里跑了出去。我把听筒换到另一边，里面只剩一阵细碎的刮擦声。","choices":[{"label":"捂住送话口，回头看邱茂","to":"duty"}]},"wait":{"speaker":"林照","text":"差点叫出声。怎么那么像我姐？","choices":[{"label":"把听筒挪开一点","to":"scratch"}]},"scratch":{"speaker":"旁白","text":"一阵细碎的刮擦声从听筒里漏出来。邱茂把手伸向我，又缩回去，指了指我胳膊底下。","choices":[{"label":"抬起胳膊","to":"duty"}]},"duty":{"speaker":"邱茂","text":"照单子试，前厅呼号房。我还没过去接呢，林师傅，你接的谁？","choices":[{"label":"你刚从号房出来？","to":"key"},{"label":"河对面那盏灯，谁值班？","to":"lamp"}]},"key":{"speaker":"邱茂","text":"拆封得两个人在场。我领了钥匙就一直在门口等你。你瞧，那封条从门板贴到门框，裂了没有？","choices":[{"label":"看一眼号房的封条，挂回听筒","to":"desk"}]},"lamp":{"speaker":"邱茂","text":"对岸收报站排自己的班。我只管这幢楼。隔这么宽一条河，你能瞧见个灯就算不错了。","choices":[{"label":"从窗上那一点红光收回视线，挂回听筒","to":"desk"}]},"desk":{"speaker":"旁白","text":"柜台边刻着八个小字，「方章记发，圆章记收」。一道锯齿缝把来话条分成了两半。","choices":[{"label":"把手里的半截湿纸覆在玻璃上","unless":["slip"],"to":"glass"},{"label":"掀起机盖，找齿口里的另一半","unless":["stub"],"to":"teeth"},{"label":"翻到清点单上试机那一行","unless":["sheet"],"to":"plan"},{"label":"拼上两半，核对这一通的方向","need":["slip","stub"],"to":"join"}]},"glass":{"speaker":"旁白","text":"玻璃上印出一个水圈。我拿指腹把纸角捋开，圆章里的「前厅」两个字也舒展开了。旁边印着「乙十二」。","choices":[{"label":"记下来话条上的圆章","give":["slip"],"to":"desk"}]},"teeth":{"speaker":"旁白","text":"机盖下贴着一排干硬的旧存根。最上面那张还软，方章的四个角都在，里面是「号房」。边上印着「乙十二」。","choices":[{"label":"取下这张存根，记住方章","give":["stub"],"to":"desk"}]},"plan":{"speaker":"旁白","text":"「清点人，林照。守楼人，邱茂。」往下一行，「前厅呼号房」，跟表格的横线一道印出来的。验讫那格没打钩。","choices":[{"label":"夹好清点单","give":["sheet"],"to":"desk"}]},"join":{"speaker":"林照","text":"两个「乙十二」，齿也合得上。这通电话，哪儿发，哪儿收？","puzzle":{"type":"pick","options":["前厅发，号房收","对岸发，前厅收","号房发，前厅收","号房发，对岸收"],"answer":[2],"hint":"柜台上，方章管发，圆章管收。先读存根的方章，再读湿纸上的圆章。","wrong":"没能同时对上两枚章。只看「乙十二」的实印，把发话处和收话处各核一遍。","to":"reverse"}},"reverse":{"speaker":"林照","text":"号房打到前厅。咱俩都在这儿。","choices":[{"label":"邱师傅，拿钥匙。咱们去看发话端。","to":"unlock"},{"label":"把清点单和来话条并排推给他","need":["sheet"],"to":"compare"}]},"compare":{"speaker":"邱茂","text":"验讫得照实填。这一钩你别打，打了就算我在里头接过。","choices":[{"label":"那你陪我去看。","to":"unlock"}]},"unlock":{"speaker":"旁白","text":"邱茂揭掉号房门上的封条。钥匙还没转到底，前厅的铃又响了。透过门玻璃，我看见里面那只听筒好端端地搁在叉上。","choices":[{"label":"带上来话条，进号房找发话端","to":"END"}]}}}},{"meta":{"id":"02","title":"无人拨号","time":"22:23","place":"号房"},"draft":false,"story":{"id":"02","version":1,"objective":"循着来话条查清前厅的铃是怎么响起来的。","entries":{"socket":{"kind":"clue","name":"前厅插头的位置","text":"前厅的插头插在内孔，外孔的纸封完好。孔盖上刻着，外线打入、外拨回铃用外孔，分机互拨、本机回接用内孔。"},"slip":{"kind":"item","name":"前厅计铃纸","text":"「前厅」一行有铃次，拨号栏空白。按记号机上的印字说明，外拨回铃、分机互拨都印号码，外线打入、本机回接不印号码。"},"proof":{"kind":"clue","name":"闭环接线图","text":"号房铜牌下的接线图标明，前厅的送铃线绕回了自己的收铃端。外孔封着，拨号栏空着。拔下内孔插头，两处铃声一齐断了，插回去又一齐响了。"}},"nodes":{"open":{"speaker":"旁白","text":"我拿着「乙十二」走进号房，循着章印找到标有「前厅」的那对端子。底下有只小电铃，铃锤上套着一截棉手套的食指。","choices":[{"label":"摘下端子旁的听筒","to":"receiver"}]},"receiver":{"speaker":"旁白","text":"棉指头在铃碗上叩了两下，闷得像有人在敲门。贴到耳边的听筒里也响了两下，又尖又脆。","choices":[{"label":"芦汀号房。请问您从哪儿打来？","to":"operator"},{"label":"刚才在前厅，你想叫谁？","to":"personal"}]},"operator":{"speaker":"旁白","text":"我等着对面报个地名，手指已经在积灰的台面上画好了一个填字的方框。又两声铃。我把框擦了。","choices":[{"label":"看清灰底下的铜牌","to":"board"}]},"personal":{"speaker":"旁白","text":"听筒里一句「这回……」正撞在我的话头上。我闭上嘴，给那头让出空来。空出来的地方，挤进了两声铃。","choices":[{"label":"搁下听筒，擦净台上的铜牌","to":"board"}]},"board":{"speaker":"旁白","text":"「前厅铃路」铜牌分了四格，刻着外线打入、外拨回铃、分机互拨、本机回接。左边是一对插孔，右边的记号机正往外吐纸。","choices":[{"label":"翻开左边的孔盖","unless":["socket"],"to":"socket_key"},{"label":"看右边的记号机怎么印号","unless":["slip"],"to":"print_key"},{"label":"把计铃纸贴在插孔旁，核对四格","need":["socket","slip"],"to":"match"}]},"socket_key":{"speaker":"旁白","text":"孔盖内侧刻着两行字。「外线打入、外拨回铃，用外孔。分机互拨、本机回接，用内孔。」","choices":[{"label":"沿前厅端子上的线摸到插头","to":"socket_seen"}]},"socket_seen":{"speaker":"旁白","text":"插头紧紧咬在「内」孔里。「外」孔上横贴着一条薄纸封，连个针眼都没有。","choices":[{"label":"记下孔位和孔盖上的两行字","give":["socket"],"to":"board"}]},"print_key":{"speaker":"旁白","text":"记号机的出纸口贴着印字说明。「外拨回铃、分机互拨，拨一位印一位。外线打入、本机回接，拨号栏留空。」","choices":[{"label":"找到纸上正在计数的那一行","to":"print_seen"}]},"print_seen":{"speaker":"旁白","text":"「前厅」这一行，铃每响一下，「铃次」底下就多一竖。旁边的「拨号」栏从头白到尾。","choices":[{"label":"沿齿口撕下这张计铃纸","give":["slip"],"to":"board"}]},"match":{"speaker":"林照","text":"插头在内孔，纸上有铃次，没号码。四种接法里，哪种两处都对得上？","puzzle":{"type":"pick","options":["本机回接","分机互拨","外线打入","外拨回铃"],"answer":[0],"hint":"先按孔盖上的刻字留下两种接法。再对照记号机的说明，哪一种会让拨号栏留空？","wrong":"这格至少有一处对不上。用外孔的接法得先捅破纸封，拨过号的接法又该在纸上留下数字。","to":"diagram"}},"diagram":{"speaker":"旁白","text":"我掀起「本机回接」那格铜片。底下折着一张接线图，从「前厅送铃」画出去的线，绕了好大一个圈，落在紧挨着的「前厅收铃」上。","choices":[{"label":"拔下内孔的插头，试着断开这个圈","to":"unplug"}]},"unplug":{"speaker":"旁白","text":"棉指头垂了下去。听筒里的脆响也断在半截，屋里只剩下雨声。","choices":[{"label":"把插头按回原孔","to":"replug"}]},"replug":{"speaker":"旁白","text":"插头刚到底，棉指头又叩了两下。听筒里同时响了两声，清清脆脆。","choices":[{"label":"顺着图上的线，把两头念一遍","to":"both_ends"}]},"both_ends":{"speaker":"林照","text":"前厅叫前厅。那我刚才接的，算哪一头？","choices":[{"label":"扶正铃锤上歪掉的布套","to":"cloth"}]},"cloth":{"speaker":"旁白","text":"棉布已经磨穿了，破口里露出一层细格子布。那层也穿了。再往里，还有一层。","choices":[{"label":"把布套转个面，让厚的那边挨着铃碗","to":"muffle"}]},"muffle":{"speaker":"林照","text":"得响多久，才能把两层布都敲穿啊？","choices":[{"label":"收好接线图，沿着这对线往墙边找","to":"close"}]},"close":{"speaker":"旁白","text":"我把响个不停的插头拔了，捋直墙脚那两根布线。它们在隔壁门前并到一处，线上的小瓷牌跟门楣上一样，写着「候船室」。","choices":[{"label":"推开候船室的门","to":"END"}]}}}},{"meta":{"id":"03","title":"隔夜的船票","time":"22:37","place":"候船室"},"draft":false,"story":{"id":"03","version":1,"objective":"查清候船室这段试录里的「今夜」是哪一天。","entries":{"call":{"kind":"clue","name":"座下听筒的试录","text":"报号声念了「柳字八三二」和「满潮二十三点十二分」。听筒架上的规程要求每晚试录时念当夜船票的票号和当日满潮时刻。"},"stub":{"kind":"item","name":"柳字八三二号存根","text":"从听筒架的留根夹里抽出。票号柳字八三二，日戳九月十七日，没印年份。票背注明一票一号，永不重号，隔夜作废。"},"tides":{"kind":"clue","name":"九月夜潮历","text":"窗边的潮历从柳字票启用记到今年。九月满潮在二十三点十二分的日子只有三天，分别是 1987 年 9 月 7 日、1991 年 9 月 17 日、2009 年 9 月 16 日。值日牌是 2009 年 9 月 17 日。"},"wedge":{"kind":"clue","name":"占座的纸楔","text":"最后一排正中那把翻椅的铰链里塞着一小块折紧的票角。邱茂说，等人时这样卡住座板，就能给还没来的人占个座。"},"proof":{"kind":"item","name":"九月十七日票根","text":"听筒报出的柳字八三二号正是夹里的九月十七日票根。按报出的满潮时刻对查夜潮历，录音是 1991 年 9 月 17 日那晚的。整整十八年前。"}},"nodes":{"open":{"speaker":"旁白","text":"邱茂跟了进来，钥匙擦过一排椅背。沿门槛下的旧布线摸过去，长椅底下挂了只听筒。整排座板都翻了起来，唯独正中那一块还平放着。","choices":[{"label":"蹲下去，摘下听筒","to":"voice"}]},"voice":{"speaker":"听筒","text":"劳驾，今夜试录。柳字八三二，今日满潮，二十三点十二分。请复诵。","choices":[{"label":"摸一摸听筒架上的凸字","to":"rule"}]},"rule":{"speaker":"旁白","text":"「每夜试录，报当夜票号及当日满潮，票根留夹。」一串钥匙擦着椅背响过来，邱茂在过道边停了脚。","choices":[{"label":"邱师傅，今天几号？","give":["call"],"to":"date"},{"label":"试录怎么还得搭一张船票？","give":["call"],"to":"cost"}]},"date":{"speaker":"邱茂","text":"夜里过了十二点才翻牌。今天九月十七，二〇〇九年。林师傅，窗上的牌我亲手翻的。","choices":[{"label":"把听筒搁到窗台上","to":"desk"}]},"cost":{"speaker":"邱茂","text":"试录得有实物可查，票钱算公家的。我干这活的时候，一张票撕两半，半张入账，半张夹在你手边。","choices":[{"label":"把听筒搁到窗台上","to":"desk"}]},"desk":{"speaker":"旁白","text":"临河的窗上挂着值日牌，二〇〇九年九月十七日。窗台到座板只有一臂远，听筒线在中间垂了个弯。","choices":[{"label":"查看座下的留根夹","unless":["stub"],"to":"clip"},{"label":"翻窗边的夜潮历，查二十三点十二分","unless":["tides"],"to":"calendar"},{"label":"邱师傅，正中那张椅子怎么不弹起来？","unless":["wedge"],"to":"seat"},{"label":"把试录日期填进清点簿","need":["call","stub","tides"],"to":"check"}]},"clip":{"speaker":"旁白","text":"铜夹咬得紧。纸上露出半截「柳」字，另一半折进了夹缝。","choices":[{"label":"托着脆边，把票根退出来","to":"print"}]},"print":{"speaker":"旁白","text":"柳字八三二，日戳只有「九月十七日」。票背的字挤成两行。「一票一号，永不重号，隔夜作废。」","choices":[{"label":"把票根夹进清点簿","give":["stub"],"to":"desk"}]},"calendar":{"speaker":"旁白","text":"窗边的《九月夜潮历》按满潮时刻排，从柳字票启用一直记到今年。二十三点十二分底下，竖着三行。","choices":[{"label":"拿尺压住这一栏，从头读到尾","to":"column"}]},"column":{"speaker":"旁白","text":"1987 年 9 月 7 日、1991 年 9 月 17 日、2009 年 9 月 16 日。最后那行铅笔字旁，有人写了个小小的「昨」。","choices":[{"label":"抄下三个满潮日","give":["tides"],"to":"desk"}]},"seat":{"speaker":"邱茂","text":"先看铰链，别硬掰。以前一家子没来齐，就拿票角折个楔子卡住它。我走过去一看，就知道这儿还得留个座。","choices":[{"label":"从椅背后面看铰链","to":"paper"}]},"paper":{"speaker":"旁白","text":"一枚叠得很厚的票角卡在铁缝里。露在外头的纸早就毛了，折进去的那一层还印着半个「等」字。","choices":[{"label":"把翘起来的纸边按平，留着这个座","give":["wedge"],"to":"desk"}]},"check":{"speaker":"林照","text":"柳字八三二。满潮二十三点十二分。听筒里的「今夜」，该记在哪一天？","puzzle":{"type":"pick","options":["2009 年 9 月 17 日","2009 年 9 月 16 日","1987 年 9 月 7 日","1991 年 9 月 17 日"],"answer":[3],"hint":"值日牌记的是清点这天。用同号票根定月日，再去夜潮历里找满潮时刻也对得上的那一年。","wrong":"两处得同时对上。值日牌上的今天不在这栏潮历里，潮历里另外两天又对不上存根的日戳。","to":"eighteen"}},"eighteen":{"speaker":"林照","text":"一九九一年九月十七日。隔了十八年，还是今天。","choices":[{"label":"那一晚，您也值班？","to":"keys"},{"label":"把票翻到「隔夜作废」那一面","to":"ink"}]},"keys":{"speaker":"邱茂","text":"查当班的人，得查那天的簿子。我现在就管早晚两趟钥匙。","choices":[{"label":"从窗台上拿回听筒","to":"row"}]},"ink":{"speaker":"旁白","text":"「废」字上有个小洞。从洞里看过去，邱茂正把窗上的值日牌翻到背面。","choices":[{"label":"记住刚才的日期，拿回听筒","to":"row"}]},"row":{"speaker":"旁白","text":"听筒里，翻椅啪、啪地弹了回去，一把接一把。响到正中间，空了一拍。隔着那张座板，下一把又响了。","choices":[{"label":"看一眼正中那张座板","unless":["wedge"],"to":"still"},{"label":"侧过身，给留座的人让条路","need":["wedge"],"to":"pass"}]},"still":{"speaker":"旁白","text":"它还放着。手就撑在座板上，掌心连一点震动都没觉出来。","choices":[{"label":"挂回听筒，沿过道走到检票窗前","to":"close"}]},"pass":{"speaker":"旁白","text":"过道上，邱茂也往边上靠了靠。两个人中间，谁也没走过去。","choices":[{"label":"挂回听筒，沿过道走到检票窗前","to":"close"}]},"close":{"speaker":"旁白","text":"检票口钉着两张样票，底边对得很齐。左边的刻口靠着票头，右边的却快咬到票脚了。","choices":[{"label":"凑近检票板，比一比两道刻口","to":"END"}]}}}},{"meta":{"id":"04","title":"上层已清","time":"22:51","place":"检票口"},"draft":false,"story":{"id":"04","version":1,"objective":"查清末班船何时从哪一层离岸，另一层有没有清点。","entries":{"jaws":{"kind":"clue","name":"两道闸的试剪样","text":"检票板上的两张样票都把「芦汀」竖着印。上层闸剪在「汀」旁，对着低口。下层闸剪在「芦」旁，对着高口。"},"ticket":{"kind":"item","name":"玻璃夹里的末班船票","text":"一九九一年九月十七日末班。唯一的剪口紧挨着「汀」字。背面两枚戳，收票二十一时四十五分，离岸二十一时四十六分。"},"tally":{"kind":"clue","name":"末班清点栏与零戳","text":"检票板沿刻着「分闸清点，点毕必印，无人印零」。九月十七日末班，低口栏有「已清」印，高口栏空白。板后还拴着一枚「零」字铜戳。"},"proof":{"kind":"clue","name":"分层检票板拓印","text":"两道闸各占一栏。一九九一年九月十七日二十一时四十六分，末班船从上层离岸。「已清」只盖在上层那一栏，下层未计。"}},"nodes":{"open":{"speaker":"旁白","text":"检票板上有一高一低两道刻口。我拿九月十七日的票根挨个比了比。板头别着张发黄的纸，「当晚二十一时四十分，山洪预警」。邱茂隔着栅栏敲了两下。","choices":[{"label":"邱师傅，低口是给孩子的？","to":"child"},{"label":"邱师傅，两道闸就用这一块板？","to":"shared"}]},"child":{"speaker":"邱茂","text":"票按闸剪，孩子跟大人剪的一样。点人的时候倒是得蹲下来，拿手电往长凳底下照。","choices":[{"label":"真有孩子躲在底下？","to":"hem"}]},"hem":{"speaker":"邱茂","text":"有一回，我都站起来报完数了。有人在底下拽了拽我的裤脚。","choices":[{"label":"您刚才那两下，是敲给谁听？","to":"knock"}]},"shared":{"speaker":"邱茂","text":"一块板，分两家管。早先我给它换颗钉子，都得跑上跑下，找两个人签字。","choices":[{"label":"刚才那两下，是给两边各敲一声？","to":"knock"}]},"knock":{"speaker":"邱茂","text":"交闸的规矩。外头敲两下，里头回一下，外头才好抽板。瞧我这手。","choices":[{"label":"等里头回一声","to":"wait"}]},"wait":{"speaker":"旁白","text":"雨打在铁皮檐上。检票口里只有一张倒扣的方凳，四只脚朝着墙上的喇叭。邱茂把钥匙揣回了兜里。","choices":[{"label":"先把检票板往灯下拉一点","to":"board"}]},"board":{"speaker":"旁白","text":"检票板左边钉着两张样票，右边嵌着一只玻璃夹。中间的清点纸带停在九月十七日。","choices":[{"label":"把两闸的样票对准刻口","unless":["jaws"],"to":"samples"},{"label":"抽出玻璃夹里的船票","unless":["ticket"],"to":"front"},{"label":"看纸带上的末班清点栏","unless":["tally"],"to":"blank"},{"label":"把末班船票放到对应的清点栏旁","need":["jaws","ticket","tally"],"to":"check"}]},"samples":{"speaker":"旁白","text":"两张样票上，「芦」在上，「汀」在下。标着「上层闸」的那张剪在「汀」字旁，正合低口。「下层闸」剪在「芦」字旁，正合高口。","choices":[{"label":"画下两道闸各自的剪口","give":["jaws"],"to":"board"}]},"front":{"speaker":"旁白","text":"票面印着「一九九一年九月十七日　末班」。票边只缺了半个月亮，紧挨着「汀」字。","choices":[{"label":"翻到背面找离岸戳","to":"back"}]},"back":{"speaker":"旁白","text":"两枚戳的边框压在一起。方戳是「收票　二十一时四十五分」，长戳是「离岸　二十一时四十六分」。","choices":[{"label":"把船票夹进清点册","give":["ticket"],"to":"board"}]},"blank":{"speaker":"旁白","text":"末班那一行，低口栏盖了「已清」。高口栏空着。","choices":[{"label":"邱师傅，一个人也没有，就空着？","to":"rule"}]},"rule":{"speaker":"邱茂","text":"哪怕是个零，也得有人去数。你顺着板沿那条小链子摸摸看。","choices":[{"label":"沿着链子摸到板后","to":"zero"}]},"zero":{"speaker":"旁白","text":"链子尽头拴着一枚小铜戳。我朝玻璃呵了口气，拿戳一按，雾里印出个「零」。链子底下刻着「分闸清点，点毕必印，无人印零」。","choices":[{"label":"照原样记下两栏，空的那格也画上","give":["tally"],"to":"board"}]},"check":{"speaker":"林照","text":"照这张票和两闸的清点栏，末班那一行该怎么读？","puzzle":{"type":"pick","options":["二十一时四十六分，上层开船，下层零人。","二十一时四十六分，上层开船，下层未计。","二十一时四十五分，上层开船，下层未计。","二十一时四十六分，下层开船，上层未计。"],"answer":[1],"hint":"拿「汀」字旁的剪口对样票，背面只读离岸戳。再想想，数过却没见着人，该留什么印？","wrong":"闸口得看样票，不能按高低猜。收票时船还没开，报零也该在那一栏留下印子。","to":"rub"}},"rub":{"speaker":"旁白","text":"我铺了张薄纸，拿铅笔侧锋拓下两道刻口和栏框。我照着纸带，在低口那一格抄上「已清」。","choices":[{"label":"把拓纸递给邱茂看","to":"return"}]},"return":{"speaker":"邱茂","text":"交表不兴留空格。你这么交上去，人家要退给你的。","choices":[{"label":"退回来好。","to":"again"},{"label":"那您把零戳借我一下。","to":"refuse"}]},"again":{"speaker":"林照","text":"退回来，就得有人下去看一眼了。","choices":[{"label":"吹掉拓纸上的铅笔灰","to":"reply"}]},"refuse":{"speaker":"邱茂","text":"没下去点过，你敢往里头盖？","choices":[{"label":"我拓在格子外头。让人认认零长什么样。","to":"margin"}]},"margin":{"speaker":"旁白","text":"我把铜戳垫在纸边，轻轻蹭出一个反写的「零」。框里仍旧空着。","choices":[{"label":"把铜戳挂回板后","to":"reply"}]},"reply":{"speaker":"旁白","text":"嗒。方凳上头的喇叭里传来一声脆响，跟刚才钥匙敲木板的声音一模一样。邱茂的手还插在兜里。","choices":[{"label":"邱师傅，现在能抽板了？","to":"late"}]},"late":{"speaker":"邱茂","text":"能。里头交班了。","choices":[{"label":"把板抽出来","to":"call"}]},"call":{"speaker":"旧广播","text":"上层已清。","choices":[{"label":"收好拓印，沿着喇叭线往里走","to":"close"}]},"close":{"speaker":"旁白","text":"喇叭线在墙角拐了个弯，钻进广播间。我刚走到门口，门里响起了第二遍清场广播。","choices":[{"label":"推开广播间的门","to":"END"}]}}}},{"meta":{"id":"05","title":"别替我念","time":"23:06","place":"广播间"},"draft":false,"story":{"id":"05","version":1,"objective":"查出清场词漏了哪一行，听清试音里那个人的嘱咐。","entries":{"heard":{"kind":"clue","name":"第二遍清场词","text":"在广播间听到的第二遍只有两句。「请把票根留在手里。出站时，请收拢雨伞。」铁尺从第一行直接跳到了第三行。"},"script":{"kind":"item","name":"清场播稿抄件","text":"广播间铁尺下的原稿，一九九一年九月十七日。第一行「请把票根留在手里」，第二行「东栈桥下层，请听点名」，第三行「出站时，请收拢雨伞」。"},"test":{"kind":"clue","name":"试音里的两声轻敲","text":"广播间同日的试音签上写着「东下　林汀」。两声轻敲之后，她说播完「请听点名」就把话筒让给她，别替她念，等她数完再往下播。"},"witness":{"kind":"item","name":"广播副条","text":"广播间稿架背面的核播副条。九月十七日，第二遍清场，第一格和第三格有播出针孔，中间一格空着。留给对岸核对实际播过哪几行。"},"proof":{"kind":"clue","name":"未播的下层通知","text":"清场稿上「东栈桥下层，请听点名」夹在留票根和收伞之间。广播第二遍跳过了这行。试音里，林汀要自己念名字，叫人等她数完。"}},"nodes":{"open":{"speaker":"旁白","text":"我推开广播间的门，第二遍清场刚开头。稿架上的铁尺遮着一行字，两头锈得和架子长在了一起。","choices":[{"label":"照着铁尺上面那行听","to":"air"}]},"air":{"speaker":"旧带·广播","text":"请把票根留在手里。出站时，请收拢雨伞。","choices":[{"label":"找「收拢雨伞」这几个字","to":"skip"}]},"skip":{"speaker":"旁白","text":"在第三行。刚才念到「手里」，铁尺自己跳了两格，又落回原处。两头的锈皮一点没裂。","choices":[{"label":"记下实播的两句","give":["heard"],"to":"desk"}]},"desk":{"speaker":"旁白","text":"稿架和试音机挨得很近。一支削得只剩半截的铅笔横在中间，笔尖指着铁尺。","choices":[{"label":"铁尺底下压着哪一句？","unless":["script"],"to":"under"},{"label":"那天是谁在试话？","unless":["test"],"to":"spool"},{"label":"按原稿和试音排一次播送次序","need":["heard","script","test"],"to":"arrange"}]},"under":{"speaker":"旁白","text":"我从架底抽出播稿。纸头印着「一九九一年九月十七日　清场用」。铁尺遮住的地方，两道铅笔线护着一行小字。","choices":[{"label":"把中间一行念给自己听","to":"middle"}]},"middle":{"speaker":"林照","text":"「东栈桥下层，请听点名。」上面叫人留票根，下面叫人收伞。就这一句没从喇叭里出来。","choices":[{"label":"按原来的行次抄好，放回播稿","give":["script"],"to":"desk"}]},"spool":{"speaker":"旁白","text":"试音带的纸签折在盘底，露出「九月十七日」。我按下回放，有人用铅笔敲了两下，第二下比头一下轻。","choices":[{"label":"听完这段试音","to":"voice"}]},"voice":{"speaker":"旧带·女声","text":"东栈桥下层。播完「请听点名」那句，就把话筒让给我。","choices":[{"label":"把手从停带键上挪开","to":"request"}]},"request":{"speaker":"旧带·女声","text":"别替我念。等我数完，再往下播。","choices":[{"label":"姐，你还拿铅笔敲我呢？","to":"supper"},{"label":"这段试音，留名了吗？","to":"fold"}]},"supper":{"speaker":"林照","text":"小时候我俩分豆子，我老抢着报个总数。她就用铅笔敲我手背。第二下舍不得使劲，只拿笔杆蹭一下。","choices":[{"label":"用手背蹭平试音签","to":"name"}]},"fold":{"speaker":"旁白","text":"带盘停了。纸签的折缝里夹着一点铅灰，沿着指腹蹭出一道细钩。","choices":[{"label":"摊开纸签，辨认那一钩","to":"name"}]},"name":{"speaker":"林照","text":"「东下，林汀。」连这个「汀」字都没变，最后一钩总要伸到格子外头去。姐，我听出来了。","choices":[{"label":"记下试音签和她的原话","give":["test"],"to":"desk"}]},"arrange":{"speaker":"林照","text":"我把稿子一句抄一条，另留一条给姐姐。照原稿和她的嘱咐，从头到尾该怎么排？","puzzle":{"type":"order","options":["出站时，请收拢雨伞。","把话筒让给林汀，等她数完。","请把票根留在手里。","东栈桥下层，请听点名。"],"answer":[2,3,1,0],"hint":"清场播稿抄件给了三句话的行次。再看试音，她要在哪句话念完后接过话筒？","wrong":"三句播词不能换行。留给林汀的空当得紧跟「请听点名」，下一句要等她数完。","to":"gap"}},"gap":{"speaker":"旁白","text":"四张纸条刚排齐，喇叭又叫人留好票根。轮到下层那句，喇叭口的防尘纸猛地往里一吸。","choices":[{"label":"凑近听它接下来念什么","to":"umbrella"},{"label":"把指尖按在那张薄纸上","to":"knock"}]},"umbrella":{"speaker":"旧带·广播","text":"出站时，请收拢雨伞。","choices":[{"label":"给漏掉的那一行画个圈","to":"blank"}]},"knock":{"speaker":"旁白","text":"隔着纸，指腹上挨了两下。一下硬，一下轻。纸再鼓起来，喇叭里已经念到了「收拢雨伞」。","choices":[{"label":"用铅笔轻轻回敲两下","to":"blank"}]},"blank":{"speaker":"林照","text":"我只记这儿漏了一行。姐，名字留给你自己念。","choices":[{"label":"收起抄件，合上稿架","to":"carbon"}]},"carbon":{"speaker":"旁白","text":"架背翻出一张广播副条。小字写着「每播一行，落针一孔」。第二遍那栏，第一格、第三格各透进来一点灯光。","choices":[{"label":"看副条上的去向","to":"decide"}]},"decide":{"speaker":"林照","text":"「交对岸核播」。带上广播副条，对岸就能核对漏播的那一行。留在这里，门一关，往后就少一份佐证。","choices":[{"label":"保留广播副条，夹进清点簿","give":["witness"],"to":"keep"},{"label":"放弃带走，把副条封回原处","to":"leave"}]},"keep":{"speaker":"旁白","text":"我在护纸上写了一个「等」字，正对着副条上没打孔的那格。两张纸一起夹进清点簿。","choices":[{"label":"掩上广播间的门","to":"stairs"}]},"leave":{"speaker":"旁白","text":"我把副条压回架背，扣上封条。那两点灯光先后灭了。","choices":[{"label":"掩上广播间的门","to":"stairs"}]},"stairs":{"speaker":"旁白","text":"广播线从门框上垂下来，贴着里侧楼梯的扶手拐了个弯。往下第一阶，有一小摊水。","choices":[{"label":"循着广播线下楼，去检修廊","to":"END"}]}}}},{"meta":{"id":"06","title":"东下四号","time":"23:24","place":"检修廊"},"draft":false,"story":{"id":"06","version":1,"objective":"查明「东下四号」的「四」指什么，核准当晚的接通时刻。","entries":{"tags":{"kind":"item","name":"两块线牌的拓印","text":"检修廊木盒上方，东栈桥的两条电话线各挂一块瓷牌。横档上刻着「桩号／分机号」。两块牌分别是「四／七」和「七／四」。"},"bank":{"kind":"clue","name":"东栈桥侧图","text":"木盒下方的东栈桥侧图上，桩号从岸边往河心依次增大。全桥只装两部电话。靠岸的一部在上层检票口，标「东上」，离岸较远的一部在下层浮梯边，标「东下」。"},"clock":{"kind":"clue","name":"打时盒的两格","text":"检修廊打时盒的玻璃口内，旧签印着「一九九一年九月十七日　东下四号」。上格二十一时四十九分，下格二十一时四十八分。铜片背面刻着「下格记来铃，上格记接通」。"},"proof":{"kind":"item","name":"四号接通签","text":"从检修廊打时盒取出的旧签。线牌与侧图对得上，「东下四号」指东栈桥下层七号桩的四号分机。一九九一年九月十七日二十一时四十九分，这通电话被接起。"}},"nodes":{"open":{"speaker":"旁白","text":"顺着广播线下了里梯，我在最后一级绊了一下，鞋底蹭起一片干灰。检修廊里，两根湿漉漉的电缆垂在墙边的木盒上。盒旁的听筒轻轻磕着木头。","choices":[{"label":"托住听筒，贴近耳朵","to":"receiver"}]},"receiver":{"speaker":"听筒","text":"东下四号。等我数完。","choices":[{"label":"把听筒搁回去，抬头看线","to":"stairs"}]},"stairs":{"speaker":"旁白","text":"楼梯拐角伸出半本登记簿。守楼人邱茂把簿子支在扶手上，拿铅笔敲了敲铁管。","choices":[{"label":"朝楼上应一声","to":"register"}]},"register":{"speaker":"邱茂","text":"进廊得报位置。小林，你站几号砖？","choices":[{"label":"刚才那声「四号」，您听见了？","to":"whose"},{"label":"真要找我，喊一声不就行了？","to":"echo"}]},"whose":{"speaker":"邱茂","text":"登记得听本人报。我刚才就听见一串脚步，末了还绊了一下。怎么，摔着了？","choices":[{"label":"没事。我看看脚底下。","to":"tile"}]},"echo":{"speaker":"邱茂","text":"熄了灯，得摸着砖号找人。你试试在底下拍一下巴掌，我在上头听，两头都响。","choices":[{"label":"轻轻拍一下手","to":"clap"}]},"clap":{"speaker":"旁白","text":"左边响了一下，右边也响了一下。我把两只手都插进衣兜，身后的楼梯上又响了一下。","choices":[{"label":"低头找砖号","to":"tile"}]},"tile":{"speaker":"旁白","text":"鞋跟底下压着个「二」字。两道凹槽里都嵌满了鞋泥。","choices":[{"label":"检修廊，二号砖。林照。","to":"repeat"}]},"repeat":{"speaker":"邱茂","text":"检修廊，二号砖，林照。我这么记，对吗？","choices":[{"label":"对。","to":"tick"}]},"tick":{"speaker":"旁白","text":"铅笔尖在纸上走了一短一长，打了个钩。邱茂收回簿子。我也从衣兜里摸出一支铅笔。","choices":[{"label":"轻声念一遍「东下四号」","to":"inspect"}]},"inspect":{"speaker":"旁白","text":"墙上的木盒刻着「东栈桥电话打时盒」。两根电缆各挂一块瓷牌，盒盖上有个窄窄的玻璃口。底下钉着一幅栈桥侧图。","choices":[{"label":"把薄纸压在线牌上，拓下凹字","unless":["tags"],"give":["tags"],"to":"plates"},{"label":"沿着侧图从岸边往河心看","unless":["bank"],"give":["bank"],"to":"profile"},{"label":"擦净玻璃口，读里面的旧签","unless":["clock"],"to":"stamps"},{"label":"对照拓印和侧图，核准签上的记录","need":["tags","bank","clock"],"to":"check"}]},"plates":{"speaker":"旁白","text":"铅笔侧锋扫过薄纸，横档上的凹字露了白。「桩号／分机号」。底下两块牌，一块「四／七」，一块「七／四」。","choices":[{"label":"在拓印上圈出两个桩号","to":"inspect"}]},"profile":{"speaker":"旁白","text":"图上的箭头从岸边指向河心，旁注「桩号由小到大」。全桥只装两部电话。靠岸的在上层检票口，标「东上」，远的在下层浮梯边，标「东下」。","choices":[{"label":"在纸上画下岸线，标出两部电话","to":"inspect"}]},"stamps":{"speaker":"旁白","text":"纸头印着「一九九一年九月十七日　东下四号」。上格二十一时四十九分，下格二十一时四十八分。玻璃口下沿有块活动铜片。","choices":[{"label":"翻起铜片，看背面的刻字","give":["clock"],"to":"slots"}]},"slots":{"speaker":"林照","text":"下格记来铃，上格记接通。这盒子倒着打，先在底下印一行，等有人接了，才往上印。","choices":[{"label":"对着格名记下两个时刻","to":"inspect"}]},"check":{"speaker":"林照","text":"要把「东下四号」给她念回去，得把桩号和分机号都念清楚。哪部电话，几点接的？","puzzle":{"type":"pick","options":["四号桩的七号分机，二十一时四十九分","七号桩的四号分机，二十一时四十八分","四号桩的七号分机，二十一时四十八分","七号桩的四号分机，二十一时四十九分"],"answer":[3],"hint":"「东下」在东栈桥下层。从岸边往外，两根桩哪根离岸更远？按横档上的顺序读它的线牌，再找铜片指定的接通格。","wrong":"桩号较小的那部电话在上层，签上写的却是「东下」。下格只记来铃，接通时间得看另一格。","to":"release"}},"release":{"speaker":"旁白","text":"我扳开压纸簧，抽出接通签。我把签捋平，照着邱茂刚才的样子，用铅笔尖抵住纸面。","choices":[{"label":"摘下听筒，给姐姐复诵位置","to":"readback"}]},"readback":{"speaker":"林照","text":"东栈桥下层，七号桩，四号分机。姐，我这么记，对吗？","choices":[{"label":"等她应声","to":"silence"}]},"silence":{"speaker":"旁白","text":"听筒里静悄悄的。我抬起铅笔。「东下四号」旁边，纸上只压出一个小坑。","choices":[{"label":"放下铅笔，挂回听筒","to":"ring"}]},"ring":{"speaker":"旁白","text":"耳罩在木盒上贴出一圈水。隔了几步，检修窗上也慢慢浮出一个同样大的圆。","choices":[{"label":"走过去，用袖口擦那道水圈","to":"window"}]},"window":{"speaker":"旁白","text":"袖口是干的，水圈在玻璃的另一面。圈里有一截扶手。我在窗灰上抹出一道窄缝。检修窗正对东栈桥的浮梯。","choices":[{"label":"贴近检修窗往外看","to":"END"}]}}}},{"meta":{"id":"07","title":"逆水的梯","time":"23:39","place":"检修窗"},"draft":false,"story":{"id":"07","version":1,"objective":"查清那晚四号接通时，浮梯能不能把人送到上层。","entries":{"tide":{"kind":"item","name":"两道潮痕的尺纸","text":"检修簿，1991年9月17日。21:46末船离岸，梯头比上层桥口低一格。21:49四号接通，潮痕比离岸时高一格。浮梯无阻时随水等距升降。"},"pawl":{"kind":"clue","name":"棘爪的压印","text":"当晚故障页上的压印，尖端挨着双孔，圆轴挨着单孔。窗框装配图上端双钉，下端单钉。棘爪只挡住尖端所指方向的行程。"},"tap":{"kind":"clue","name":"两下轻响","text":"检修窗边，四号旧录音里林汀说自己在用铅笔敲扶手。两下挨得很近，第二下轻得多。"},"proof":{"kind":"item","name":"浮梯故障页","text":"末船离岸到四号接通，水涨了一格。棘爪尖朝上，挡死了浮梯的上行。梯头一直差一格，东栈桥下层的人上不了上层。"}},"nodes":{"open":{"speaker":"旁白","text":"我把检修窗上的灰多擦开一掌。隔着玻璃，东栈桥下层整个浸在水里。背后有胶鞋蹭地的声音，窗上多了个站在梯口的影子，是守楼的邱茂。","choices":[{"label":"把四号听筒牵到窗前","to":"echo"}]},"echo":{"speaker":"听筒","text":"上去了。上去了。","choices":[{"label":"邱师傅，听筒里说谁上去了？","to":"who"},{"label":"邱师傅，您那儿看得见浮梯吗？","to":"view"},{"label":"对着听筒问，「姐，你站在哪一级？」","to":"where"}]},"who":{"speaker":"邱茂","text":"交班得报人名。我听见的也就这三个字。你可别写成我看见谁上去了。","choices":[{"label":"翻开窗台上的检修簿","to":"book"}]},"view":{"speaker":"邱茂","text":"查梯位得贴着窗看。我从这儿只看得见你的背。刚才你往后招手，是叫我过去？","choices":[{"label":"低头看自己的手","to":"hands"}]},"hands":{"speaker":"旁白","text":"左手捏着接通签，右手攥着听筒。两只手从刚才起就一直在我眼皮底下。梯口那双胶鞋往上挪了一级。","choices":[{"label":"把接通签压在窗台的检修簿上","to":"book"}]},"where":{"speaker":"旁白","text":"我沿着梯级把听筒往下移。已经挪到膝盖了，那句「上去了」还贴在我耳朵碰过的那块玻璃上。","choices":[{"label":"在窗台上找浮梯图","to":"book"}]},"book":{"speaker":"旁白","text":"东下检修簿摊在窗台上。页眉写着「一九九一年九月十七日，末船离岸」。图上，浮梯最上一级还低着一格，上层桥口的两扇小门扣在一起。","choices":[{"label":"读图下的通行条件","to":"rule"}]},"rule":{"speaker":"林照","text":"「梯身沿直轨随水升降，水走一格，梯走一格。梯头与桥口齐平，方可开门。」差一格就得在底下等。","choices":[{"label":"把故障页铺到窗框的装配图下","to":"desk"}]},"desk":{"speaker":"旁白","text":"故障页左边是潮尺纸，右边钉着一片薄锡。窗框里传来两下轻响，隔一会儿，又是两下。","choices":[{"label":"末船开走以后，水往哪儿走？","unless":["tide"],"to":"marks"},{"label":"哪边的齿会被棘爪咬住？","unless":["pawl"],"to":"foil"},{"label":"这两下，是谁在敲？","unless":["tap"],"to":"rail"},{"label":"补画四号接通那一刻的水线和梯头","need":["tide","pawl"],"to":"sketch"}]},"marks":{"speaker":"旁白","text":"尺纸顶上印着「朝上」。两道发毛的潮痕，各盖了一枚时刻印。我把四号接通签上的时间挨过去。","choices":[{"label":"从离船印读到接通印","to":"measure"}]},"measure":{"speaker":"林照","text":"21:46，末船离岸，在下面这条。21:49，四号接通，在上面这条。正好一格。","choices":[{"label":"把尺纸和起始梯位夹在同一页","give":["tide"],"to":"desk"}]},"foil":{"speaker":"旁白","text":"锡片上压着那晚的棘爪印，像一只侧过来的鸟头。尖嘴挨着并排的两个孔，圆轴那头只有一个孔。","choices":[{"label":"把孔套回装配图的铜钉","to":"pins"}]},"pins":{"speaker":"林照","text":"装配图上端两颗钉，底下一颗。旁边刻着「爪尖朝哪头，梯子就不能往哪头走」。","choices":[{"label":"照着钉孔描下爪印","give":["pawl"],"to":"desk"}]},"rail":{"speaker":"旁白","text":"把听筒拎离铁框，响声也跟了过来。旧录音里有人在试着敲，头一下清楚，第二下轻得像笔尖落在纸上。","choices":[{"label":"听紧接着的那句话","to":"pencil"}]},"pencil":{"speaker":"旧带·林汀","text":"东下，扶手这儿。听得见吗？我拿铅笔敲的。","choices":[{"label":"记下这两下的轻重","give":["tap"],"to":"desk"}]},"sketch":{"speaker":"林照","text":"以末船离岸时的位置为准。到四号接通，水线和梯头各该画在哪儿？","puzzle":{"type":"pick","options":["水线下降一格，梯头也降一格","水线上升一格，梯头卡在原位","水线上升一格，梯头升到桥口","水线下降一格，梯头卡在原位"],"answer":[1],"hint":"把接通印和离船印比高低。再找装配图上的两颗并排铜钉，看看爪尖指向哪一头。","wrong":"这张图跟实物对不上。潮痕只记水位，梯头能否跟过去，还得看爪尖挡的是哪个方向。","to":"margin"}},"margin":{"speaker":"旁白","text":"我把梯头留在原来的格子里。纸上，水线独自爬了上去。听筒里的「上去了」前面，终于挤进来一个字。","choices":[{"label":"把这一句从头听完","to":"whole"}]},"whole":{"speaker":"旧带·林汀","text":"水上去了。梯子没动。门还扣着，我们这头一个也上不去。","choices":[{"label":"听她用铅笔再敲一回","need":["tap"],"to":"answer_tap"},{"label":"听扶手上的动静","unless":["tap"],"to":"answer_rail"}]},"answer_tap":{"speaker":"旁白","text":"一下重，一下轻。小时候我趴在桌上装睡，姐姐就这么敲我耳边的桌面。我把额头抵住玻璃，等第二下落完。","choices":[{"label":"沿装订线取下故障页","to":"umbrella"}]},"answer_rail":{"speaker":"旁白","text":"扶手上响了两下。我在玻璃这边比着它敲，第二下敲重了。又试了一遍，还是重。","choices":[{"label":"沿装订线取下故障页","to":"umbrella"}]},"umbrella":{"speaker":"旁白","text":"纸角扫过一片湿布。窗边的修理龛里，旧伞从最矮的钩子上斜挂下来。一根伞骨穿出布面，勾住了我的袖口。","choices":[{"label":"解开袖口，去修理龛认伞","to":"END"}]}}}},{"meta":{"id":"08","title":"伞骨","time":"23:54","place":"修理龛"},"draft":false,"story":{"id":"08","version":1,"objective":"认出旧伞的主人，按先后记下两个人的名字和托话。","entries":{"slip":{"kind":"item","name":"伞骨上的修补单","text":"修理龛的修补单写着「九月十七日，长柄布伞，接骨两根」。送修人周木，三号鱼摊。承修人罗棠。"},"voices":{"kind":"clue","name":"递话筒时的称呼","text":"龛边听筒里的旧录音。头一位请人嘱咐爹吃鱼，别光拿汤泡饭。林汀叫这人「补伞师傅」，请他把话筒递给第二位「鱼摊掌柜」。掌柜托人把伞挂矮点，明早闺女来取。"},"proof":{"kind":"item","name":"伞柄刻名纸","text":"弯柄上拓出「周木」二字。纸背依照修补单和旧录音记了两行。先是补伞的罗棠，替爹挑净了鱼刺。再是卖鱼的周木，怕闺女够不着伞。"}},"nodes":{"open":{"speaker":"旁白","text":"检修窗边，旧伞挂在修理龛最矮的钩上，伞尖抵着地砖。楼梯上的手电光晃了晃，照出守楼人邱茂的半张脸。","choices":[{"label":"邱师傅，这把伞也算局里的？","to":"public"},{"label":"邱师傅，长伞怎么挂这么矮？","to":"hook"}]},"public":{"speaker":"邱茂","text":"公家的伞，柄上一律烙个「局」字。私人的才刻名字。你手里那张清点表，先给我空一行。","choices":[{"label":"翻过伞柄，找找烙印","to":"handle"}]},"hook":{"speaker":"邱茂","text":"长伞照规矩挂顶排，离地才好沥水。底下这颗钩子是我另钉的。你看完了，还挂这儿啊。","choices":[{"label":"托起伞柄，看看钩子底下","to":"handle"}]},"handle":{"speaker":"旁白","text":"钥匙声往楼上去了。弯柄内侧磨得乌黑，指腹摸得出两个字。钩子底下钉着一叠薄纸，纸上印着「失物认领」。","choices":[{"label":"抽一张薄纸，翻开龛门","to":"niche"}]},"niche":{"speaker":"旁白","text":"龛门内侧钉着一张认领须知，纸边被听筒磨出了毛。「领伞请报姓名，当面核对柄上刻字。」","choices":[{"label":"展开两根伞骨间夹着的修补单","unless":["slip"],"to":"receipt"},{"label":"摘下龛边的听筒，听那段旧录音","unless":["voices"],"to":"call"},{"label":"把修补单上的姓名和录音里的称呼对一遍","need":["slip","voices"],"to":"match"}]},"receipt":{"speaker":"旁白","text":"两根断骨都用细铜丝接过。修补单上写着「九月十七日，长柄布伞，接骨两根」。送修一栏是「周木，三号鱼摊」，承修一栏是「罗棠」。","choices":[{"label":"收好修补单","give":["slip"],"to":"niche"}]},"call":{"speaker":"旧带·林汀","text":"东栈桥下层。等我数完。头一位，您刚才说要给谁捎句话？","choices":[{"label":"记下头一位的话","to":"first"}]},"first":{"speaker":"旧带·第一人","text":"给我爹。鱼刺我都挑干净了，叫他吃鱼，别又光拿汤泡饭。","choices":[{"label":"听林汀怎么称呼他","to":"pass"}]},"pass":{"speaker":"旧带·林汀","text":"补伞师傅，您扶好栏杆，把话筒递给鱼摊掌柜。线短，别松手！好，第二位，您说。","choices":[{"label":"接着记第二位的话","to":"second"}]},"second":{"speaker":"旧带·第二人","text":"明早我闺女去取伞，劳驾给挂矮点儿。她呀，够不着也硬说够得着。","choices":[{"label":"在两句话旁记下林汀用的称呼","give":["voices"],"to":"niche"}]},"match":{"speaker":"林照","text":"纸背够写两行。照他们接话筒的先后，谁托了哪句话？","puzzle":{"type":"pick","options":["罗棠嘱咐爹吃鱼，接着周木托人把伞挂矮。","罗棠托人把伞挂矮，接着周木嘱咐爹吃鱼。","周木嘱咐爹吃鱼，接着罗棠托人把伞挂矮。","周木托人把伞挂矮，接着罗棠嘱咐爹吃鱼。"],"answer":[0],"hint":"林汀请谁把话筒递给谁？再看修补单，送来伞的和动手修伞的各叫什么？","wrong":"说完鱼刺的事，补伞师傅才把话筒递出去。核对承修栏的名字，再看谁先开口。","to":"names"}},"names":{"speaker":"林照","text":"罗棠，鱼刺挑干净了。周木，伞要挂矮点儿。","choices":[{"label":"把纸翻过来，蒙在弯柄上用铅笔轻擦","to":"rubbing"}]},"rubbing":{"speaker":"旁白","text":"薄纸上浮出竖排的「周木」两个字。「木」字的最后一捺，正落在伞钩磨出的凹窝里。","choices":[{"label":"收起拓纸，把听筒挂回去","to":"echo"}]},"echo":{"speaker":"听筒","text":"够得着。够得着。够得着。","choices":[{"label":"把手从听筒上拿开","to":"ribs"}]},"ribs":{"speaker":"旁白","text":"听筒已经静了。那三个字还在另一只手里响，两根接过的伞骨贴着掌纹，一字一颤。","choices":[{"label":"把伞挂回最矮的钩子","to":"close"}]},"close":{"speaker":"旁白","text":"伞尖轻轻磕了一下地砖。低钩连着修理龛的背板往里一沉，缝里露出一只帆布邮袋。","choices":[{"label":"推开松动的背板，去看龛后的邮袋","to":"END"}]}}}},{"meta":{"id":"09","title":"投错的信","time":"00:11","place":"邮袋间"},"draft":false,"story":{"id":"09","version":1,"objective":"凭投错的信，找出东下第三个报名字的人。","entries":{"call":{"kind":"clue","name":"第三行的职业","text":"邮袋下的来话抄件第三行只剩「邮递员」。东下四号的旧录音里，第三位说自己跑的是西梯夜校那封信的补投。"},"cover":{"kind":"item","name":"夜校退回的空信封","text":"信封正面写着「西梯夜校收」。背面，盖苇戳的投递签压住了桥戳的一角。签纸边上印着「补投时，新签贴在原签上」。"},"register":{"kind":"clue","name":"九月十七日领戳簿","text":"渡口当日共跑三趟，桥、苇、灯三枚邮戳各用一趟。领戳簿上，头趟领桥戳，末趟领灯戳。三张投递联按趟次装订。"},"proof":{"kind":"item","name":"白杏投递联","text":"第二趟投递联的苇戳旁签着「白杏」。东下第三位是邮递员白杏。她想让父亲知道，信封上的「西」字写对了。抄件的第四行已被水抹去。"}},"nodes":{"open":{"speaker":"旁白","text":"我顺着背板后的缝隙，侧身挤进邮袋间。帆布袋底下压着半张名单。袋口衔着一封信，信上那个「西」字擦得快透了。","choices":[{"label":"名单怎么只剩半张？","to":"paper"},{"label":"信没送出去？","to":"envelope"}]},"paper":{"speaker":"旁白","text":"左边沿着装订孔撕掉了。右上角印着「东下四号来话抄件」，每行人名后面还有一小格，填的是营生。","choices":[{"label":"把纸挪到桌灯下","to":"desk"}]},"envelope":{"speaker":"旁白","text":"封口剪得很齐，里面是空的。西梯夜校在封口别了张条子，写着「信已收，错投留封」。","choices":[{"label":"把空信封放到抄件旁","to":"desk"}]},"desk":{"speaker":"旁白","text":"桌上摊着投递簿，沿着桌边垂下来一截听筒线。灯光只够照亮一行字。","choices":[{"label":"拿起听筒，对着第三行听旧录音","unless":["call"],"to":"slip"},{"label":"把夜校退回的信封翻过来","unless":["cover"],"to":"stamps"},{"label":"翻到九月十七日的领戳记录","unless":["register"],"to":"rounds"},{"label":"把三张投递联排在第三行旁边","need":["call","cover","register"],"to":"match"}]},"slip":{"speaker":"旁白","text":"抄件上，头两格是「修伞」「卖鱼」，第三格还认得出「邮递员」。听筒里传来东下四号的旧录音，一个女人在问身边的人。","choices":[{"label":"听她问完","to":"voice"}]},"voice":{"speaker":"旧带·女声","text":"轮到第三个了吧？写我。西梯夜校那封信投错了，补投那趟是我跑的。","choices":[{"label":"在「邮递员」旁记下「补投」","give":["call"],"to":"desk"}]},"stamps":{"speaker":"旁白","text":"封背贴了两张投递签。桥戳只露出半座桥，另一半藏在盖着苇戳的纸底下。","choices":[{"label":"抚平签纸，看看贴签的规矩","to":"rule"}]},"rule":{"speaker":"旁白","text":"签纸边上有行小字，「补投时，新签贴在原签上」。我顺着桥戳摸过去，指甲在半座桥上碰到了一道坎。","choices":[{"label":"把信封连同两张签一起收好","give":["cover"],"to":"desk"}]},"rounds":{"speaker":"旁白","text":"九月十七日，渡口共跑三趟。簿上留了桥、苇、灯三个戳样，每个只许用一趟。","choices":[{"label":"沿着戳样往下看趟次","to":"register"}]},"register":{"speaker":"旁白","text":"头趟领桥戳，末趟领灯戳。苇戳底下的趟号给订书钉锈住了，三张投递联倒还按顺序钉着。","choices":[{"label":"记下头趟和末趟用的戳","give":["register"],"to":"desk"}]},"match":{"speaker":"林照","text":"我要找的是去夜校补投那封信的人。哪张投递联上有她的签名？","puzzle":{"type":"pick","options":["末趟的投递联","头趟的投递联","第二趟的投递联"],"answer":[2],"hint":"先看哪张签贴在上面，再从领戳簿里划去已经排好趟次的两枚戳。","wrong":"头趟的戳压在底下，末趟的戳连信封都没碰过。再对一次上面那张签。","to":"signed"}},"signed":{"speaker":"旁白","text":"第二趟，补投西梯夜校。苇戳旁边签了一个「白」，一个「杏」。「杏」底下的口写得很大，绕开了纸上的一个小洞。","choices":[{"label":"垫上半张白纸，补写第三行「白杏」","to":"father"}]},"father":{"speaker":"旧带·白杏","text":"那封信是我爹写的。见着他，帮我说一声，「西」字写对了，是我们投错了。他在家等我这句话呢。","choices":[{"label":"再看一眼那个快擦穿的字","to":"trace"}]},"trace":{"speaker":"旁白","text":"把信封迎着灯，写好的「西」字下面，还有一排没擦净的小「西」。一个比一个端正。","choices":[{"label":"轻声念给自己听","to":"read"},{"label":"把信封垫在投递联底下","to":"align"}]},"read":{"speaker":"林照","text":"西梯夜校收。写对了。","choices":[{"label":"放下听筒","to":"echo"}]},"align":{"speaker":"旁白","text":"隔着「杏」字当中的洞，正好能看见一个小小的「西」。","choices":[{"label":"放下听筒","to":"echo"}]},"echo":{"speaker":"旁白","text":"听筒已经挂稳了，里面还在重复那句「写我」。往后就只剩一个「我」，隔一会儿响一次。","choices":[{"label":"把灯头往下移一行","to":"fourth"}]},"fourth":{"speaker":"旁白","text":"第四行给水抹净了，墨都积在格子的四条边上。翻过抄件，纸背有一枚长方印，「夜校名册存西梯」。","choices":[{"label":"带上投递联，沿检修廊往西走","to":"close"}]},"close":{"speaker":"旁白","text":"走到检修廊尽头，西梯从墙后折了上去。第一个平台上，夜校名册柜的门虚掩着。","choices":[{"label":"踏上西梯平台，拉开柜门","to":"END"}]}}}},{"meta":{"id":"10","title":"把我算上","time":"00:28","place":"西梯平台"},"draft":false,"story":{"id":"10","version":1,"objective":"对照夜校名册和东下录音，按姐姐报人的先后补齐四行。","entries":{"register":{"kind":"item","name":"夜校报字练习抄页","text":"西梯柜里，九月十七日的练习贴在名册上。学员依次签了白杏（木底下加个口）、周木（单一个木）、罗棠（木在最底下）。另栏是代课人林汀（双木林）。"},"dictation":{"kind":"clue","name":"东下报字残音","text":"西梯话机重放东栈桥下层的来话。林汀先报三个学生。头一个「木在最底下」，第二个听不清，第三个「木底下还得添个口」。"},"witness":{"kind":"item","name":"四人签名摹本","text":"林照在西梯平台覆纸描下夜校名册上三名学员和代课人的亲笔签名，标明原页日期和栏位，留给对岸核对姓名。"},"proof":{"kind":"clue","name":"四人点名页","text":"林照对照夜校名册和西梯话机里的旧录音，按东栈桥下层的呼叫顺序记下罗棠、周木、白杏、林汀。报完三个学生，林汀最后报了自己。"}},"nodes":{"open":{"speaker":"旁白","text":"西梯平台的名册柜敞着。夜校出席栏合计三人，柜边的听筒里，姐姐也只数到三。","choices":[{"label":"把邮袋里那半张名单摊在柜沿上","to":"compare"}]},"compare":{"speaker":"林照","text":"这里明明还有第四行。漏了谁？","choices":[{"label":"名册上这三个人，算了老师没有？","unless":["register"],"to":"column"},{"label":"姐，头三个你是怎么报的？","unless":["dictation"],"to":"receiver"},{"label":"抽一张空白点名页，对照两边的报字法","need":["register","dictation"],"to":"order"}]},"column":{"speaker":"旁白","text":"出席栏的小字写着「只计学员」。三个签名旁贴着一道作业题，题目是「隔着电话，怎么让人写对你的名字？」","choices":[{"label":"看三个学员怎么答的","to":"practice"}]},"practice":{"speaker":"旁白","text":"白杏写「木底下加个口」。周木写「单一个木，四笔就够」。罗棠圈出「棠」里的木，旁边写着「木在最底下」。","choices":[{"label":"抬起压着页脚的铁夹","to":"teacher"}]},"teacher":{"speaker":"旁白","text":"铁夹底下，代课人一栏签着「林汀」。她也做了这道题，写的是「双木林，三点水一个丁」。第二个木挤出了格子。","choices":[{"label":"抄下四个人的报字法，标明各自的栏位","give":["register"],"to":"compare"}]},"receiver":{"speaker":"听筒","text":"三。〔咔哒〕三。〔咔哒〕三。","choices":[{"label":"按住叉簧，等它停稳再松手","to":"begin"}]},"begin":{"speaker":"旧带·林汀","text":"东栈桥，下层。等我数完。先记我们班的三个学生。","choices":[{"label":"听她报头一个","to":"first"}]},"first":{"speaker":"旧带·林汀","text":"头一个，〔一阵沙响〕……您写反了，木在最底下。对，这就对了。","choices":[{"label":"接着听第二个","to":"second"}]},"second":{"speaker":"旁白","text":"「第二个」刚出口，铁皮顶上的雨声就盖住了人声。雨点渐稀，姐姐的声音又清楚了。","choices":[{"label":"听她怎么报第三个人的名字","to":"third"}]},"third":{"speaker":"旧带·林汀","text":"第三个，〔沙响〕……哎，您别搁笔。木底下还得添个口。","choices":[{"label":"把听筒挂回去","to":"coil"}]},"coil":{"speaker":"旁白","text":"听筒已经挂稳了。又一声「三」，从绕在我腕上的那两圈软线里传出来。","choices":[{"label":"解开软线，记下两处说到「木」的原话","give":["dictation"],"to":"compare"}]},"order":{"speaker":"林照","text":"四行都留好。按她在电话里报的顺序，第一行到第四行，该怎么填？","puzzle":{"type":"order","options":["白杏","林汀","周木","罗棠"],"answer":[3,2,0,1],"hint":"对照报字练习，看看「木在最底下」和「木底下还得添个口」分别说的是谁。学员栏里还剩谁？","wrong":"姐姐先报三名学员。头一位名字里的「木」在最下边，第三位的「木」下面还有个「口」。照名册抄，头一位就对不上。","to":"after"}},"after":{"speaker":"旁白","text":"我写完前三个名字。听筒还挂在架上，这次，「三」后面跟过来一句很轻的话。","choices":[{"label":"摘下听筒，听完那句话","to":"add"}]},"add":{"speaker":"旧带·白杏","text":"老师，还得再添一个。","choices":[{"label":"听姐姐怎么说","to":"mouth"}]},"mouth":{"speaker":"旧带·林汀","text":"添了呀。木底下添个口，白杏。","choices":[{"label":"听白杏把话讲完","to":"person"}]},"person":{"speaker":"旧带·白杏","text":"我说添个人。老师，您呢？","choices":[{"label":"把笔尖挪到第四行的头一格","to":"fourth"}]},"fourth":{"speaker":"旧带·林汀","text":"东栈桥，下层。第四个，林汀。","choices":[{"label":"等她报完字","to":"include"}]},"include":{"speaker":"旧带·林汀","text":"双木林，三点水一个丁。把我算上。","choices":[{"label":"一笔一画写完第四行","to":"surname"}]},"surname":{"speaker":"林照","text":"姐，咱俩那个林，我会写。","choices":[{"label":"在第四行下面划一道横线，挂好听筒","to":"paper"}]},"paper":{"speaker":"旁白","text":"我抽出柜门内侧夹的薄纸，覆在名册上，四个人的签名都看得清。碰锁旁贴着一张纸条，「清点后合柜，落锁不再开启」。","choices":[{"label":"把自己填的点名页和原签名并排放好","to":"decision"}]},"decision":{"speaker":"林照","text":"点名页上全是我的字。把他们的签名也描下来，对岸就能照着核名。现在关柜，就少这一份旁证了。","choices":[{"label":"描下四人签名，注明出处，收好摹本","give":["witness"],"to":"keep"},{"label":"放弃摹本，只收起点名页，关柜","to":"leave"}]},"keep":{"speaker":"旁白","text":"描到姐姐的姓，我把薄纸往右铺平了一点。第二个木，我也照样描出了格。","choices":[{"label":"收起点名页，合上柜门","to":"close"}]},"leave":{"speaker":"旁白","text":"锁舌嗒地扣住了。我侧了侧身，让玻璃上自己的影子从姐姐的签名上挪开。","choices":[{"label":"拧亮手电，照向上楼的台阶","to":"close"}]},"close":{"speaker":"旁白","text":"我沿西梯上了二楼，停在一扇门前。手电光照亮了写着「值班宿舍」的搪瓷牌。","choices":[{"label":"进宿舍，找那晚的值班记录","to":"END"}]}}}},{"meta":{"id":"11","title":"劳驾复诵","time":"00:46","place":"值班宿舍"},"draft":false,"story":{"id":"11","version":1,"objective":"核实沈兰离台取图的时刻，查清总机白键能否开门。","entries":{"fold":{"kind":"clue","name":"沈兰手记里的折页","text":"值班手记的答栏写着，圆印记来话接通，方印记本人离台。谁离台取图，谁在方印旁签名。妈的记法是看嘴形，看鞋跟。"},"ledger":{"kind":"item","name":"领图簿内页","text":"宿舍下铺的《领图簿》，一九九一年九月十七日。东下四号，领东栈桥分层图。圆印二十一时四十九分，方印二十一时五十分，方印旁签着沈兰。"},"wire":{"kind":"clue","name":"门边那根线","text":"枕套里的总机验线卡载明，东栈桥门边接到总机的只有门铃线，和白键分开。上、下层门闩均须就地手扳，没有电锁。"},"proof":{"kind":"item","name":"离台取图单","text":"按沈兰手记核对领图单，方印旁是她的签名。九月十七日二十一时五十分，沈兰本人离台去取东栈桥分层图。验线卡也证实，总机白键开不了栈桥的门。"}},"nodes":{"open":{"speaker":"旁白","text":"我走进宿舍，掩上门。妈病故两年了，靠窗的下铺还挂着她的床牌，沈兰。牌子背后，一只木衣夹咬着张便条。","choices":[{"label":"坐到床沿，捏开衣夹","to":"note"}]},"note":{"speaker":"沈兰·床头便条","text":"小照，醒了穿姐姐的胶鞋。鞋尖塞上报纸，跑两步试试。劳驾，请复诵。","choices":[{"label":"那我姐穿什么？翻开折角。","to":"pair"},{"label":"跑到哪儿算两步？看看纸背。","to":"steps"}]},"pair":{"speaker":"旁白","text":"折角里挤着一行小字。「汀穿我的。我坐一宿，脚又不沾地。」最后那个「地」字，一半写在了床牌上。","choices":[{"label":"把半个字对齐，夹回去","to":"bed"}]},"steps":{"speaker":"旁白","text":"纸背上画了两只鞋印，一只在床边，一只在门口。门口那只冲着床，鞋跟旁添了两个小字，叫我「回来」。","choices":[{"label":"把鞋印朝里，夹回去","to":"bed"}]},"bed":{"speaker":"旁白","text":"枕头歪在墙边。床单上从左到右，是值班手记、一本《领图簿》和一张从枕套破缝里滑出来的总机验线卡。","choices":[{"label":"读手记里对折的那页","unless":["fold"],"to":"question"},{"label":"翻到领图簿的九月十七日","unless":["ledger"],"to":"leaves"},{"label":"在验线卡上找总机的白键","unless":["wire"],"to":"key"},{"label":"把领图单和验线卡摆在手记两边","need":["fold","ledger","wire"],"to":"recite"}]},"question":{"speaker":"沈兰·值班手记","text":"劳驾，请复诵。领图单上两道印，哪道记话来，哪道记人走？","choices":[{"label":"沿折痕展开右边的答栏","to":"rule"}]},"rule":{"speaker":"沈兰·值班手记","text":"嘴是圆的，鞋跟是方的。圆印记来话接通，方印记本人离台。谁离台去取图，谁在方印旁边签名。","choices":[{"label":"记下两道印的用法","give":["fold"],"to":"heel"}]},"heel":{"speaker":"林照","text":"我见过妈教新人背这句。说到一半，她就把脚往后抬，露出鞋底给人家看。","choices":[{"label":"把答栏摊开在床单上","to":"bed"}]},"leaves":{"speaker":"旁白","text":"九月十七日的取图单粘了两层。隔着薄纸看，两个时刻挤在一起，蓝墨水把末尾的字糊成了一团。","choices":[{"label":"捻开粘页，分别读两道印","to":"stamps"}]},"stamps":{"speaker":"领图簿","text":"一九九一年九月十七日，东下四号，领东栈桥分层图。圆印二十一时四十九分，方印二十一时五十分。方印旁签名，沈兰。","choices":[{"label":"用床牌压住这一页","give":["ledger"],"to":"bed"}]},"key":{"speaker":"林照","text":"我一直以为，总机上那枚白键能给我姐开门。图上还真有根线，一头在台子里，一头在东栈桥门边。","choices":[{"label":"门边接的是什么？从桥往回描。","to":"bell"},{"label":"白键接上它了吗？从台子往外描。","to":"gap"}]},"bell":{"speaker":"旁白","text":"门边画着个小圆钮。我拿指甲顺着线走，走到总机背后，指甲尖底下露出一只小铃铛。","choices":[{"label":"对照卡背的验线结果","to":"test"}]},"gap":{"speaker":"旁白","text":"两条墨线在白键底下碰了头。把卡片展平，才看出一条画了个小拱，从另一条上头跨了过去。","choices":[{"label":"翻到卡背，查这两条线通不通","to":"test"}]},"test":{"speaker":"总机验线卡","text":"东栈桥门边仅接门铃线，通台铃，与白键分开。上、下层门闩均须就地手扳，未装电锁。","choices":[{"label":"把门闩那行抄下来","give":["wire"],"to":"bed"}]},"recite":{"speaker":"林照","text":"妈，这回我不拿一句「知道了」糊弄你。你几点离台去取图？白键能给姐开门吗？","puzzle":{"type":"pick","options":["二十一点五十分离台，白键开不了门。","二十一点五十分离台，白键能开门。","二十一点四十九分离台，白键能开门。","二十一点四十九分离台，白键开不了门。"],"answer":[0],"hint":"看手记里鞋跟的形状，再找沈兰签名旁那道印。验线卡上，门边那根线牵动的是铃还是闩？","wrong":"圆印只记接通，得读签名旁的方印。再摸一遍图上的线，通到门边的只有铃线，两层门闩都得用手扳。","to":"slip"}},"slip":{"speaker":"旁白","text":"我沿着齿孔取下那张单子。纸断在最后一个孔上，嘶啦一声。床头电话里也有人在撕纸。","choices":[{"label":"把取图单收好，凑近床头","to":"voice"}]},"voice":{"speaker":"听筒","text":"劳驾，请复诵。","choices":[{"label":"看看听筒搁在哪儿","to":"repeat"}]},"repeat":{"speaker":"旁白","text":"听筒稳稳地压着叉簧。嘶啦，又一张。「劳驾，请复诵。」","choices":[{"label":"把床牌翻到有便条的那一面","to":"shoes"}]},"shoes":{"speaker":"林照","text":"醒了穿姐姐的胶鞋。鞋尖塞上报纸，跑两步试试。妈，我还背得出。","choices":[{"label":"从床边往门口走两步","to":"second"}]},"second":{"speaker":"旁白","text":"我的鞋跟在地板上磕了一声。第二只脚还没落地，第二声已经从门板上传了过来。","choices":[{"label":"抬眼看门上那块小玻璃","to":"close"}]},"close":{"speaker":"旁白","text":"玻璃外露出邱茂的半张脸。他还举着手，屈起指节，又在宿舍门上敲了一下。","choices":[{"label":"走到门后，隔着门听","to":"END"}]}}}},{"meta":{"id":"12","title":"新问题","time":"01:04","place":"宿舍走廊"},"draft":false,"story":{"id":"12","version":1,"objective":"出一道今夜才有的问题，认出哪一头的邱茂能跟我说话。","entries":{"roll":{"kind":"clue","name":"人名前的轻响","text":"递出纸签前，宿舍听筒里就报过「第三个，白杏。第四个，林汀」。「第三个」后面嗒一声，「第四个」后面嗒、嗒两声，都夹在数和人名之间。"},"tag":{"kind":"item","name":"画了伞和鞋的清点签","text":"今夜我在空签两头各画了一样东西，伞和鞋之间扎了四个眼，排成一行。从鞋往伞数，第二个眼剪通了纸边，另外三个眼都完好。"},"reply":{"kind":"clue","name":"隔门问的两遍","text":"我问同一个剪开的眼，先从伞数，再从鞋数。门外答「第三个、第二个」。听筒答「第三个、第四个」，两个「个」字后面先后跟着一下、两下轻响。"},"proof":{"kind":"clue","name":"催答片段","text":"门外的邱茂认出了我刚剪的口子。听筒把点名的两截话拼作回答，随后有人催按白键，说「替她应一声，按白的」。一个孩子反问「白的？」两人都没报姓名。"}},"nodes":{"open":{"speaker":"旁白","text":"门外又敲了一下。我把床头的听筒牵到门边，花线绷得笔直。邱茂的声音一份从门板外透过来，一份从听筒里透过来。","choices":[{"label":"一耳贴着门，一耳贴着听筒","to":"both"}]},"both":{"speaker":"门外与听筒","text":"交接班得见人。开一下门。","choices":[{"label":"按规矩，先报姓名。","to":"name"},{"label":"你来跟谁交班？","to":"duty"}]},"name":{"speaker":"门外与听筒","text":"调度，邱茂。","choices":[{"label":"这名字，旧簿子上也有。","to":"new"}]},"duty":{"speaker":"门外与听筒","text":"谁守着机子，就跟谁交。椅子上总得有个人。","choices":[{"label":"椅子上换了人，这话也能照说。","to":"new"}]},"new":{"speaker":"林照","text":"等一下。我问件事，连昨天的我也不知道答案。","choices":[{"label":"背抵着门，蹲下来","to":"desk"}]},"desk":{"speaker":"旁白","text":"清点夹摊在我膝上。听筒的花线从肩头斜着勒进领口。","choices":[{"label":"听清里面正在报什么","unless":["roll"],"to":"names"},{"label":"抽一张今夜的空签，拿出别针","unless":["tag"],"to":"pin"},{"label":"把画过的签从门底下递出去","need":["roll","tag"],"to":"pass"}]},"names":{"speaker":"听筒","text":"东下四号。第三个，白杏。第四个，林汀。","choices":[{"label":"照原样抄，给两个人名各留一点空","to":"taps"}]},"taps":{"speaker":"旁白","text":"空里还有东西，像铅笔头碰了碰话筒。紧跟着「第三个」，嗒。紧跟着「第四个」，嗒，嗒。","choices":[{"label":"在白杏前面点一下，林汀前面点两下","give":["roll"],"to":"desk"}]},"pin":{"speaker":"旁白","text":"签上印着二〇〇九年。我翻到背面，一头画把伞，一头画只鞋。伞和鞋之间，别针扎出一排四个小圆眼。","choices":[{"label":"从鞋尖往伞数，选第二个眼","to":"snip"}]},"snip":{"speaker":"旁白","text":"剪刀从纸边一口咬进第二个眼。我一弯纸，三个眼还是圆的，剩下那个张开了嘴。","choices":[{"label":"压平这张签，记住剪口的位置","give":["tag"],"to":"desk"}]},"pass":{"speaker":"旁白","text":"走廊的灯光给一双鞋截断了。纸签滑出去一半，另一半被人小心地抽走。","choices":[{"label":"邱师傅，从伞往鞋数，剪开的是第几个眼？","to":"first"}]},"first":{"speaker":"门外与听筒","text":"第三个。","choices":[{"label":"先不告诉他对错","to":"single"}]},"single":{"speaker":"旁白","text":"听筒里，那个「个」字刚收住，嗒。","choices":[{"label":"还是这个眼。掉个头，从鞋往伞数呢？","to":"outside"}]},"outside":{"speaker":"门外","text":"第二个。","choices":[{"label":"把脸从门板上挪开，只听另一头","to":"inside"}]},"inside":{"speaker":"听筒","text":"第四个。","choices":[{"label":"听这个数后面还跟着什么","to":"double"}]},"double":{"speaker":"旁白","text":"嗒，嗒。我跟着点了两下笔，笔尖正落进「林汀」前面那两个小坑里。","choices":[{"label":"把两边的回答并排记下","give":["reply"],"to":"check"}]},"check":{"speaker":"林照","text":"从伞数，都说第三。从鞋数，门外说第二，听筒说第四。哪边真看见了我刚剪的口子？","puzzle":{"type":"pick","options":["听筒。第三、第四，正合先前报过的次序。","两边都没看见。我剪的是第二个，两边先说的都是第三。","门外。两遍指的都是同一个眼，听筒却连点名时的杂音都照搬了。","两边都看见了。头一遍都答对了，后面报的是另一个眼。"],"answer":[2],"hint":"在鞋和伞之间排四个点，圈住从鞋数的第二个。换头数，圈别动。再看看两处轻响原先落在谁的名字前面。","wrong":"两遍问的都是同一个剪口。要是从鞋数到第四个，手指就碰到最靠伞的眼了。那一个还是圆的。","to":"splice"}},"splice":{"speaker":"旁白","text":"我用两根手指盖住纸上的白杏和林汀。剩下的两截话拼起来，一字不差，连那三个小点都在原处。","choices":[{"label":"拉开门闩，探身到走廊上","to":"pull"}]},"pull":{"speaker":"旁白","text":"邱茂把清点签递还给我。我捏住了鞋，他还死死捏着伞。等我往回一拽，他才松手。","choices":[{"label":"怕我没接住？","to":"rule"}]},"rule":{"speaker":"邱茂","text":"交东西得等对面拽你一下。掉在门槛上，两边都当是对方收着了。","choices":[{"label":"这也写在规程里？","to":"extra"},{"label":"我要是一直不拽呢？","to":"wait"}]},"extra":{"speaker":"邱茂","text":"没写。我给自己添的。","choices":[{"label":"把听筒举到两人中间，听谁在催","to":"urge"}]},"wait":{"speaker":"邱茂","text":"那就这么拿着呗。一张纸，又不沉。","choices":[{"label":"把听筒举到两人中间，听谁在催","to":"urge"}]},"urge":{"speaker":"听筒","text":"替她应一声，按白的。","choices":[{"label":"跟邱茂一起听下去","to":"child"}]},"child":{"speaker":"童声","text":"白的？","choices":[{"label":"邱师傅，谁在催着按白键？","to":"adult"},{"label":"邱师傅，听得出是哪家的孩子吗？","to":"kid"}]},"adult":{"speaker":"邱茂","text":"填人名得有凭据。林照，我眼看要退了，你那支笔能不能先搁一搁？","choices":[{"label":"合上笔帽，挂回听筒，跟他走进走廊","to":"hall"}]},"kid":{"speaker":"邱茂","text":"认人总得核一核吧？隔块门板，你还问了我两遍。隔了十八年，你让我听俩字就认人？","choices":[{"label":"把姓名栏留空，挂回听筒，跟他走进走廊","to":"hall"}]},"hall":{"speaker":"旁白","text":"邱茂一路把钥匙攥在手心里。走到走廊尽头，他才张开手，挑出一把，插进账房的锁眼。","choices":[{"label":"那我该查什么？","to":"close"}]},"close":{"speaker":"邱茂","text":"交接要落印。你要查那一夜，进账房查印。","choices":[{"label":"推开账房的门","to":"END"}]}}}},{"meta":{"id":"13","title":"十岁签的字","time":"01:25","place":"账房"},"draft":false,"story":{"id":"13","version":1,"objective":"认出东下台签的笔迹，查清谁应了声，按键又报了什么。","entries":{"slip":{"kind":"item","name":"缺了鞋尖的东下台签","text":"账房印泥盒下的台签，签头是东下支线，一九九一年九月十七日二十一时五十分。守台人签着「林照，十岁」。她把「照」下四点画成两双鞋。正面右孔冲掉了姐姐那只大鞋的鞋尖。"},"pickup":{"kind":"clue","name":"查账听筒里的两句话","text":"东下二十一时五十分的本地拾音，只收总机桌前的人声和机声，不收分机来话。同一个孩子说「到了」，紧接着一声冲孔响，又说「我一按，它就把我画的鞋尖咬掉了。姐，咬的是你那只。」"},"guide":{"kind":"clue","name":"账桌验孔牌","text":"按台签正面看，左孔记分机接通，右孔由白键冲出，报签头所列整条支线全员平安。只报一人到岸，另填姓名栏，不冲孔。"},"proof":{"kind":"clue","name":"本地代答记录","text":"一九九一年九月十七日二十一时五十分，十岁的林照在总机替姐姐答了「到了」，按下白键。拾音里说的鞋尖正缺在她签名下的右孔。白键把东下整条支线报成了全员平安。"}},"nodes":{"open":{"speaker":"旁白","text":"邱茂挪开账房的印泥盒。底下压着一幅铅笔画，门把手画得很高。门前添了张小板凳，凳脚还没画齐。","choices":[{"label":"你叫我来查印，印在哪儿？","to":"imprint"},{"label":"这张画也要入账？","to":"scissors"}]},"imprint":{"speaker":"邱茂","text":"台签得透着光查。人盖印，纸上多一块。机器盖印，纸上少一块。","choices":[{"label":"把纸举到灯前","to":"desk"}]},"scissors":{"speaker":"邱茂","text":"台签要整张留存。那孩子想把门剪下来带回去，我没借她剪子。","choices":[{"label":"把整张台签移到灯下","to":"desk"}]},"desk":{"speaker":"旁白","text":"灯光穿过台签，在账簿上落了一个小圆点。邱茂的食指压着清点表上那行空格。左手边挂着查账听筒，右手边钉着验孔牌。","choices":[{"label":"辨认小板凳旁的签名","unless":["slip"],"to":"signature"},{"label":"摘下查账听筒","unless":["pickup"],"to":"receiver"},{"label":"擦净验孔牌上的印泥","unless":["guide"],"to":"punches"},{"label":"核对二十一时五十分这笔账","need":["slip","pickup","guide"],"to":"shorten"}]},"signature":{"speaker":"旁白","text":"签头印着「东下支线」，时间是一九九一年九月十七日二十一时五十分。守台人一栏写着「林照，十岁」。「照」字底下的四点，画成了两只小布鞋、两只大布鞋。","choices":[{"label":"再看那双大鞋","to":"memory"}]},"memory":{"speaker":"林照","text":"我写一回名字，姐就得抬一回脚，让我照着画。她老催我，照照，快点，姐要站不稳了。","choices":[{"label":"顺着铅笔画的鞋底摸过去","to":"toe"}]},"toe":{"speaker":"旁白","text":"台签正面下沿有两个圆框。右框给冲穿了，孔边截断了两道铅笔线。最后一只大布鞋少了鞋尖。","choices":[{"label":"记下缺口在签名的哪一笔","give":["slip"],"to":"desk"}]},"receiver":{"speaker":"旁白","text":"听筒底座上刻着「本地拾音」。下面一行小字写着「只收总机桌前人声、机声，不收分机来话」。检索窗里停着九月十七日的东下账目。","choices":[{"label":"回听二十一时五十分这一格","to":"arrived"}]},"arrived":{"speaker":"童声","text":"到了。","choices":[{"label":"听下去","to":"clack"}]},"clack":{"speaker":"旁白","text":"咔。冲孔钳合了一下，又松开。刚才那孩子接着说了下去。","choices":[{"label":"把听筒贴紧耳朵","to":"bitten"}]},"bitten":{"speaker":"童声","text":"我一按，它就把我画的鞋尖咬掉了。姐，咬的是你那只。","choices":[{"label":"把冲孔声前后的话记在一起","give":["pickup"],"to":"desk"}]},"punches":{"speaker":"旁白","text":"验孔牌刻着台签正面图。左孔下写着「分机接通」，右孔下写着「白键报清」。一条细线从「清」字一直牵到图上的签头。","choices":[{"label":"沿着细线读到签头","to":"scope"}]},"scope":{"speaker":"旁白","text":"「白键一按，签头所列支线即记为全员平安。」姓名栏旁另有一行刻字。「单人到岸，逐名填入，不冲孔。」","choices":[{"label":"抄下两孔和姓名栏的用法","give":["guide"],"to":"desk"}]},"shorten":{"speaker":"邱茂","text":"清点表就留了一行。写个「小孩碰了键」，也就够了。","choices":[{"label":"你把手挪挪。一行写得下。","to":"check"}]},"check":{"speaker":"林照","text":"这声「到了」从哪头来，谁按的键，这一下又算谁平安？","puzzle":{"type":"pick","options":["林照在总机应声，邱茂按白键报东下全线平安","林照在总机应声，按白键只报林汀一人平安","东下四号那头应声，林照按白键报东下全线平安","林照在总机应声，按键只接通了东下四号","林照在总机应声，按白键报东下全线平安"],"answer":[4],"hint":"先看听筒收哪一头。孩子说「我一按」，咬掉的鞋尖在哪个孔里？验孔牌上那条线连到哪一栏？","wrong":"这笔账有一处对不上。分机的声音进不了本地拾音。画鞋、应声、按键的是同一个孩子。再对照右孔和姓名栏的用法。","to":"own"}},"own":{"speaker":"林照","text":"是我的声音。那年我十岁，替我姐说了声「到了」。我以为我按下去，她就能把门推开了。","choices":[{"label":"重放这笔拾音，听到最后","to":"push"}]},"push":{"speaker":"童声","text":"姐，我按着呢。你再推一下。","choices":[{"label":"放回听筒","to":"door"}]},"door":{"speaker":"旁白","text":"账房的门往里开了一指宽，正抵住我的鞋尖。邱茂的两只手都搁在桌上。","choices":[{"label":"我按了多久？","to":"held"},{"label":"我按完，你跟我说了什么？","to":"praise"}]},"held":{"speaker":"邱茂","text":"白键碰一下就算数。你把两只手摞在上头，怎么劝都不肯松。你说，一松，门就关了。","choices":[{"label":"把脚从门缝里收回来","to":"ledger"}]},"praise":{"speaker":"邱茂","text":"按规矩，得请你复诵一遍。","choices":[{"label":"我问你当时说的原话。","to":"good"}]},"good":{"speaker":"邱茂","text":"真乖。","choices":[{"label":"把脚从门缝里收回来","to":"ledger"}]},"ledger":{"speaker":"旁白","text":"门慢慢开到底，外面只有空走廊。我把台签移开，底下那行账露了出来。救艇去向栏里填了个「收」字，旁注「见调度桌船令」。","choices":[{"label":"把自己的名字写进清点表","to":"close"}]},"close":{"speaker":"林照","text":"我按的白键，这一笔写上了。下一笔，谁把救艇收回去的？","choices":[{"label":"沿账房的长柜走到调度桌前","to":"END"}]}}}},{"meta":{"id":"14","title":"收艇","time":"01:47","place":"调度桌"},"draft":false,"story":{"id":"14","version":1,"objective":"查明邱茂签的是发令还是复诵，再核对封线先后。","entries":{"sample":{"kind":"item","name":"船令通话样张","text":"调度桌船令簿扉页夹着的样张。通话先叫对方，再报自己。岸台发令，救艇把两个呼号的次序颠倒，再逐字复诵原令。两种通话都由岸上调度签字。"},"calls":{"kind":"clue","name":"九月呼号签","text":"邱茂报的两个呼号与调度桌玻璃下的铅印签相符。一九九一年九月，岸台叫「白露」，东下救艇叫「小满」。"},"lines":{"kind":"clue","name":"第十七号的两栏字","text":"调度桌毡下的船令复写联。通话原文「小满，白露。东下停搜，收艇回埠。」调度签字为邱茂，21:51。东下封线栏为沈兰，21:52。"},"proof":{"kind":"item","name":"停搜复写联","text":"邱茂藏在桌毡下的第十七号船令复写联。「小满，白露」是岸台叫艇。邱茂承认只看过上层就催林照代答、按白键。21:51，邱茂签发停搜令，调回救艇。21:52，沈兰依单封线。"}},"nodes":{"open":{"speaker":"旁白","text":"账房里侧的调度桌前，邱茂盯着一张复写纸。灯光从纸上透出半个「邱」字。我把灯往左挪了半寸，他的拇指也跟着挪了半寸。","choices":[{"label":"我一按白键，艇就回来了？","to":"key"},{"label":"底下还有我的名字？","to":"name"}]},"key":{"speaker":"邱茂","text":"艇得听岸上的令。你就是把键按穿了，船上也听不见一声响。","choices":[{"label":"岸上谁签的字？","to":"account"}]},"name":{"speaker":"邱茂","text":"通话栏边上只准当班调度签字。小照，你把手摊开，别老掐着掌心。","choices":[{"label":"那我看您的名字。","to":"account"}]},"account":{"speaker":"邱茂","text":"我签过一句「东下停搜，收艇回埠」。那句是艇上复诵回来的，我照着记的。那会儿你妈都封完线了。","choices":[{"label":"您说的这两件事，我得分开对。","to":"desk"}]},"desk":{"speaker":"旁白","text":"桌面玻璃下压着一张空白船令。「通话原文」占了大半张纸，「调度签字」和「总机封线」各占一个小方格。","choices":[{"label":"翻船令簿，找通话的写法","unless":["sample"],"to":"rule"},{"label":"那晚，岸上和艇上各叫什么？","unless":["calls"],"to":"seasons"},{"label":"请他松手，沿着复写纸摸过去","unless":["lines"],"to":"felt"},{"label":"把两栏字指给邱茂看","need":["sample","calls","lines"],"to":"test"}]},"rule":{"speaker":"旁白","text":"船令簿扉页夹着一张通话样张。头一行用粗字印着「先叫对方，再报自己」。","choices":[{"label":"对读发令和复诵两行","to":"example"}]},"example":{"speaker":"旁白","text":"岸台发令写着「乙艇，甲台。原地待命。」救艇复诵写着「甲台，乙艇。原地待命。」两行末尾印的都是「调度签字」。","choices":[{"label":"抽出样张，放在空表旁边","give":["sample"],"to":"desk"}]},"seasons":{"speaker":"邱茂","text":"呼号每月一换。那个月东下的艇叫「小满」，岸上这张桌子叫「白露」。你还管我叫过半个月的白露叔。","choices":[{"label":"九月的呼号签还在吗？","to":"uncle"}]},"uncle":{"speaker":"旁白","text":"他把玻璃底下的空表往上推，露出一行铅字「一九九一年九月　岸台　白露　东下救艇　小满」。「白露」旁边，有人拿铅笔歪歪扭扭补了个「叔」。","choices":[{"label":"照着铅字记下两个呼号","give":["calls"],"to":"desk"}]},"felt":{"speaker":"旁白","text":"复写纸有一角掖在桌毡底下。我往外一牵，带出一小块叠得方方正正的薄纸，面上露着「第十七号」。","choices":[{"label":"展开薄纸，读通话栏","to":"carbon"}]},"carbon":{"speaker":"旁白","text":"「小满，白露。东下停搜，收艇回埠。」船令复写联上，紧挨着这句话的方格里写着「邱茂　21:51」。","choices":[{"label":"把最底下一折也摊平","to":"seal"}]},"seal":{"speaker":"旁白","text":"封线栏里写着「东下　沈兰　21:52」。妈写「兰」字，末了一横总要拖出去一点。这回拖到了格子外面。","choices":[{"label":"抄下通话原文和两个方格里的字","give":["lines"],"to":"desk"}]},"test":{"speaker":"邱茂","text":"你沿着我的笔画再走一遍。我记的是艇上的复诵，你妈封线在先。我哪儿说错了？","puzzle":{"type":"pick","options":["您记的是艇上复诵，妈晚一分钟封线。","您签发了停搜令，妈晚一分钟封线。","妈先封线，您过了一分钟才签发停搜令。","妈先封线，您过了一分钟才记下艇上复诵。"],"answer":[1],"hint":"照样张的规矩读两个呼号。谁在叫谁？再看两个方格里各是谁的名字、几点几分。","wrong":"复写联先写「小满」，那是被叫的一方。别把两个方格读反了，21:51紧挨着邱茂的名字，沈兰签的是21:52。","to":"readback"}},"readback":{"speaker":"林照","text":"「小满，白露。」白露叔，头两个字喊的是船。开口的是您。","choices":[{"label":"要是艇上复诵，开头该喊什么？","to":"first"}]},"first":{"speaker":"邱茂","text":"白露。","choices":[{"label":"把手指移到「21:51」上","to":"admit"}]},"admit":{"speaker":"邱茂","text":"九点五十一，我签了停搜令，叫艇回来。隔了一分钟，沈兰才照单封线。","choices":[{"label":"这张纸怎么没跟着装订？","to":"hide"},{"label":"您刚才为什么要把这一分钟倒过来？","to":"minute"}]},"hide":{"speaker":"邱茂","text":"复写联得跟存根缝在一起。我把这张抽了，想着等退休那天再缝回去。针线都在抽屉里。","choices":[{"label":"签字前，您去下层看过吗？","to":"sight"}]},"minute":{"speaker":"邱茂","text":"你妈要是先封了线，我就能说我照单办事。就为这一分钟，我把这张纸藏到快退休了。","choices":[{"label":"签字前，您去下层看过吗？","to":"sight"}]},"sight":{"speaker":"邱茂","text":"按那会儿的规矩，白键一亮，整条支线就算平安了。我只看过上层，闸口空了。隔着桥板，底下我看不见。","choices":[{"label":"那句催我的话，您还记得吗？","to":"urge"}]},"urge":{"speaker":"邱茂","text":"「替她应一声，按白的。」是我催的你。你把手伸出来，我还把墨水瓶给你挪开了。","choices":[{"label":"把两只手都插进口袋","to":"echo"}]},"echo":{"speaker":"听筒","text":"替她应一声，按白的。","choices":[{"label":"把手留在口袋里","to":"reply"}]},"reply":{"speaker":"听筒","text":"到了。","choices":[{"label":"慢慢松开口袋里的手指","to":"finger"}]},"finger":{"speaker":"旁白","text":"隔着一层口袋布，我的食指正死死按在大腿上。松开的时候，才觉出疼来。","choices":[{"label":"收好复写联，问他往哪儿查捞救记录","to":"route"}]},"route":{"speaker":"邱茂","text":"出了账房，沿走廊走到底。带库门外有只铁柜，拉手得往上托。","choices":[{"label":"沿二楼走廊走到带库门外","to":"close"}]},"close":{"speaker":"旁白","text":"带库的门还关着。门边那只铁柜上钉着一块搪瓷牌，写着「捞救」。我蹲下去，手心贴住了拉手的底边。","choices":[{"label":"托起拉手，拉开捞救柜","to":"END"}]}}}},{"meta":{"id":"15","title":"次晨四栏","time":"02:09","place":"捞救柜"},"draft":false,"story":{"id":"15","version":1,"objective":"把四张姓名签放回原栏，核对次晨的捞救登记和当夜的交班簿。","entries":{"slips":{"kind":"item","name":"四张窄纸签","text":"从带库门外的捞救柜里滑出来的姓名签。每张上沿各有一位戳数，罗棠是5，周木是2，白杏是4，林汀是1。"},"frame":{"kind":"clue","name":"四栏共用的时戳","text":"一九九一年九月十八日晨，东栈桥下层捞救登记。栏头写着「本处淹没时刻」。按柜内归签图，四签并排合成一道时戳，左两位记时，右两位记分。"},"gauge":{"kind":"clue","name":"下层水尺记录","text":"柜门内的水尺纸记着一九九一年九月十七日东栈桥下层的水位。图例注明水及顶板即全层淹没。21:52水线还在顶板线下，21:54首次相交。"},"result":{"kind":"clue","name":"压条下的核定栏","text":"次晨捞救登记原页，捞起处为东栈桥下层。按原栏从左至右，周木、林汀、罗棠、白杏，四人逐一核定遇难。白杏栏里另有一道重印。"},"copy":{"kind":"clue","name":"交班簿对外抄页","text":"捞救柜内袋中，九月十七日夜班的交班簿抄页仍写着「东下已清」。页脚明定「已清」指该处人员已全部撤离。"},"witness":{"kind":"item","name":"捞救复联","text":"从捞救柜中带出的次晨登记复联。东栈桥下层，周木、林汀、罗棠、白杏，均核定遇难。对岸可据此逐名核对。"},"proof":{"kind":"clue","name":"次晨捞救摘记","text":"一九九一年九月十七日21:54，东栈桥下层淹没。次晨捞救登记核实罗棠、周木、白杏、林汀四人均在下层遇难。交班簿却记作「东下已清」。"}},"nodes":{"open":{"speaker":"旁白","text":"带库门外，捞救柜的玻璃底下压着一张四格登记表。柜门才开了一条缝，四张窄纸签就一张接一张地递进我手里。","choices":[{"label":"邱师傅，这张表该谁来认？","to":"family"},{"label":"邱师傅，你还记得我姐在哪一格吗？","to":"memory"}]},"family":{"speaker":"邱茂","text":"照规矩，家属隔着玻璃指，值班的在里头排姓名签。你把签搁下，我绕过去。你别两头都站。","choices":[{"label":"你托住玻璃。我自己排。","to":"desk"}]},"memory":{"speaker":"邱茂","text":"归签得照原戳。隔了十八年，你叫我凭记性指，我怕一指，指到别人家里去。","choices":[{"label":"那你帮我托着玻璃。","to":"desk"}]},"desk":{"speaker":"旁白","text":"邱茂托着玻璃，四根手指在四个空栏上各投下一道影子。水尺纸夹在柜门内侧。","choices":[{"label":"把四张窄签翻到有字的那面","unless":["slips"],"give":["slips"],"to":"digits"},{"label":"照着柜里的归签图看栏头","unless":["frame"],"give":["frame"],"to":"stamp"},{"label":"展开水尺纸，找东栈桥下层","unless":["gauge"],"give":["gauge"],"to":"line"},{"label":"把四张签移到空栏上方","need":["slips","frame","gauge"],"to":"align"}]},"digits":{"speaker":"旁白","text":"罗棠的签上压着个5，周木是2，白杏是4。林汀那张只有一竖，抹去纸边的灰，才看见1顶上的小斜钩。","choices":[{"label":"把戳数朝上，摊开四张签","to":"desk"}]},"stamp":{"speaker":"旁白","text":"登记日期是一九九一年九月十八日晨，「捞起处」填着东栈桥下层。四格共用的栏头写着「本处淹没时刻」，中缝印了上下两个点。","choices":[{"label":"用指尖沿归签图比一遍","to":"rule"}]},"rule":{"speaker":"林照","text":"四张签排紧了，合盖一道戳。左边两张记小时，右边两张记分钟。排好了才掀底下的铜条。","choices":[{"label":"先让铜条压着","to":"desk"}]},"line":{"speaker":"旁白","text":"水尺纸上印着「一九九一年九月十七日，东栈桥下层」。图边有行小字，「水及顶板，记全层淹没」。","choices":[{"label":"顺着水线找它第一次碰到顶板线的地方","to":"time"}]},"time":{"speaker":"林照","text":"21:52，封线的时候，还差一点。邱师傅，小指头抬一下。两条线碰上的地方在这儿，21:54。","choices":[{"label":"把水尺纸压在柜门内侧","to":"desk"}]},"align":{"speaker":"林照","text":"我要拼回东栈桥下层的淹没时刻。从左往右，这四格各放谁的签？","puzzle":{"type":"order","options":["罗棠（5）","周木（2）","白杏（4）","林汀（1）"],"answer":[1,3,0,2],"hint":"看水尺纸上水线头一回碰到顶板线的时刻。把小时的两位排在中缝左边，分钟的两位排在右边。","wrong":"四个戳数这么连起来，跟水线碰到顶板的时刻对不上。柜里按时戳归签，报名字的先后只管点名。","to":"joined"}},"joined":{"speaker":"旁白","text":"四张签合成了21:54。冒号落在林汀和罗棠之间。四张签的下端各有一根细线，正对着铜条底下的四道刻痕。","choices":[{"label":"按住四张签，抬起铜条看核定结果","give":["result"],"to":"verdict"}]},"verdict":{"speaker":"旁白","text":"周木，遇难。林汀，遇难。再往右，罗棠和白杏的名字底下也都盖着「遇难」两个字。","choices":[{"label":"再看一遍第二格","to":"second"}]},"second":{"speaker":"林照","text":"林汀。是我姐。她报自己的时候，明明排在最后。","choices":[{"label":"把手指往右挪到最后一格","to":"double"}]},"double":{"speaker":"旁白","text":"白杏那一格，两个「遇难」一深一浅，错开了半个字。柜边的听筒里，我十岁那声「到了」连响四遍。隔了一小会儿，又一声。","choices":[{"label":"四个人，怎么有五个章？","to":"count"},{"label":"你听见没有？已经第五声了。","to":"echo"}]},"count":{"speaker":"邱茂","text":"头一下没盖实，照例就近补印。你看白杏名字下面，两个章只占一格。数人得看名字。","choices":[{"label":"那就看看你们抄出去几个名字。","to":"pocket"}]},"echo":{"speaker":"邱茂","text":"印浅了能补盖，白杏那格就补过一回。你那声，我当年听了一回就够我签字了。别数了，小照。","choices":[{"label":"把给家里看的那张找出来。","to":"pocket"}]},"pocket":{"speaker":"旁白","text":"邱茂从柜门内袋里抽出一九九一年九月十七日夜班的交班簿抄页。纸上端端正正地印着「对外」两个字。","choices":[{"label":"把抄页放到四个名字旁边","give":["copy"],"to":"ledger"}]},"ledger":{"speaker":"旁白","text":"「东下已清。」一个名字也没有。页脚印着「已清，指该处人员已全部撤离」。","choices":[{"label":"人从东栈桥下层捞起来，怎么就清了？","to":"readback"}]},"readback":{"speaker":"邱茂","text":"对外照簿念。家里人问我，「那就是船开走以后，在岸外出的事了？」我把「东下已清」又念了一遍。","choices":[{"label":"把抄页翻过去","to":"flowers"}]},"flowers":{"speaker":"林照","text":"我们几家一直以为他们是在岸外出的事。那年我站在上层往河心扔花，还嫌自己胳膊短。","choices":[{"label":"把捞起的地点和四个名字抄在一起","to":"carbon"}]},"carbon":{"speaker":"旁白","text":"登记表下还垫着一张捞救复联。捞起处、四个姓名和各自的核定结果，都印在同一张薄纸上。邱茂扶着柜门，等我收手。","choices":[{"label":"核对复联上的四栏","to":"decide"}]},"decide":{"speaker":"林照","text":"带上捞救复联，对岸就能逐个核对「东下已清」漏掉了谁。留在柜里，对岸就少一份旁证。","choices":[{"label":"保留捞救复联，带去给对岸核对","give":["witness"],"to":"kept"},{"label":"放弃带走复联，把它留在柜里","to":"left"}]},"kept":{"speaker":"旁白","text":"我试着把复联折起来。折痕正要穿过一个名字，我又把纸展开，平平夹进清点册。","choices":[{"label":"合上捞救柜","to":"close"}]},"left":{"speaker":"旁白","text":"我把复联垫回登记表底下。玻璃放平以前，我又指了一遍第二格。","choices":[{"label":"合上捞救柜","to":"close"}]},"close":{"speaker":"旁白","text":"柜门扣紧。邱茂让开带库门口，我一手握住门把，另一只手还按在柜门玻璃的第二格上。","choices":[{"label":"推开带库的门","to":"END"}]}}}},{"meta":{"id":"16","title":"背面也有字","time":"02:33","place":"带库"},"draft":false,"story":{"id":"16","version":1,"objective":"核对带盒背标和退件，弄清邱茂说的「她没办」到底漏了哪几步。","entries":{"tape":{"kind":"item","name":"带背标的双轨原带","text":"带库架板下，东下四号双轨原带的盒背有沈兰的字迹。她在二十一时五十二分照停搜单封线，封好才听见带尾还在报名字，听见了才去递重开单。"},"stamps":{"kind":"clue","name":"重开单上的两枚章","text":"带盒缝里的重开单由沈兰署名，调度栏「收到」和「退回」两格有章，「已开」一格空白。退因栏写着「收单后，东下层于二十一时五十四分淹没。未及重开，原单退回。」"},"procedure":{"kind":"clue","name":"单背的更正手续","text":"退件背面，沈兰在领回签字下画了交班簿更正副页。原行保留，副页填写原记、所据和更正内容，由经手人签名。页脚另有一句「劳驾，先把原带听完。」"},"proof":{"kind":"item","name":"退回的重开单","text":"带盒背标和退件表明，沈兰封线后听见带尾仍在报人，递单要求重开东下四号。调度收了单，没等重开，下层就淹了，四人没能获救。沈兰在退回的原单背面留下了交班簿更正手续。"}},"nodes":{"open":{"speaker":"旁白","text":"邱茂替我抵住带库的铁门。我蹲下去捡一截拖在地上的鞋带，顺着往上一摸，架板底下吊着只扁铁盒。","choices":[{"label":"解开鞋带，托住铁盒","to":"paper"}]},"paper":{"speaker":"林照","text":"拿我的算术卷子包的。最后一道题，算式全对，忘了写答。这个「答」字是妈后来替我补的，后头还空着。","choices":[{"label":"把卷子摊开，字朝上放好","to":"tin"}]},"tin":{"speaker":"旁白","text":"盒盖正中贴着「东下四号，双轨原带，沈兰存」的标签。一张对折的纸从盒缝里滑出来，露在外头的两面都是白的。","choices":[{"label":"捡起那张纸","to":"rule"}]},"rule":{"speaker":"邱茂","text":"退件不用点。照规矩，没办成的事不进交班簿。你妈这件，就算她没办。","choices":[{"label":"「她没办」，是她没递，还是你们没办？","to":"subject"},{"label":"纸还没展开，您怎么看出是退件的？","to":"shirt"}]},"subject":{"speaker":"邱茂","text":"照章该说「这事没办成」。说成「她没办」，人家就不往下问了。往下问就得问到我。","choices":[{"label":"把铁盒和纸单放到一处","to":"shelf"}]},"shirt":{"speaker":"邱茂","text":"退件才把章往里折。早年章朝外，往白衬衫口袋里一揣，走不到家，胸口上一个「退」字。","choices":[{"label":"把铁盒和纸单放到一处","to":"shelf"}]},"shelf":{"speaker":"旁白","text":"我抽出一块齐腰高的架板当桌面。左手边，铁盒背标上有母亲的铅笔字。右手边，纸的折缝里透出半圈印泥。","choices":[{"label":"斜过铁盒，读背标上的铅笔字","give":["tape"],"to":"back"},{"label":"揭开折缝，核对章印","give":["stamps"],"to":"front"}]},"back":{"speaker":"沈兰·带盒背标","text":"二十一时五十二分，照停搜单封线。封好才听见带尾还有人在报名字。听见了，我才去递重开单。","choices":[{"label":"摸一摸「照」字底下的四点","to":"dots"}]},"dots":{"speaker":"林照","text":"四个小坑，一笔都没连。妈教我写自己的名字，写到这儿，握着我的手，每点一下就抬一次笔。","choices":[{"label":"揭开折缝，核对章印","unless":["stamps"],"give":["stamps"],"to":"front"},{"label":"拿背标和退件问邱茂","need":["tape","stamps"],"to":"sequence"}]},"front":{"speaker":"旁白","text":"「请重开东下四号」底下签着沈兰。调度栏有三格，「收到」和「退回」各盖一枚章。夹在当中的「已开」那一格，干干净净。","choices":[{"label":"抚平折痕，读退因栏的小字","to":"reason"}]},"reason":{"speaker":"退件批注","text":"收单后，东下层于二十一时五十四分淹没。未及重开，原单退回。","choices":[{"label":"斜过铁盒，读背标上的铅笔字","unless":["tape"],"give":["tape"],"to":"back"},{"label":"拿背标和退件问邱茂","need":["tape","stamps"],"to":"sequence"}]},"sequence":{"speaker":"林照","text":"邱叔，您说「她没办」。我照这两样东西，把那晚的事从头往后说一遍，您听听漏了哪几步。","puzzle":{"type":"order","options":["调度收下沈兰递来的重开单","东栈桥下层淹没","沈兰照停搜单封线","重开未办，原单退回","沈兰听见带尾还在报名字"],"answer":[2,4,0,1,3],"hint":"背标里有两个「才」。先用它们找出递单前发生的事，再看退因栏里「收单后」接着写了什么。","wrong":"封好才听见，听见才递单。退因栏又把淹没写在收单之后，原单正是为这件事才退回的。再排一次。","to":"admit"}},"admit":{"speaker":"邱茂","text":"对。线是她封的，重开也是她来要的。「没办」这两个字，得往我们这边挪。","choices":[{"label":"把退件平放在架板上","to":"knock"}]},"knock":{"speaker":"旁白","text":"架板底下咚、咚两声，像有人连盖了两个章。邱茂松开铁门，快走两步，把手伸到架板底下，掌心朝上等着。","choices":[{"label":"邱叔，您等着接什么？","to":"slot"}]},"slot":{"speaker":"邱茂","text":"手惯了。调度桌上有道扁口，盖完章就从底下把单子递回来。你翻过来看看，领回去的人还得在背面签个字。","choices":[{"label":"翻到退件背面","to":"receipt"}]},"receipt":{"speaker":"旁白","text":"纸背顶上挤着一小行「原单领回，沈兰」。余下大半张纸，母亲用铅笔和尺子画了张交班簿更正副页。","choices":[{"label":"沿着铅笔线读到页脚","give":["procedure"],"to":"note"}]},"note":{"speaker":"沈兰·单背","text":"原行留着，另附副页。依次填原记、所据、更正内容，经手人签名。劳驾，先把原带听完。","choices":[{"label":"把退件垫到算术卷底下","to":"memory"}]},"memory":{"speaker":"林照","text":"小时候我做题，笔一停，妈就拿铅笔尾敲两下桌子。怕扰了我姐背书，连催我都隔着桌板，从底下敲。","choices":[{"label":"把食指停在那个「答」字后头","to":"again"}]},"again":{"speaker":"旁白","text":"隔着一指厚的木头，有什么东西准准地敲在我指肚底下。两下。邱茂这回没伸手。","choices":[{"label":"妈，再等我一会儿。我还没听完。","to":"wait"},{"label":"弯腰看架板底下","to":"under"}]},"wait":{"speaker":"旁白","text":"邱茂张了张嘴。他把那声已经出了半截的「哎」咽了回去。","choices":[{"label":"收好卷子和退件，抱起原带","to":"close"}]},"under":{"speaker":"旁白","text":"架板底下空空的。贴着木纹有一小排铅笔印，我拿指腹去蹭，指尖沾了一点黑。","choices":[{"label":"收好卷子和退件，抱起原带","to":"close"}]},"close":{"speaker":"旁白","text":"我顺着两排带架之间的窄道走到尽头。毛玻璃门上印着「放带间」，三个字都磨花了。","choices":[{"label":"推门找放带机","to":"END"}]}}}},{"meta":{"id":"17","title":"没有呼吸","time":"02:57","place":"放带间"},"draft":false,"story":{"id":"17","version":1,"objective":"辨清哪一遍是姐姐的原声，查明她有没有改过点名顺序。","entries":{"takes":{"kind":"item","name":"放带机旁的对听纸","text":"敲三下问数，没人报数，只听见两遍「等我数完」。头遍没吸气，「完」字倒放。后遍在「等我」后吸气，「完」字正放。拔掉听筒插头再放原带，能听见吸气，尾字正放。"},"join":{"kind":"clue","name":"纸响和两下轻敲","text":"请听筒复诵二〇〇九，它仍说「先记〔纸响〕〔轻敲两下〕我」。原带上是「先记〔纸响〕他们」，隔了半圈才有「〔轻敲两下〕我排最后」。"},"proof":{"kind":"clue","name":"双轨辨听表","text":"放带间核对。林汀原声有换气，尾字正放。回线抹掉吸气，倒放尾字，把两处旧话接成「先记我」。它答不出新问题，不能添作林汀的新证词。"}},"nodes":{"open":{"speaker":"旁白","text":"我把母亲留下的原带装上放带机。两轨挤在一个声道里。十岁的我说「到」，姐姐说「等」，两个人在同一只喇叭里抢一口气。","choices":[{"label":"铺开辨听表，拿起内线听筒","to":"ask"}]},"ask":{"speaker":"林照","text":"姐，表上有四行。你要我先记谁？","choices":[{"label":"把笔尖落在第一行","to":"answer"}]},"answer":{"speaker":"听筒","text":"先记〔一声纸响〕〔轻敲两下〕我。〔尾音像是念反了。〕","choices":[{"label":"写到「林」字的第二笔，停一下","to":"desk"}]},"desk":{"speaker":"旁白","text":"第一格里只有一横一竖。下面一栏印着「本人补述」，旁边有一行小字，限本人亲口补报。","choices":[{"label":"拿笔杆在送话口敲三下，考她数数","unless":["takes"],"to":"count"},{"label":"学母亲当班的口气，请她复诵年份","unless":["join"],"to":"year"},{"label":"对着两份记录填表","need":["takes","join"],"to":"decide"}]},"count":{"speaker":"林照","text":"姐，以前都是你敲讲台，我闭着眼睛数。刚才几下？","choices":[{"label":"把听筒搁到喇叭旁边","to":"twice"}]},"twice":{"speaker":"旁白","text":"「等我数完。」这句话一前一后响了两遍，喇叭和听筒挨得太近，分不出谁先开的口。没人报数。","choices":[{"label":"在纸上分两行，先记头一遍","to":"first"}]},"first":{"speaker":"旁白","text":"头一遍，「等我」和「数完」之间连一点吸气声都没有。「完」字是倒放的，收尾的鼻音走在了最前头。","choices":[{"label":"换一行，记后一遍","to":"second"}]},"second":{"speaker":"旁白","text":"后一遍，「等我」后面，她短短地吸了一口气。「完」字正着念，鼻音拖在末尾。","choices":[{"label":"拔掉听筒插头，只用放带机重放这段","to":"alone"}]},"alone":{"speaker":"旧带·林汀","text":"等我〔短促的吸气声〕数完。〔「完」字正放，鼻音收尾。〕","choices":[{"label":"插回听筒，收好对听纸","give":["takes"],"to":"desk"}]},"year":{"speaker":"林照","text":"这里是芦汀渡口。现在是二〇〇九年。劳驾，请复诵年份。","choices":[{"label":"等她念这四个数","to":"again"}]},"again":{"speaker":"听筒","text":"先记〔一声纸响〕〔轻敲两下〕我。〔「我」字倒放。〕","choices":[{"label":"倒回原带，找到那声纸响","to":"paper"}]},"paper":{"speaker":"旧带·林汀","text":"先记〔一声纸响〕他们。一个人占一行。","choices":[{"label":"往后转，找紧挨着纸响的那两下","to":"gap"}]},"gap":{"speaker":"旁白","text":"纸响后头没有敲声。我捏着带盘边沿，转了足足半圈，才在喇叭里碰到那两下。","choices":[{"label":"从轻敲的地方放起","to":"knock"}]},"knock":{"speaker":"旧带·林汀","text":"〔轻敲两下〕我排最后。给我留一格，别画斜线啊。","choices":[{"label":"记下两处原话，标出中间隔的半圈","give":["join"],"to":"desk"}]},"decide":{"speaker":"林照","text":"两遍「等我数完」，我圈哪一遍作原声？那句「先记我」，该填在哪一栏？","puzzle":{"type":"pick","options":["圈头一遍，把「先记我」填入本人补述","圈后一遍，把「先记我」填入本人补述","圈头一遍，把「先记我」填入回线拼接","圈后一遍，把「先记我」填入回线拼接"],"answer":[3],"hint":"拔掉听筒后，哪一遍的换气和尾字还对得上？再看纸响和轻敲在听筒里挨得多近，在原带上又隔了多远。","wrong":"原带上的「完」字是正着收尾的。「先记」后面还跟着「他们」，得剪掉好些话，纸响才能挨上那两下敲声。","to":"readback"}},"readback":{"speaker":"林照","text":"「先记」是她说的。「我」也是她说的。连起来这三个字，她没说过。","choices":[{"label":"在那一横一竖上划一道，空着本人补述栏","to":"pencil"}]},"pencil":{"speaker":"旁白","text":"我把铅笔别到耳后。听筒里又响起笔杆轻敲的声音。一下，两下。","choices":[{"label":"握住耳后的笔杆，等第三下","to":"last"}]},"last":{"speaker":"听筒","text":"我。〔没有第三下敲声，只有一个倒放的「我」字。〕","choices":[{"label":"扣好听筒，停机收带","to":"close"}]},"close":{"speaker":"旁白","text":"我把辨听表夹进带盒，沿放带机背后那根标着「外送」的线走到门口。门外是天线走廊。","choices":[{"label":"带上原带，去天线走廊试外送","to":"END"}]}}}},{"meta":{"id":"18","title":"对岸红灯","time":"03:22","place":"天线走廊"},"draft":false,"story":{"id":"18","version":1,"objective":"辨明哪只插孔能把更正单送过河，查清随单要附什么。","entries":{"code":{"kind":"clue","name":"收报规程的灯号栏","text":"天线走廊的玻璃板下写着，对岸灯长明只表候收，凭回执记收讫。本机空试，先长后短为外送，先短后长为候船室内播。"},"strip":{"kind":"item","name":"两孔灯号纸","text":"从走廊试线台撕下的空试记录。出纸口标明先印的在下。上排为「窗短、墙长」，下排为「窗长、墙短」。同一列记同一孔。"},"list":{"kind":"clue","name":"东下更正单应附清单","text":"按收报规程末栏对照东下这笔，正式更正须附广播副条、四人签名摹本、捞救复联，缺一不收。候船室内播免附。清单只列应附各件。"},"proof":{"kind":"clue","name":"对岸收报规程","text":"走廊规程与空试纸对得上。窗孔外送，墙孔内播，对岸长明只表候收。正式更正须附广播副条、四人签名摹本、捞救复联，三件齐备才可递交。"}},"nodes":{"open":{"speaker":"旁白","text":"天线走廊尽头，对岸的红灯还亮着。我把原带抱高一点，玻璃上那点红就嵌进了带盘的轴眼。邱茂跟到走廊口，贴着门框站住了。","choices":[{"label":"灯亮着，就算那边收到了？","to":"waiting"},{"label":"你站那么远，怕那边查谁的字？","to":"signature"}]},"waiting":{"speaker":"邱茂","text":"长明叫候收。你把手摊开，等人递信。等到天亮，手心也可能是空的。","choices":[{"label":"把带盒搁在试线台上","to":"desk"}]},"signature":{"speaker":"邱茂","text":"复查得找签字的人。我拿指头蒙过停搜单上的「邱」，光剩个「茂」，一眼还认得出是我的字。","choices":[{"label":"走到窗下，把带盒放在试线台上","to":"desk"}]},"desk":{"speaker":"旁白","text":"一只插孔靠窗，一只靠墙，瓷牌上的字都磨平了。两孔之间嵌着一块玻璃，压着收报规程。玻璃下沿露出一枚扁键。","choices":[{"label":"擦开玻璃上的雾，读收报规程","unless":["code"],"to":"rules"},{"label":"按下刻着「空试」的扁键","unless":["strip"],"to":"test"},{"label":"拿灯号纸对照规程，给两只孔补字","need":["code","strip","list"],"to":"check"}]},"rules":{"speaker":"收报规程","text":"对岸灯长明，只表候收，凭回执记收讫。本机空试，灯号先长后短的一孔外送过河，先短后长的一孔内播至候船室。","choices":[{"label":"记下灯号，往下读「更正」一栏","give":["code"],"to":"attachments"}]},"attachments":{"speaker":"收报规程","text":"正式更正交班簿，须随单附广播存底、当事人签名及捞救登记，缺一不收。候船室内播免附。","choices":[{"label":"逐项对照东下这笔，列出应附的三件","to":"inventory"}]},"inventory":{"speaker":"林照","text":"广播副条、四人签名摹本、捞救复联。「应附」这一栏我能照着写，「实附」得一件一件点。","choices":[{"label":"只抄下应附清单，回到两只插孔前","give":["list"],"to":"desk"}]},"test":{"speaker":"旁白","text":"扁键沉下去，露出一行小字「只试灯号，不传话，不送文」。两只孔顶上的灯各闪了两下，一截窄纸从槽里垂下来。","choices":[{"label":"托起纸头，读两列灯号译字","to":"print"}]},"print":{"speaker":"旁白","text":"槽边刻着「先印的在下」。紧挨槽口的上排印着「窗短、墙长」，贴着我手背的下排是「窗长、墙短」。","choices":[{"label":"沿齿口撕下灯号纸，保留上下两排","give":["strip"],"to":"desk"}]},"check":{"speaker":"林照","text":"哪孔过河，哪孔留在楼里？「三件缺一不可」这句话，该写在哪项手续旁边？","puzzle":{"type":"pick","options":["窗孔外送，墙孔内播。正式更正须备齐三件。","窗孔外送，墙孔内播。内播须备齐三件。","窗孔内播，墙孔外送。内播须备齐三件。","窗孔内播，墙孔外送。正式更正须备齐三件。"],"answer":[0],"hint":"先找最早出槽的那一排。同一孔的两个字竖着读，再查规程末栏，哪件事写了「免附」？","wrong":"上排贴着槽口，是后印的。窗孔先印「长」，墙孔先印「短」。规程里「缺一不收」管的是更正交班簿。","to":"labels"}},"labels":{"speaker":"旁白","text":"我在靠窗的瓷牌上写下「外送」，靠墙的写上「内播」。两只插头还扣在架上。笔尖刚离开瓷面，架边的听筒就响了一下。","choices":[{"label":"把耳朵凑上去","to":"echo"}]},"echo":{"speaker":"听筒","text":"到了。","choices":[{"label":"看看邱茂的手","to":"finger"}]},"finger":{"speaker":"旁白","text":"我认得，是我十岁那年的声音。邱茂不知什么时候挤到了台前，食指正按着收发簿上的「收讫」栏。","choices":[{"label":"邱师傅，哪儿来的回执？","to":"receipt"},{"label":"摘下两只插头，放进他另一只手里","to":"palm"}]},"receipt":{"speaker":"邱茂","text":"照章得见着纸才填。我一听这孩子开口，手就来替她找格子了。","choices":[{"label":"把收发簿往自己这边拉一点","to":"ask"}]},"palm":{"speaker":"邱茂","text":"查线先查插头。两只都在我手里，我刚才还想问你，那边收得清不清。","choices":[{"label":"指一指他压在簿子上的那根手指","to":"ask"}]},"ask":{"speaker":"林照","text":"把手挪一挪。我想看一眼，这格空着是什么样。","choices":[{"label":"等他把手收回去","to":"blank"}]},"blank":{"speaker":"旁白","text":"纸上只剩指甲压出的一弯月牙。那一格比我记得的宽，够端端正正写下四个名字。","choices":[{"label":"合上收发簿，带上原带回总机","to":"close"}]},"close":{"speaker":"旁白","text":"我把带盒夹进臂弯，沿天线走廊走回总机室门前。门虚掩着，搪瓷门牌一下下轻碰着木头。","choices":[{"label":"推开总机室的门","to":"END"}]}}}},{"meta":{"id":"19","title":"空出一秒","time":"03:51","place":"总机室"},"draft":false,"story":{"id":"19","version":1,"objective":"按先后排回五张记事签，分开本机代答和东下点名，听完四个人的声音。","entries":{"strip":{"kind":"item","name":"总机计时纸带","text":"总机滚筒下的纸带记着二十一时四十九分，东下四号接通。一分钟后，本机代答「到了」，按白键报全线平安，留下唯一的方印。再过两分钟，沈兰封线。"},"grid":{"kind":"clue","name":"次晨核时页的格数","text":"旧话单背后夹着次晨的调度核时页，每格一分钟。末格写着「二十一时五十四分，东栈桥下层淹没」。从末格往前退三格，正是邱茂签令调回救艇的那格。"},"proof":{"kind":"clue","name":"分轨原声记录","text":"总机室分听双轨原带。本机是林照代答「到了」，东下是林汀求船，依次报出罗棠、周木、白杏和自己。代答压住了第四个名字，白杏又点了一遍「林汀」，林汀自己应了声「哎」。"}},"nodes":{"open":{"speaker":"旁白","text":"我抱着原带走进总机室。东下四号的旧话单还咬在机口，「通话完毕」那一格没打孔。邱茂停在门槛上。","choices":[{"label":"邱师傅，封了线，怎么还没完？","to":"hole"},{"label":"邱师傅，您站在门口等谁？","to":"shift"}]},"hole":{"speaker":"邱茂","text":"按规程，封线归咱们，这个孔得等那头搁下听筒才打。我那晚就坐在这把椅子上，等它咔哒一声。","choices":[{"label":"坐下来，把耳朵凑近机口","to":"four"}]},"shift":{"speaker":"邱茂","text":"交班得等下一班坐稳了才能走。我刚才还给人家擦了两遍椅子。明早来的，是拆房子的。","choices":[{"label":"拉开那把擦过的椅子","to":"four"}]},"four":{"speaker":"听筒","text":"到了，到了。到了，到了。","choices":[{"label":"看是哪一路在响","to":"desk"}]},"desk":{"speaker":"旁白","text":"原带还在盒里。「本机」的表针一跳就是四下。底座里积了潮水，把清点用的电源和那条没挂断的回线接在了一起。校时槽里叠着五张脱胶的记事签。","choices":[{"label":"我那晚按了几下白键？","unless":["strip"],"to":"hammer"},{"label":"您签字的时候，离水淹下层还有多久？","unless":["grid"],"to":"count"},{"label":"把纸带和核时页按分钟对齐","need":["strip","grid"],"to":"sequence"}]},"hammer":{"speaker":"邱茂","text":"按一下，键底下的小锤就敲一个方印。你把滚筒抬起来，摸背面，纸薄，手指头摸得出来。","choices":[{"label":"抬起滚筒，沿纸背摸过去","to":"imprint"}]},"imprint":{"speaker":"旁白","text":"只有一个方印，压在本机代答「到了」那格。往前一分钟是二十一时四十九分，东下四号接通。指尖从方印往后挪两分钟，碰到沈兰的封线章。","choices":[{"label":"抽出计时纸带，铺在槽边","give":["strip"],"to":"desk"}]},"count":{"speaker":"邱茂","text":"事后核时，叫我从水淹上来那格倒着数，数到我签字那格。三格。我数了一宿。","choices":[{"label":"翻过旧话单，核对他数的格子","to":"margin"}]},"margin":{"speaker":"旁白","text":"话单背后夹着次晨的调度核时页，页边印着「每格一分钟」。末格记着二十一时五十四分，东栈桥下层淹没。往前退三格，铅笔尖戳穿了「调回救艇」底下的「邱」字。","choices":[{"label":"记下末格时刻和收艇令的位置","give":["grid"],"to":"desk"}]},"sequence":{"speaker":"林照","text":"五张签，从早到晚排回去。我要照着那个方印，听听我说「到了」的时候，东下在说什么。","puzzle":{"type":"order","options":["沈兰封线","东栈桥下层淹没","本机代答「到了」，按白键","东下四号接通","邱茂签令调回救艇"],"answer":[3,2,4,0,1],"hint":"从接通往后数一分钟找到方印，再往后数两分钟找到封线。换到核时页，从淹没往前退三分钟，签令该插在哪儿？","wrong":"这个次序对不上两张纸。白键和封线之间空着整整一格，收艇令又得正好落在淹没前三分钟。","to":"split"}},"split":{"speaker":"旁白","text":"五张签贴回原位。我装上原带，循着方印找到二十一时五十分。分听杆一扳开，听筒里那四声「到了」齐齐断了。","choices":[{"label":"只开「本机」，听方印对应的那一秒","to":"local"}]},"local":{"speaker":"旧带·林照","text":"到了。","choices":[{"label":"看另一根表针","to":"needle"}]},"needle":{"speaker":"旁白","text":"「到」字起头，两根针同时扬起来。「了」字收尾，「本机」的针落了，「东下」那根还悬在半空。","choices":[{"label":"关掉「本机」，把这一秒空给东下","to":"rewind"}]},"rewind":{"speaker":"林照","text":"姐，我从你拿起电话的地方听。","choices":[{"label":"倒回四号接通处，单放「东下」","to":"call"}]},"call":{"speaker":"旧带·林汀","text":"东栈桥下层。浮梯卡死了，求你们派条船来。等我〔短促的吸气声〕数完。","choices":[{"label":"把手从停带键上移开","to":"first"}]},"first":{"speaker":"旧带·林汀","text":"这回，你能等我说完吗？〔铅笔轻敲两下。〕头一个，罗棠。罗师傅，拽着我袖子。","choices":[{"label":"听袖子那头的声音","to":"pin"}]},"pin":{"speaker":"旧带·罗棠","text":"拽着呢。别动，你袖口这枚别针开了。我给你扣上。","choices":[{"label":"听完别针扣上的那声「咔哒」","to":"second"}]},"second":{"speaker":"旧带·林汀","text":"第二个，周木。周木，你的手呢？我攥着这只怎么是扁的？","choices":[{"label":"把听筒贴紧一点","to":"glove"}]},"glove":{"speaker":"旧带·周木","text":"你攥的是只空手套。往下摸一点儿，哎，这才是我的手。","choices":[{"label":"接着听第三个名字","to":"third"}]},"third":{"speaker":"旧带·林汀","text":"第三个，白杏。","choices":[{"label":"等白杏应声","to":"book"}]},"book":{"speaker":"旧带·白杏","text":"哎。小林老师，上课你一点到我就合本子。今儿别合，末了这个让我也点一遍。","choices":[{"label":"把指尖停在白键留下的方印上","to":"breath"}]},"breath":{"speaker":"旁白","text":"带子走到二十一时五十分。先是一口短短的吸气。方印下，那一秒又走了一遍，这回听筒里只有东下。","choices":[{"label":"听她报第四个名字","to":"fourth"}]},"fourth":{"speaker":"旧带·林汀","text":"东栈桥，下层。第四个，林汀。双木林，三点水一个丁。把我算上。","choices":[{"label":"等白杏再点一遍","to":"roll"}]},"roll":{"speaker":"旧带·白杏","text":"林汀！","choices":[{"label":"等她自己应","to":"reply"}]},"reply":{"speaker":"旧带·林汀","text":"哎。","choices":[{"label":"放下听筒","to":"hand"},{"label":"倒回接通处，再听一遍东下点名","to":"call"}]},"hand":{"speaker":"旁白","text":"前厅那通电话里没说完的半句话，我终于听全了。听筒已经搁回去了。我的右手还举在耳朵边，手肘端端正正地支在桌上，像小时候上课那样。","choices":[{"label":"把手放下来，去拿交班簿","to":"close"}]},"close":{"speaker":"旁白","text":"我把交班簿搬到总机窗前，摊开在「东下已清」那一页。","choices":[{"label":"用掌心压平卷起的页角","to":"END"}]}}}},{"meta":{"id":"20","title":"请勿代答","time":"04:26","place":"总机窗前"},"draft":false,"story":{"id":"20","version":1,"objective":"核对「东下已清」这一行，分清左右两栏各该记谁的原话。","entries":{"sample":{"kind":"item","name":"对折的交班填样","text":"交班簿封里夹的两例。西埠先问，左栏记总机答，右栏记西埠问。总机先问，左栏记总机问，右栏记西埠答。折缝里印着「姓名照实际发话人填」。"},"east":{"kind":"clue","name":"东下四号的末句","text":"窗前重听原带的东下四号轨。林汀先报东栈桥下层，再点罗棠、周木、白杏，最后报自己。她请人派船去接他们四个。"},"desk":{"kind":"clue","name":"总机本地的答话和键声","text":"窗前重听原带的总机本地轨。邱茂催按白键后，十岁的林照答「到了」，紧接着是白键落下的声音。簿顶的沈兰是当班接线员。"},"proof":{"kind":"item","name":"待签交班簿","text":"总机窗前核准了两栏。左栏应记本地林照代答「到了」并按白键，右栏应记东下林汀报四人求救。旧簿仍摊着，笔还没落。"}},"nodes":{"open":{"speaker":"旁白","text":"总机窗外，河面泛白了。交班簿摊在我肘边。铃响了一声，标着「对岸」的小铜牌翻了下来。","choices":[{"label":"对照窗框上的试机签","to":"test"}]},"test":{"speaker":"旁白","text":"铜牌落下，正好挨着签上那两行字。「每日天明，对岸值班员试铃一次。本局免答。」","choices":[{"label":"把听筒轻轻搁回去","to":"reflex"}]},"reflex":{"speaker":"林照","text":"免答。可我嘴都张开了。","choices":[{"label":"看窗上那只伸过来的手","to":"window"}]},"window":{"speaker":"旁白","text":"玻璃里，一根手指越过我的肩膀，指着白键。我回头看。邱茂站在总机室门口，慢慢收回了手。","choices":[{"label":"邱师傅，「东下已清」是谁的原话？","to":"phrase"},{"label":"邱师傅，那声「到了」，你从哪头听见的？","to":"headset"}]},"phrase":{"speaker":"邱茂","text":"按交班的写法，白键一下去，就填「已清」。「东下」是线名。你把带子听穿了，也听不见底下人说这四个字。","choices":[{"label":"用指甲沿着那行字划过去","to":"ledger"}]},"headset":{"speaker":"邱茂","text":"照规矩，得戴上耳机听底下的人回话。可那两个字，哪用得着耳机啊？隔着一张桌子，我听得比谁都清楚。","choices":[{"label":"低头找那声「到了」记在哪儿","to":"ledger"}]},"ledger":{"speaker":"旁白","text":"页顶印着「本班接线员」，后面是沈兰的名字。底下并排两栏，都印着「姓名、原话」。「东下已清」从左栏一直写进了右栏。","choices":[{"label":"抽出簿封里对折的填样","unless":["sample"],"to":"fog"},{"label":"重听求船那句，逐个核对报出的名字","unless":["east"],"to":"roll"},{"label":"单放原带上的总机本地声","unless":["desk"],"to":"prompt"},{"label":"比着填样，试着分栏复诵","need":["sample","east","desk"],"to":"check"}]},"fog":{"speaker":"旁白","text":"第一例，西埠先问「雾散了吗」，总机答「散了」。左栏只写了「散了」，右栏才是「雾散了吗」。","choices":[{"label":"展开下半张，看总机先问的那一例","to":"lamp"}]},"lamp":{"speaker":"旁白","text":"第二例，总机先问「看得见灯吗」，西埠答「看得见」。左栏是「看得见灯吗」，右栏是「看得见」。折缝里还有一行小字，「姓名照实际发话人填」。","choices":[{"label":"把两例并排压在簿边","give":["sample"],"to":"ledger"}]},"roll":{"speaker":"旧带·林汀","text":"东栈桥下层。浮梯卡死了，求你们派条船来。〔带轮快进，停在报数的三处。〕头一个，罗棠。〔沙响〕第二个，周木。〔沙响〕第三个，白杏。","choices":[{"label":"等她把第四个名字报完","to":"fourth"}]},"fourth":{"speaker":"旧带·林汀","text":"东栈桥，下层。第四个，林汀。双木林，三点水一个丁。把我算上。","choices":[{"label":"把求救声和四个名字一起记下","give":["east"],"to":"ledger"}]},"prompt":{"speaker":"旧带·邱茂","text":"替她应一声，按白的。","choices":[{"label":"接着听总机这头","to":"child"}]},"child":{"speaker":"童声","text":"到了。","choices":[{"label":"听完紧跟着的那一响","to":"click"}]},"click":{"speaker":"旁白","text":"咔嗒，白键落下的声音。带子里十岁的我说完那两个字，窗玻璃里的我也跟着动了一下嘴。","choices":[{"label":"把我的答话和按键声记在一起","give":["desk"],"to":"ledger"}]},"check":{"speaker":"林照","text":"先不落笔。照填样，那声「到了」和林汀的求救，该怎么分栏记名？","puzzle":{"type":"pick","options":["左栏林汀报四人求救，右栏林照代答「到了」","左栏沈兰代答「到了」，右栏林汀报四人求救","左栏林照代答「到了」，右栏林汀报四人求救","左栏林照代答「到了」，右栏林汀报四人平安"],"answer":[2],"hint":"先开口的人换了，哪一头始终在左栏？再看折缝里的姓名填法，听清林汀为什么要船。","wrong":"两例左栏都是总机的话。页顶写着沈兰，开口答话的却是孩子。林汀请人派船，怎么能算平安？","to":"right"}},"right":{"speaker":"林照","text":"我先念右栏。东栈桥下层，罗棠、周木、白杏、林汀。林汀报的，四个人求救。","choices":[{"label":"把手指移到左栏","to":"thumb"}]},"thumb":{"speaker":"旁白","text":"我的拇指正好盖住「姓名」两个字。挪开一点，露出个「名」，又给我盖了回去。","choices":[{"label":"抬眼看邱茂","to":"offer"}]},"offer":{"speaker":"邱茂","text":"交班得把两栏念全。小照，你要是念不下去，我替你念。","choices":[{"label":"邱师傅，等我说完。","to":"left"}]},"left":{"speaker":"林照","text":"总机这头，林照，十岁。「到了」是我替我姐答的。白键也是我按的。","choices":[{"label":"还有一句。","to":"door"}]},"door":{"speaker":"林照","text":"我以为我一按，她那边的门就开了。","choices":[{"label":"把停搜复写联转向邱茂","to":"signature"}]},"signature":{"speaker":"林照","text":"邱师傅，签字这行，你自己念。","choices":[{"label":"等他开口","to":"dispatch"}]},"dispatch":{"speaker":"邱茂","text":"调度，邱茂。是我催你按的白键。二十一点五十一分，我签字收艇。","choices":[{"label":"把笔从簿脊里拿起来","to":"close"}]},"close":{"speaker":"旁白","text":"玻璃里，邱茂把手揣进了兜。我一手捏着白键的边，一手握着笔。窗前的交班簿上，「东下已清」四个字还在，签名处空着。","choices":[{"label":"决定怎么交班","to":"END"}]}}}}]};
+</script>
+<script>(function () {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const el = (tag,text,cls) => {
+    const node=document.createElement(tag);
+    if (text !== undefined) node.textContent=text;
+    if (cls) node.className=cls;
+    return node;
+  };
+  const warn = message => { $('warn').hidden=!message; $('warn').textContent=message; };
+  const pack=globalThis.FerryBook;
+  if (!pack || !globalThis.Ferry || !globalThis.drawFerry) {
+    warn('本地文件不完整。请在项目根目录运行 node tools/build.cjs 并重新打开。');
+    return;
+  }
+  const g=Ferry.createGame(pack), book=pack.chapters, sample=book.filter(b=>b.draft).length;
+  const prefix='luting.local.bdADnVxK.v1.'+pack.revision+'.';
+  let s=g.initial(), actions=[], buttons=[], scene='', panel='', noteFilter='all', pending=null;
+  const memory=new Map(),observed=new Map();
+  let persistent=true,autoPaused=false,problem='';
+  function read(key){
+    if(memory.has(key))return memory.get(key);
+    try{
+      const value=localStorage.getItem(prefix+key);
+      observed.set(key,value);memory.set(key,value);return value;
+    }catch{persistent=false;problem='存储读取受限。';return null;}
+  }
+  function write(key,data){
+    if(!observed.has(key))read(key);
+    memory.set(key,data);
+    if(!persistent)return false;
+    try{
+      if(localStorage.getItem(prefix+key)!==observed.get(key)){
+        persistent=false;problem='另一窗口已更改存档，已停止写入。';return false;
+      }
+      localStorage.setItem(prefix+key,data);observed.set(key,data);return true;
+    }catch{persistent=false;problem='无法写入本机。';return false;}
+  }
+  function storageStatus(){
+    $('storage').textContent=!persistent?problem+'仅在内存中，请复制存档文本。':
+      autoPaused?'自动档异常，保留原文并暂停自动保存，请另存。':
+      actions.length?'已自动保存 · 本机':'芦汀渡口电话局　·　清点夜';
+  }
+  function autosave(){
+    if(!autoPaused)write('auto',g.save(actions));
+    storageStatus();
+  }
+  const settings=['large','contrast','still'];
+  for (const key of settings) document.documentElement.classList.toggle(key,read(key)==='yes');
+  const last=read('auto');
+  if (last!==null) {
+    try { ({state:s,actions}=g.restore(last)); }
+    catch (e) { autoPaused=true;warn('自动档异常，已暂停自动保存并保留原文。'+e.message); }
+  }
+  function button(text,fn,cls) {
+    const b=el('button',text,cls);
+    b.type='button';
+    b.addEventListener('click',fn);
+    return b;
+  }
+  function focusLine() {
+    $('line').focus({preventScroll:true});
+    const box=$('dialogue').getBoundingClientRect();
+    if (box.top<0 || box.bottom>window.innerHeight) $('dialogue').scrollIntoView({block:'start'});
+  }
+  function perform(action) {
+    if (panel) closePanel(false);
+    if(actions.length>=50000){warn('操作数已达上限，请复制存档文本后回退到本章开头。');return;}
+    const before=s, oldRecords=s.records.length;
+    try { s=g.step(s,action); }
+    catch(e) { warn(e.message);return; }
+    actions.push(action);
+    autosave();
+    render(s.records.slice(oldRecords));
+    if (s.index!==before.index || s.phase!==before.phase) {
+      $('line').focus({preventScroll:true});
+      $('play').scrollIntoView({block:'start'});
+    } else if (action[0]==='select') {
+      const next=g.node(s).puzzle.type==='order' && buttons.find((b,i)=>!b.disabled && !s.selection.includes(i));
+      (next || $('submit')).focus();
+    } else if (action[0]==='hint') {
+      $('hint').focus();
+    } else focusLine();
+  }
+  function choice(text,fn,rank) {
+    const key=buttons.length+1, b=button('',fn);
+    b.append(el('span',String(key).padStart(2,'0')),el('span',text),el('span',rank||'›'));
+    b.lastChild.setAttribute('aria-hidden','true');
+    b.setAttribute('aria-keyshortcuts',String(key));
+    $('actions').append(b); buttons.push(b);
+    return b;
+  }
+  function renderPuzzle(p) {
+    const ordered=p.type==='order';
+    p.options.forEach((label,i)=>{
+      const rank=s.selection.indexOf(i);
+      const b=choice(label,()=>perform(['select',i]),rank<0?'':ordered?String(rank+1):'✓');
+      b.setAttribute('aria-pressed',String(rank>=0));
+      b.disabled=rank>=0;
+      if (rank>=0 && ordered) b.setAttribute('aria-label','第 '+(rank+1)+' 位，'+label);
+    });
+    const undo=button('撤回',()=>perform(['undo'])),hint=button(s.hint?'提示已展开':'提示',()=>perform(['hint']));
+    undo.disabled=!s.selection.length; hint.id='hint';
+    const confirm=button('核对答案',()=>perform(['submit']),'primary');
+    confirm.id='submit';
+    confirm.disabled=s.selection.length!==p.answer.length;
+    const tools=el('div',undefined,'controls');
+    tools.append(confirm,undo,hint,button('查线索',()=>openPanel('notes')));
+    $('puzzleTools').append(el('p',ordered?'按顺序点选全部条目，再核对。':'选出一项，再核对。'),tools);
+    if (s.selection.length) $('assist').append(el('p','已选　'+s.selection.map(i=>p.options[i]).join(' → ')));
+    if (s.wrong) $('assist').append(el('p','未对上　'+p.wrong,'wrong'));
+    if (s.hint) $('assist').append(el('p','提示　'+p.hint));
+  }
+  function render(pickups=[]) {
+    const {meta:m,draft,story}=book[s.index], n=g.node(s);
+    const finale=Ferry.finales[s.ending];
+    $('edition').textContent=sample?'接口演练 · '+sample+' 章占位':'首版 · 独立档';
+    $('total').textContent=s.records.length;
+    $('stamp').textContent=(draft?'占位演练　':'')+(n?'第 '+m.id+' 章　/　20':finale?'结　局':'最 后 的 选 择');
+    $('title').textContent=finale?finale.name:n?m.title:'交班时分';
+    $('location').textContent=(n?m.time:'黎明')+'　'+m.place;
+    $('progress').replaceChildren(...book.map((b,i)=>el('i','',i<s.complete.length?'past':i===s.index?'now':'')));
+    const key=[s.index,s.phase,s.solved].join('-');
+    if (scene!==key) {
+      // 仅插入本地绘图函数返回的固定几何图形。剧本和存档文字均走 textContent。
+      $('art').innerHTML=drawFerry(s.index,s.phase,s.solved);
+      scene=key;
+    }
+    $('pickup').textContent=pickups.length?'入簿　'+pickups.map(k=>g.entry(k).name).join('、'):'';
+    $('speaker').textContent=n?n.speaker:finale?'芦汀渡口':'林照';
+    $('step').textContent=n?(n.puzzle?'核验 · '+(n.puzzle.type==='order'?'排序':'单选'):s.solved?'本章已解':''):'旁证　'+g.count(s)+' / 3';
+    for (const id of ['line','goal','actions','assist','puzzleTools']) $(id).replaceChildren();
+    buttons=[];
+    if (n) {
+      $('line').append(el('p',n.text));
+      $('goal').append(el('b',s.solved?'已核实':'目标'),document.createTextNode(story.objective));
+      if (n.puzzle) renderPuzzle(n.puzzle);
+      else for (const c of g.options(s)) choice(c.label,()=>perform(['choose',c.i]));
+    } else if (s.phase==='choice') {
+      $('line').append(el('p','交班簿的最后一行还空着。对岸的人在等。我该把什么交给他？'));
+      $('goal').textContent=g.count(s)===3?'三份旁证齐全，可以正式更正。':'正式更正还缺 '+(3-g.count(s))+' 份旁证。可回到第 05、10 或 15 章重新取证。';
+      for (const id of g.endings(s)) choice(Ferry.finales[id].action,()=>perform(['end',id]));
+    } else {
+      for (const line of finale.lines) $('line').append(el('p',line));
+      choice('回到交班前，重选结局',()=>{
+        const restored=g.restore(g.save(actions.slice(0,-1)));
+        load(restored);
+      });
+      choice('查看二十章记录',()=>openPanel('chapters'));
+    }
+    storageStatus();
+  }
+  const panelNames={notes:'线索簿',log:'对话回看',chapters:'章节',saves:'存读档',options:'设置'};
+  const nav=[...document.querySelectorAll('[data-panel]')];
+  const body=$('panelBody'), status=$('panelStatus');
+  function closePanel(focus=true) {
+    const was=panel; panel=''; pending=null;
+    $('panel').hidden=true;
+    nav.forEach(b=>b.setAttribute('aria-expanded','false'));
+    if (focus) nav.find(b=>b.dataset.panel===was)?.focus();
+  }
+  function openPanel(name) {
+    if (name===panel) {closePanel();return;}
+    panel=name; noteFilter='all'; pending=null;
+    nav.forEach(b=>b.setAttribute('aria-expanded',String(b.dataset.panel===name)));
+    $('panel').hidden=false;
+    $('panelTitle').textContent=panelNames[name];
+    refreshPanel(); $('panelTitle').focus();
+    $('panel').scrollIntoView({block:'nearest'});
+  }
+  function load(data) {
+    s=data.state; actions=data.actions;
+    warn(''); autosave(); closePanel(false); render();
+    $('line').focus({preventScroll:true});$('play').scrollIntoView({block:'start'});
+  }
+  function ask(text,run) {
+    if (pending) pending.remove();
+    pending=el('div',undefined,'controls');
+    const cancel=button('取消',()=>{pending.remove();pending=null;$('panelTitle').focus();});
+    pending.append(el('span',text),cancel,button('确认',()=>{pending.remove();pending=null;run();},'primary'));
+    body.prepend(pending);cancel.focus();body.scrollTop=0;
+  }
+  function refreshPanel() {
+    body.replaceChildren();pending=null;status.textContent='';body.scrollTop=0;
+    if (panel==='notes') {
+      const tabs=el('div',undefined,'tabs');
+      for (const [key,name] of Object.entries({all:'全部',current:'本章',item:'物件',clue:'线索',witness:'旁证'})) {
+        const b=button(name,()=>{noteFilter=key;refreshPanel();body.querySelector('[aria-pressed="true"]').focus();});
+        b.setAttribute('aria-pressed',String(noteFilter===key)); tabs.append(b);
+      }
+      body.append(tabs);
+      const items=s.records.map(g.entry).reverse().filter(e=>noteFilter==='all'||noteFilter===e.kind||
+        (noteFilter==='witness'&&e.key.endsWith('.witness'))||(noteFilter==='current'&&e.id===g.current(s).id));
+      if (!items.length) body.append(el('p','这一栏还没有记录。选择调查行动后，证据会自动入簿。'));
+      for (const e of items) {
+        const a=el('article');
+        const type=e.key.endsWith('.witness')?'旁证':e.key.endsWith('.proof')?'主证':e.kind==='clue'?'线索':'物件';
+        a.append(el('small','第 '+e.id+' 章 · '+type),el('strong',e.name),el('p',e.text));body.append(a);
+      }
+    } else if (panel==='log') {
+      let state=g.initial();
+      const lines=[];
+      for (const act of actions) {
+        const n=g.node(state);
+        if (act[0]==='choose' || act[0]==='submit') {
+          lines.push([g.current(state).id+' · '+n.speaker,n.text,act[0]==='choose'?n.choices[act[1]].label:state.selection.map(i=>n.puzzle.options[i]).join(' → ')]);
+        }
+        state=g.step(state,act);
+      }
+      if (!lines.length) body.append(el('p','尚未翻过第一段对话。'));
+      for (const [name,line,label] of lines.reverse()) {
+        const a=el('article');a.append(el('small',name),el('p',line),el('strong','› '+label));body.append(a);
+      }
+    } else if (panel==='chapters') {
+      body.append(el('p','可回到已到达章节的开头。回退会撤销该章及之后的进度，手动存档会保留。'));
+      const list=el('div',undefined,'list');
+      book.forEach(({meta:m,draft},i)=>{
+        const locked=i>s.index;
+        const b=button(m.id+'　'+(locked?'未抵达':m.title+(draft?' · 占位':'')+(i<s.complete.length?'　✓':'　当前')),
+          ()=>ask('从第 '+m.id+' 章开头重新开始？',()=>load(g.rewind(actions,i))));
+        b.disabled=locked;list.append(b);
+      });
+      body.append(list);
+    } else if (panel==='saves') {
+      body.append(el('p','本地试玩使用独立档位。自动保存状态见主界面，另有一个手动档。换设备或本机禁用储存时，请复制下方存档文本自行保管。仅相同剧本版本可恢复。'));
+      const manual=read('manual');
+      let slot;
+      if (manual!==null) {
+        try { slot=g.restore(manual);body.append(el('p','手动档　'+g.current(slot.state).id+' · '+book[slot.state.index].meta.title+'　'+slot.actions.length+' 步')); }
+        catch { body.append(el('p','手动档损坏或版本不同，不能直接读取。')); }
+      }
+      const store=()=>{write('manual',g.save(actions));refreshPanel();status.textContent=persistent?'手动档已写入。':'仅在本次页面内保存，请复制存档文本。';storageStatus();};
+      const row=el('div',undefined,'controls');
+      const resume=button('读取手动档',()=>ask('替换当前进度？',()=>load(slot)));resume.disabled=!slot;
+      const saveButton=button('手动保存',()=>manual!==null?ask('覆盖上一次手动档？',store):store());
+      saveButton.disabled=manual!==null&&!slot;
+      row.append(saveButton,resume,
+        button('从头开始',()=>ask('清空本次进度并从第 01 章开始？',()=>load({actions:[],state:g.initial()}))));
+      body.append(row,el('h3','存档文本 · '+pack.revision));
+      const field=el('textarea');field.setAttribute('aria-label','存档文本');field.spellcheck=false;field.value=g.save(actions);
+    function cancelPreview(){
+      if(pending){pending.remove();pending=null;status.textContent='内容已变更，请重新预览。';}
+    }
+    field.addEventListener('input',cancelPreview);
+    function showRaw(value){
+      cancelPreview();field.value=value;field.select();status.textContent='已选中原文，请另行复制保管。';
+    }
+      const controls=el('div',undefined,'controls');
+      controls.append(button('全选当前存档',()=>{cancelPreview();field.value=g.save(actions);field.select();status.textContent='请按 Command+C 或 Ctrl+C 复制。';}),
+        button('从文本恢复',()=>{
+          cancelPreview();
+          try {
+            const input=field.value;
+            if(input.length>1500000)throw Error('存档文本超长');
+            const data=g.restore(input.trim());status.textContent='';
+            ask('从文本替换当前进度？共 '+data.actions.length+' 步。',()=>{
+              if(input!==field.value){status.textContent='内容已变更，请重新预览。';return;}
+              load(data);
+            });
+          }
+          catch(e) {status.textContent='未替换进度。'+e.message;}
+        }));
+      const recovery=read('recovery');
+      if(autoPaused)controls.append(button('查看异常自动档原文',()=>showRaw(last)));
+      if(recovery!==null)controls.append(button('查看旧恢复原文',()=>showRaw(recovery)));
+      if(manual!==null&&!slot)controls.append(button('查看异常手动档原文',()=>showRaw(manual)));
+      body.append(field,controls);
+    } else if (panel==='options') {
+      const row=el('div',undefined,'controls');
+      for (const [key,name] of Object.entries({large:'大字',contrast:'高对比',still:'停止雨动效'})) {
+        const b=button('',()=>{
+          const value=document.documentElement.classList.toggle(key);write(key,value?'yes':'no');describe();storageStatus();
+        });
+        function describe() {
+          const active=document.documentElement.classList.contains(key);
+          b.setAttribute('aria-pressed',String(active));b.textContent=name+' · '+(active?'开':'关');
+        }
+        describe();row.append(b);
+      }
+      body.append(row,el('p','用数字键选择，Tab 移动焦点，回车或空格确认。按 N 开关线索簿，Esc 收起工具栏。排序题按顺序逐项点选，可撤回。'),
+        el('p','本作含洪水、丧亲、旧录音和替人作答的情节。无计时惩罚，无突然响声。所有信息均有文字呈现。'),
+        el('p','《请勿代答》 · 原创剧情试演　人物和地名均为虚构。'));
+    }
+  }
+  for (const b of nav) b.addEventListener('click',()=>openPanel(b.dataset.panel));
+  $('close').addEventListener('click',()=>closePanel());
+  document.addEventListener('keydown',e=>{
+    if (e.key==='Escape' && panel) {e.preventDefault();closePanel();return;}
+    if (e.metaKey||e.ctrlKey||e.altKey||e.isComposing||e.repeat||e.target.tagName==='TEXTAREA') return;
+    if (e.key.toLowerCase()==='n') {e.preventDefault();openPanel('notes');return;}
+    if (!panel && /^[1-6]$/.test(e.key)) {e.preventDefault();buttons[Number(e.key)-1]?.click();}
+  });
+  render();
+})();
+</script>
+</body>
+</html>

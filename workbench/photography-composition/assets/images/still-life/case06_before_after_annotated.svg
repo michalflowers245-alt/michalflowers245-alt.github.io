@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="820" viewBox="0 0 1360 820">
+<defs>
+  <marker id="ann-c6-arrow-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#E3A008"/>
+  </marker>
+  <marker id="ann-c6-arrow-guide" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#1F7A8C"/>
+  </marker>
+  <marker id="ann-c6-arrow-cam" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#2C3E50"/>
+  </marker>
+  <filter id="ann-c6-shadow" x="-5%" y="-5%" width="110%" height="115%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E242B" flood-opacity="0.10"/>
+  </filter>
+  <linearGradient id="ann-c6-light-cone" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#F6C945" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#F6C945" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="ann-c6-amber-bottle" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#E7A655"/>
+    <stop offset="55%" stop-color="#B96523"/>
+    <stop offset="100%" stop-color="#7B3A11"/>
+  </linearGradient>
+  <linearGradient id="ann-c6-caustic" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#F7C96B" stop-opacity="0.75"/>
+    <stop offset="60%" stop-color="#E9AE4B" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#E9AE4B" stop-opacity="0.0"/>
+  </linearGradient>
+</defs>
+<rect width="1360" height="820" fill="#F6F4EF"/>
+<text x="36" y="42" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="24" font-weight="800" fill="#1E242B">案例 06｜同一只马克杯：翻车 vs 改进</text>
+<text x="36" y="68" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="14" fill="#5E666E">4 步排错对照：减法清场 · 关灯换侧窗光 · 退远切 2x/50mm · 45° 斜俯落三分点</text>
+<g><rect x="906.9" y="24.0" width="417.1" height="28" rx="14.0" fill="#8B3A1D"/><text x="1115.4" y="42.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">正反对比照片待补齐（HTTP 503）· 纯对比构图示意图（非真实照片）</text></g>
+<clipPath id="clip-c6-bad"><rect x="36" y="98" width="616" height="462" rx="12"/></clipPath>
+<g clip-path="url(#clip-c6-bad)">
+<rect x="36" y="98" width="616" height="462" fill="#DCE3E0"/>
+<rect x="36" y="363" width="616" height="197" fill="#B8BFBA"/>
+<rect x="78" y="208" width="110" height="90" rx="8" fill="#E36565" stroke="#993232" stroke-width="1.5"/>
+<text x="133" y="258" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle">抽纸盒</text>
+<path d="M 56 438 Q 146 388 211 448 T 296 418" fill="none" stroke="#FFFFFF" stroke-width="5"/>
+<rect x="506" y="188" width="66" height="175" rx="14" fill="#A9CCE3" fill-opacity="0.72" stroke="#5499C7" stroke-width="1.5"/>
+<text x="539" y="280" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="700" fill="#1B4F72" text-anchor="middle">塑料瓶</text>
+<rect x="88" y="373" width="44" height="118" rx="6" fill="#2C3E50"/>
+<text x="110" y="436" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">遥控</text>
+<ellipse cx="344" cy="518" rx="125" ry="30" fill="#3B4240" fill-opacity="0.34"/>
+<ellipse cx="371" cy="510" rx="98" ry="26" fill="#2E3331" fill-opacity="0.28"/>
+<rect x="244" y="268" width="200" height="260" rx="22" fill="#ECEBE4" stroke="#8C9390" stroke-width="2.5"/>
+<path d="M 444 323 C 498 323 498 453 444 453" fill="none" stroke="#ECEBE4" stroke-width="22"/>
+<ellipse cx="318" cy="363" rx="28" ry="62" fill="#FFFFFF" fill-opacity="0.92"/>
+<rect x="234" y="260" width="222" height="276" rx="10" fill="none" stroke="#C0392B" stroke-width="2.5" stroke-dasharray="7 5"/>
+<g><rect x="54.0" y="112.0" width="271.8" height="24" rx="12.0" fill="#C0392B"/><text x="189.9" y="128.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">✗ 反例示意图（非照片）：随手广角贴脸直拍</text></g>
+<g><rect x="269.3" y="530.0" width="149.3" height="21" rx="10.5" fill="#922B21"/><text x="344.0" y="544.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">底边贴框切底 + 死板居中</text></g>
+<g><rect x="98.0" y="184.0" width="146.0" height="20" rx="10.0" fill="#C0392B"/><text x="171.0" y="197.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">杂物抢镜：纸巾/线缆/遥控</text></g>
+<g><rect x="284.2" y="363.0" width="67.6" height="19" rx="9.5" fill="#C0392B"/><text x="318.0" y="376.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">直闪死白斑</text></g>
+</g>
+<rect x="36" y="98" width="616" height="462" rx="12" fill="none" stroke="#C0392B" stroke-width="2"/>
+<clipPath id="clip-c6-good"><rect x="708" y="98" width="616" height="462" rx="12"/></clipPath>
+<g clip-path="url(#clip-c6-good)">
+<rect x="708" y="98" width="616" height="462" fill="#E6DFD3"/>
+<rect x="708" y="283" width="616" height="277" fill="#B68B5A"/>
+<line x1="913.3" y1="98" x2="913.3" y2="560" stroke="#FFFFFF" stroke-opacity="0.65" stroke-dasharray="6 5" stroke-width="1.3"/>
+<line x1="1118.7" y1="98" x2="1118.7" y2="560" stroke="#FFFFFF" stroke-opacity="0.65" stroke-dasharray="6 5" stroke-width="1.3"/>
+<line x1="708" y1="252.0" x2="1324" y2="252.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-dasharray="6 5" stroke-width="1.3"/>
+<line x1="708" y1="406.0" x2="1324" y2="406.0" stroke="#FFFFFF" stroke-opacity="0.65" stroke-dasharray="6 5" stroke-width="1.3"/>
+<line x1="848" y1="218" x2="1128" y2="418" stroke="#2EC4B6" stroke-width="2.8" stroke-dasharray="8 5"/>
+<rect x="816" y="202" width="165" height="122" rx="6" fill="#A7A095" stroke="#7E786E" stroke-width="1.8" transform="rotate(-16 898 263)"/>
+<line x1="848" y1="333" x2="1000" y2="290" stroke="#2C3E50" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="1163" cy="456" rx="86" ry="26" fill="#52381F" fill-opacity="0.28"/>
+<rect x="1050" y="336" width="132" height="128" rx="18" fill="#EFEBE0" stroke="#C5BEB0" stroke-width="2"/>
+<ellipse cx="1116" cy="336" rx="66" ry="25" fill="#6F4526" stroke="#EFEBE0" stroke-width="8"/>
+<path d="M 1182 364 C 1222 364 1222 430 1182 430" fill="none" stroke="#EFEBE0" stroke-width="16"/>
+<line x1="726" y1="273" x2="1026" y2="370" stroke="#E3A008" stroke-width="3.2" marker-end="url(#ann-c6-arrow-light)"/>
+<circle cx="1116" cy="394" r="10" fill="none" stroke="#27AE60" stroke-width="2.5"/>
+<circle cx="1116" cy="394" r="3.5" fill="#27AE60"/>
+<g><rect x="726.0" y="112.0" width="273.4" height="24" rx="12.0" fill="#2E6446"/><text x="862.7" y="128.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">✓ 正例示意图（非照片）：4 步升级标准构图</text></g>
+<g><rect x="823.3" y="184.0" width="141.4" height="20" rx="10.0" fill="#1F7A8C"/><text x="894.0" y="197.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">陪体：素色笔记本 + 钢笔</text></g>
+<g><rect x="1027.7" y="484.0" width="176.6" height="21" rx="10.5" fill="#2E6446"/><text x="1116.0" y="498.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">主体落右下三分点 · 留白舒展</text></g>
+<g><rect x="1225.7" y="382.0" width="80.3" height="21" rx="10.5" fill="#FFFFFF" stroke="#1F7A8C" stroke-width="1"/><text x="1265.9" y="396.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#1F7A8C" text-anchor="middle">右侧白纸轻补</text></g>
+<g><rect x="736.0" y="246.0" width="80.3" height="20" rx="10.0" fill="#B77900"/><text x="776.1" y="259.7" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">左侧自然窗光</text></g>
+</g>
+<rect x="708" y="98" width="616" height="462" rx="12" fill="none" stroke="#2E6446" stroke-width="2"/>
+<circle cx="680" cy="329" r="24" fill="#1E242B" stroke="#F6F4EF" stroke-width="3"/>
+<text x="680" y="335" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="18" font-weight="800" fill="#FFD166" text-anchor="middle">→</text>
+<rect x="36" y="582" width="1288" height="206" rx="12" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.2"/>
+<text x="60" y="616" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="16" font-weight="800" fill="#1E242B">4 步立刻变高级：反例 → 正例改造清单</text>
+<rect x="60" y="636" width="296" height="128" rx="10" fill="#F8F6F1" stroke="#E0DAD0" stroke-width="1"/>
+<g><rect x="74.0" y="648.0" width="86.9" height="22" rx="11.0" fill="#1E242B"/><text x="117.5" y="663.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#FFD166" text-anchor="middle">01 减法清场</text></g>
+<text x="74" y="694" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B">✗ 抽纸盒、充电线、遥控器、塑料瓶全部移出</text>
+<text x="88" y="712" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B">画框</text>
+<text x="74" y="736" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#2E6446">✓ 仅留素色笔记本 + 钢笔作轻量陪体</text>
+<rect x="374" y="636" width="296" height="128" rx="10" fill="#F8F6F1" stroke="#E0DAD0" stroke-width="1"/>
+<g><rect x="388.0" y="648.0" width="86.9" height="22" rx="11.0" fill="#1E242B"/><text x="431.5" y="663.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#FFD166" text-anchor="middle">02 关灯换光</text></g>
+<text x="388" y="694" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B">✗ 关冷白顶灯与闪光灯，消除刺眼死白斑与脏</text>
+<text x="402" y="712" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B">重影</text>
+<text x="388" y="736" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#2E6446">✓ 移至窗边引左侧 9–10 点柔光 + 白纸轻补</text>
+<rect x="688" y="636" width="296" height="128" rx="10" fill="#F8F6F1" stroke="#E0DAD0" stroke-width="1"/>
+<g><rect x="702.0" y="648.0" width="98.7" height="22" rx="11.0" fill="#1E242B"/><text x="751.3" y="663.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#FFD166" text-anchor="middle">03 退远换焦段</text></g>
+<text x="702" y="694" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B">✗ 告别 20 cm 贴脸 1x/24mm</text>
+<text x="716" y="712" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B"> 广角变形与全实杂乱背景</text>
+<text x="702" y="736" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#2E6446">✓ 退至 55 cm 切 2x/50mm 自然虚化背景</text>
+<rect x="1002" y="636" width="296" height="128" rx="10" fill="#F8F6F1" stroke="#E0DAD0" stroke-width="1"/>
+<g><rect x="1016.0" y="648.0" width="98.7" height="22" rx="11.0" fill="#1E242B"/><text x="1065.3" y="663.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#FFD166" text-anchor="middle">04 落点与呼吸</text></g>
+<text x="1016" y="694" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B">✗ 告别正中贴底切边，抬高至 45° 斜俯</text>
+<text x="1030" y="712" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" fill="#C0392B">展示杯中液面</text>
+<text x="1016" y="736" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#2E6446">✓ 主体落右下三分交点，四周留足呼吸空间</text>
+</svg>

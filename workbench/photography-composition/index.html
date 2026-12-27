@@ -1,16 +1,68 @@
-<!doctype html>
-<html lang="zh-CN"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer">
-<title>构图实验室 · 机位图解</title><link rel="stylesheet" href="../style.css">
-<style>
-main{max-width:980px;margin:auto}h1{font-size:clamp(30px,4vw,48px)}.top{padding-top:32px}.figures{display:grid;grid-template-columns:1fr 1.2fr;gap:26px}figure{margin:0}figure svg{width:100%;height:auto;max-height:480px;display:block;border-radius:12px;background:#fdfbf7}.preview svg{background:#35493f}select{font:inherit;border:1px solid #d9dbd3;background:#fffefa;max-width:100%;color:inherit;padding:13px;border-radius:10px;width:100%}figcaption{margin:12px 0;font-size:14px;line-height:1.8}li{margin:12px 0}ol{padding-left:21px}.next{display:flex;gap:12px;justify-content:space-between;margin:24px auto 48px}@media(max-width:720px){.figures{display:block}.preview svg{max-height:370px}figure{margin-bottom:18px}}
-</style>
-<script defer src="lessons.js"></script><script defer src="overlays.js"></script><script defer src="study.js"></script>
-</head><body><header><a href="../">← 工作台</a><span>摄影构图　/　公开图解版</span></header><main>
-<section class="top"><div><small>COMPOSITION　/　38</small><h1>构图实验室</h1><p>用机位图和构图线练习取景。选择场景和案例，把相机、主体和光源摆到图中的位置。</p></div></section>
-<nav id="tabs"></nav><select id="pick" aria-label="选择构图案例"></select><h2 id="heading"></h2><p id="intro"></p>
-<section class="figures"><figure><h2>俯视机位</h2><div id="camera"></div><figcaption id="note"></figcaption></figure>
-<figure id="box"><h2>取景框 · 位置示意</h2><div class="preview" id="overlay"></div><figcaption id="pos"></figcaption></figure></section>
-<h2>跟着练</h2><ol id="steps"></ol><h2>检查画面</h2><ol id="adjust"></ol>
-<div class="next"><button id="prev">← 上一课</button><span id="page"></span><button id="next">下一课 →</button></div>
-</main></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>构图实验室 · 摄影构图交互教学（6大场景 · 38案例）</title>
+  <meta name="description" content="面向摄影初学者的在线静态交互教学站：以拍人为核心、兼顾拍物体，整合吃饭、旅行、室内、街拍、夜景、静物 6 大场景 38 个案例，含可开关构图线与机位俯视示意图。" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brandLink" aria-label="返回首页">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <rect x="2.5" y="2.5" width="23" height="23" rx="4" stroke="currentColor" stroke-width="2" />
+            <line x1="10" y1="3" x2="10" y2="25" stroke="currentColor" stroke-width="1.2" opacity="0.5" />
+            <line x1="18" y1="3" x2="18" y2="25" stroke="currentColor" stroke-width="1.2" opacity="0.5" />
+            <line x1="3" y1="10" x2="25" y2="10" stroke="currentColor" stroke-width="1.2" opacity="0.5" />
+            <line x1="3" y1="18" x2="25" y2="18" stroke="currentColor" stroke-width="1.2" opacity="0.5" />
+            <circle cx="10" cy="10" r="2.6" fill="#D9532F" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>构图实验室</strong>
+          <small>拍人核心 · 兼顾拍物体 · 在线教学站</small>
+        </span>
+      </a>
+
+      <nav class="subject-nav" id="subjectNav" aria-label="题材切换"></nav>
+
+      <div class="header-stats" id="headerStats" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main id="appRoot" class="app-root">
+    <noscript>
+      <div class="container noscript-box">
+        <h2>需要启用 JavaScript</h2>
+        <p>本教学站采用纯前端静态脚本驱动分类筛选与构图线图层开关，不收集任何个人数据。请在浏览器中启用 JavaScript 后刷新页面。</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <strong>构图实验室 · 模块化静态在线版</strong>
+        <p>整合 6 大高频生活场景与 38 个案例，样式、脚本与图片按需加载，适配手机与桌面浏览器。 <a href="/workbench/">← 返回工作台总入口</a></p>
+      </div>
+      <div class="footer-col">
+        <p><strong>图片真实性声明：</strong>本版包含 <strong>34 个 AI 生成照片风格示例（非真实相机实拍）</strong> 与 <strong>4 个教学示意图案例（共缺 5 张照片示例）</strong>；所有机位俯视图、原模块解析图与速查图卡均为教学示意图（非实拍）。许可边界见目录 <code>LICENSE-SCOPE.md</code>。</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./assets/js/registry.js"></script>
+  <script src="./data/catalog.js"></script>
+  <script src="./data/styles/dining-portrait.js"></script>
+  <script src="./data/styles/travel-portrait.js"></script>
+  <script src="./data/styles/indoor-portrait.js"></script>
+  <script src="./data/styles/street-portrait.js"></script>
+  <script src="./data/styles/night-portrait.js"></script>
+  <script src="./data/styles/still-life-objects.js"></script>
+  <script src="./assets/js/overlays.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660">
+  
+  <defs>
+    <style>
+      text { font-family: 'PingFang SC', 'Hiragino Sans GB', 'Noto Sans SC', -apple-system, sans-serif; fill: #1E1D1B; }
+      .title { font-size: 24px; font-weight: 700; letter-spacing: 0.5px; }
+      .sub { font-size: 13px; fill: #66615A; }
+      .tag { font-size: 11px; font-weight: 600; letter-spacing: 0.8px; }
+      .panel-title { font-size: 14px; font-weight: 700; fill: #1E1D1B; }
+      .label { font-size: 12px; font-weight: 600; }
+      .label-sm { font-size: 11px; fill: #66615A; }
+      .label-gold { font-size: 11.5px; font-weight: 700; fill: #C98A3C; }
+      .label-teal { font-size: 11.5px; font-weight: 700; fill: #2F667A; }
+      .label-red { font-size: 11.5px; font-weight: 700; fill: #B84A39; }
+      .label-green { font-size: 11.5px; font-weight: 700; fill: #2F7A5B; }
+      .mono { font-family: 'SF Mono', Menlo, monospace; font-size: 11px; }
+    </style>
+    <marker id="arr-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C98A3C"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F667A"/>
+    </marker>
+    <marker id="arr-ink" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#1E1D1B"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B84A39"/>
+    </marker>
+    <marker id="arr-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2F7A5B"/>
+    </marker>
+    <linearGradient id="light-cone-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-l" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-d" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="light-cone-diag" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C98A3C" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C98A3C" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="floor-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ECE6DC" stroke-width="0.8"/>
+    </pattern>
+  </defs>
+  <rect x="0" y="0" width="1200" height="660" fill="#F7F4EF"/>
+
+  <!-- Header -->
+  <rect x="30" y="24" width="1140" height="72" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <rect x="46" y="39" width="76" height="42" rx="8" fill="#1E1D1B"/>
+  <text x="84" y="56" text-anchor="middle" style="font-size:10px;font-weight:600;fill:#D8C3A5;letter-spacing:1px;">CASE</text>
+  <text x="84" y="74" text-anchor="middle" style="font-size:18px;font-weight:700;fill:#FFFFFF;">05</text>
+  <text x="140" y="55" class="title">飘窗/床边白纱逆光轮廓光</text>
+  <text x="140" y="79" class="sub">大面积负空间留白 + 高调逆光发丝轮廓</text>
+  <rect x="920" y="42" width="232" height="36" rx="18" fill="#E1ECEF" stroke="#2F667A" stroke-width="1"/>
+  <text x="1036" y="64" text-anchor="middle" class="label-teal">等效 50mm · 拍距 1.8–2.4m</text>
+
+  <!-- Left Panel: Viewfinder Composition -->
+  <rect x="30" y="114" width="560" height="456" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="52" y="144" class="panel-title">取景器构图解析（3:2 横版）</text>
+  <text x="568" y="144" text-anchor="end" class="label-sm">纯矢量教学示意 · 非实拍照片</text>
+  <g transform="translate(52,162)">
+    
+  <rect x="0" y="0" width="516" height="344" rx="6" fill="#FAF8F4"/>
+  <!-- Full white sheer curtain on left 60% -->
+  <rect x="0" y="0" width="320" height="344" fill="#FFFFFF"/>
+  <path d="M 35,0 Q 50,170 30,344 M 90,0 Q 108,170 84,344 M 155,0 Q 138,170 162,344 M 220,0 Q 240,170 210,344 M 280,0 Q 296,170 272,344" fill="none" stroke="#E8E3DC" stroke-width="1.6"/>
+  <!-- Negative space box -->
+  <rect x="18" y="20" width="276" height="236" rx="8" fill="#C98A3C" fill-opacity="0.06" stroke="#C98A3C" stroke-width="1.4" stroke-dasharray="6 5"/>
+  <text x="156" y="128" text-anchor="middle" style="font-size:16px;font-weight:700;fill:#C98A3C;">大面积高调负空间（60%）</text>
+  <text x="156" y="150" text-anchor="middle" class="label-sm">留给呼吸感、光线情绪与文字排版</text>
+  <!-- White bedsheet bounce surface -->
+  <polygon points="0,280 516,252 516,344 0,344" fill="#F2EDE5" stroke="#DFD8CD" stroke-width="1"/>
+  
+    <line x1="172.0" y1="0" x2="172.0" y2="344" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="344.0" y1="0" x2="344.0" y2="344" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="0" y1="114.7" x2="516" y2="114.7" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+    <line x1="0" y1="229.3" x2="516" y2="229.3" stroke="#2F667A" stroke-width="1" stroke-dasharray="5 5" opacity="0.65"/>
+  <!-- Side profile person at right third -->
+  <path d="M 332,344 C 338,260 348,200 388,184 C 424,196 446,250 454,344 Z" fill="#EFEAE1" stroke="#CEC5B8" stroke-width="1"/>
+  <ellipse cx="378" cy="126" rx="28" ry="37" fill="#E8CFB8"/>
+  <!-- Hair + glowing rim -->
+  <path d="M 378,89 C 408,90 422,126 408,162 C 396,170 392,140 384,120 Z" fill="#5D5146"/>
+  <path d="M 376,88 C 350,90 346,122 350,144 C 344,168 352,186 350,210" fill="none" stroke="#C98A3C" stroke-width="4" opacity="0.85"/>
+  <!-- Backlight rays -->
+  <line x1="258" y1="90" x2="342" y2="112" stroke="#C98A3C" stroke-width="2.4" marker-end="url(#arr-gold)"/>
+  <line x1="248" y1="146" x2="340" y2="146" stroke="#C98A3C" stroke-width="2.4" marker-end="url(#arr-gold)"/>
+  <!-- Bounce from bed -->
+  <line x1="292" y1="294" x2="356" y2="168" stroke="#2F667A" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-teal)"/>
+  <rect x="200" y="298" width="152" height="24" rx="12" fill="#FFFFFF" opacity="0.95"/>
+  <text x="276" y="314" text-anchor="middle" class="label-teal">白床单向上漫反射补脸</text>
+  <rect x="330" y="36" width="166" height="24" rx="12" fill="#F4E5CE" stroke="#C98A3C" stroke-width="1"/>
+  <text x="413" y="52" text-anchor="middle" class="label-gold">发丝与鼻梁细腻轮廓光</text>
+  <text x="0" y="368" class="label-sm">构图要点：高调逆光允许窗纱轻微过曝，但务必保住面部细节与皮肤质感。</text>
+
+  </g>
+
+  <!-- Right Panel: Top-Down Floor Plan -->
+  <rect x="610" y="114" width="560" height="456" rx="12" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <text x="632" y="144" class="panel-title">俯视机位与布光平面图（Top-Down）</text>
+  <text x="1148" y="144" text-anchor="end" class="label-sm">标注拍摄方向与三大距离</text>
+  <g transform="translate(632,162)">
+    <rect x="0" y="0" width="516" height="386" rx="10" fill="url(#floor-grid)" stroke="#DDD6CB" stroke-width="1.2"/>
+    
+  <!-- Large sheer curtain window along top/left wall -->
+  <rect x="16" y="16" width="380" height="16" fill="#CBE0E6" stroke="#2F667A" stroke-width="1.5"/>
+  <path d="M 20,38 Q 70,52 120,38 T 220,38 T 320,38 T 396,38" fill="none" stroke="#2F667A" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="206" y="64" text-anchor="middle" class="label-teal">整面透光白纱窗帘（漫射逆光源）</text>
+  <!-- Soft light wash down -->
+  <polygon points="24,42 380,42 340,260 64,260" fill="url(#light-cone-d)"/>
+  <line x1="206" y1="74" x2="206" y2="148" stroke="#C98A3C" stroke-width="2.5" marker-end="url(#arr-gold)"/>
+  <!-- Light bed / bay window cushion -->
+  <rect x="96" y="88" width="236" height="136" rx="10" fill="#FFFFFF" stroke="#D5CFC6" stroke-width="1.8"/>
+  <text x="172" y="168" text-anchor="middle" class="label-sm">米白棉麻床面</text>
+  <text x="172" y="184" text-anchor="middle" class="label-gold">（天然反光补面）</text>
+  <!-- Person at right edge side profile -->
+  
+    <g transform="translate(288,134) rotate(-90)">
+      <ellipse cx="0" cy="3" rx="22" ry="11" fill="#E8E1D6" stroke="#1E1D1B" stroke-width="1.8"/>
+      <circle cx="0" cy="0" r="11" fill="#5D554B" stroke="#1E1D1B" stroke-width="1.6"/>
+      <path d="M 0,-11 A 11,11 0 0,1 0,11 Z" fill="#F4E5CE" stroke="none"/>
+      <polygon points="0,-19 -5,-12 5,-12" fill="#C98A3C"/>
+      <line x1="0" y1="-19" x2="0" y2="-36" stroke="#C98A3C" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#arr-gold)"/>
+    </g>
+    <text x="288" y="166" text-anchor="middle" class="label">人物（侧身面向纱窗）</text>
+  <!-- Optional white board reflector hint -->
+  <line x1="244" y1="210" x2="318" y2="210" stroke="#1E1D1B" stroke-width="4" stroke-linecap="round"/>
+  <text x="280" y="232" text-anchor="middle" class="label-sm">可用白墙/白枕反光</text>
+  <!-- Camera -->
+  <line x1="258" y1="312" x2="274" y2="168" stroke="#2F667A" stroke-width="3" marker-end="url(#arr-teal)"/>
+  <rect x="314" y="274" width="134" height="24" rx="12" fill="#2F667A"/>
+  <text x="381" y="290" text-anchor="middle" style="font-size:11px;font-weight:700;fill:#FFFFFF;">侧逆光方向拍摄 ↑</text>
+  
+    <g transform="translate(254,330) rotate(6)">
+      <polygon points="0,-16 14,-28 -14,-28" fill="#2F667A" fill-opacity="0.16" stroke="none"/>
+      <rect x="-15" y="-10" width="30" height="20" rx="4" fill="#1E1D1B" stroke="#FFFFFF" stroke-width="1.5"/>
+      <rect x="-6" y="-14" width="12" height="5" rx="1.5" fill="#2F667A"/>
+      <circle cx="0" cy="0" r="6" fill="#F7F4EF" stroke="#2F667A" stroke-width="2"/>
+      <circle cx="0" cy="0" r="2.2" fill="#1E1D1B"/>
+    </g>
+    <text x="254" y="356" text-anchor="middle" class="label-teal">相机机位</text>
+    <text x="254" y="370" text-anchor="middle" class="label-sm">50mm · +1.0 EV</text>
+  <!-- Distances -->
+  
+    <line x1="288" y1="42" x2="288" y2="108" stroke="#C98A3C" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="316.0" y="65.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#C98A3C" stroke-width="1"/>
+    <text x="356.0" y="78.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#C98A3C;">离纱帘 0.8–1.2m</text>
+  
+    <line x1="196" y1="174" x2="240" y2="310" stroke="#2F667A" stroke-width="1.4" stroke-dasharray="4 3" marker-start="url(#arr-teal)" marker-end="url(#arr-teal)"/>
+    <rect x="112.0" y="244.0" width="80" height="18" rx="9" fill="#FFFFFF" stroke="#2F667A" stroke-width="1"/>
+    <text x="152.0" y="257.0" text-anchor="middle" style="font-size:10.5px;font-weight:700;fill:#2F667A;">拍距 1.8–2.4m</text>
+
+  </g>
+
+  <!-- Footer strip -->
+  <rect x="30" y="586" width="1140" height="52" rx="10" fill="#FFFFFF" stroke="#DDD6CB" stroke-width="1.2"/>
+  <line x1="406" y1="598" x2="406" y2="626" stroke="#DDD6CB" stroke-width="1"/>
+  <line x1="786" y1="598" x2="786" y2="626" stroke="#DDD6CB" stroke-width="1"/>
+  <text x="54" y="608" class="label-teal">机位高度</text>
+  <text x="54" y="625" class="label-sm">坐姿肩部与眼睛之间平拍（展示侧颜下颌线）</text>
+  <text x="426" y="608" class="label-gold">测光与曝光</text>
+  <text x="426" y="625" class="label-sm">以脸部点测光，主动 +0.7 至 +1.3 EV 防死黑</text>
+  <text x="806" y="608" class="label-red">核心避坑</text>
+  <text x="806" y="625" class="label-sm">无遮光罩易起雾发灰；确保窗户有白纱过滤硬日光</text>
+</svg>

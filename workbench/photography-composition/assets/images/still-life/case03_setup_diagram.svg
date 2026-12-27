@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<defs>
+  <marker id="diag-case03-arrow-light" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#E3A008"/>
+  </marker>
+  <marker id="diag-case03-arrow-guide" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#1F7A8C"/>
+  </marker>
+  <marker id="diag-case03-arrow-cam" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+    <path d="M0,1 L9,5 L0,9 z" fill="#2C3E50"/>
+  </marker>
+  <filter id="diag-case03-shadow" x="-5%" y="-5%" width="110%" height="115%">
+    <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#1E242B" flood-opacity="0.10"/>
+  </filter>
+  <linearGradient id="diag-case03-light-cone" x1="0%" y1="0%" x2="100%" y2="0%">
+    <stop offset="0%" stop-color="#F6C945" stop-opacity="0.34"/>
+    <stop offset="100%" stop-color="#F6C945" stop-opacity="0.02"/>
+  </linearGradient>
+  <linearGradient id="diag-case03-amber-bottle" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#E7A655"/>
+    <stop offset="55%" stop-color="#B96523"/>
+    <stop offset="100%" stop-color="#7B3A11"/>
+  </linearGradient>
+  <linearGradient id="diag-case03-caustic" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#F7C96B" stop-opacity="0.75"/>
+    <stop offset="60%" stop-color="#E9AE4B" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#E9AE4B" stop-opacity="0.0"/>
+  </linearGradient>
+</defs>
+<rect width="1200" height="700" fill="#F6F4EF"/>
+<text x="32" y="40" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="22" font-weight="800" fill="#1E242B">案例 03 构图与机位示意图｜手冲器具与陶瓷杯</text>
+<text x="32" y="64" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="13.5" fill="#5E666E">不等边三角形稳定构图  ·  20° 微俯角  ·  50–70 mm（手机 2x–3x）</text>
+<g><rect x="948.2" y="22.0" width="219.8" height="28" rx="14.0" fill="#1F7A8C"/><text x="1058.1" y="40.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="12" font-weight="600" fill="#FFFFFF" text-anchor="middle">构图与机位纯示意图（非真实照片）</text></g>
+<clipPath id="dclip-case03"><rect x="32" y="92" width="640" height="480" rx="12"/></clipPath>
+<g clip-path="url(#dclip-case03)">
+<rect x="32" y="92" width="640" height="211.2" fill="#CFCBC2"/>
+<polygon points="32,92 256.0,92 364.8,303.2 32,303.2" fill="#E6E1D6" fill-opacity="0.65"/>
+<rect x="32" y="303.2" width="640" height="268.8" fill="#C89F71"/>
+<polygon points="195.6,372.0 213.6,220.0 285.6,220.0 303.6,372.0" fill="#232528"/>
+<path d="M 297.6 334.0 Q 337.6 324.0 345.6 226.0" fill="none" stroke="#232528" stroke-width="7" stroke-linecap="round"/>
+<polygon points="417.6,291.6 529.6,291.6 489.6,355.6 457.6,355.6" fill="#FFFFFF" fill-opacity="0.5" stroke="#8C99A0" stroke-width="2"/>
+<ellipse cx="473.6" cy="411.6" rx="58" ry="44" fill="#7B3518" fill-opacity="0.72" stroke="#D9E2E8" stroke-width="2.5"/>
+<ellipse cx="284.8" cy="484.8" rx="52" ry="18" fill="#C9C0B0"/>
+<rect x="252.8" y="430.8" width="64" height="52" rx="14" fill="#EAE4D7" stroke="#C5BCAE" stroke-width="1.8"/>
+<path d="M 42 562 Q 107 507 172 482" fill="none" stroke="#6E7C6B" stroke-width="5" stroke-opacity="0.55"/>
+<polygon points="249.6,279.2 473.6,360.8 284.8,456.8" fill="#2EC4B6" fill-opacity="0.12" stroke="#2EC4B6" stroke-width="2.6" stroke-linejoin="round"/>
+<rect x="128.0" y="173.6" width="448.0" height="355.2" rx="8" fill="none" stroke="#FF8C42" stroke-width="2.4" stroke-dasharray="7 4"/>
+<g><rect x="128.0" y="149.6" width="182.2" height="22" rx="11.0" fill="#D96B27"/><text x="219.1" y="164.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">三角组合主体区（高—中—低）</text></g>
+<circle cx="249.6" cy="279.2" r="7.5" fill="#1F7A8C" stroke="#FFFFFF" stroke-width="2"/>
+<g><rect x="180.7" y="251.2" width="137.9" height="20" rx="10.0" fill="#164E63"/><text x="249.6" y="264.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">顶点A（最高）：手冲黑壶</text></g>
+<circle cx="473.6" cy="360.8" r="7.5" fill="#1F7A8C" stroke="#FFFFFF" stroke-width="2"/>
+<g><rect x="399.3" y="372.8" width="148.6" height="20" rx="10.0" fill="#164E63"/><text x="473.6" y="386.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">顶点B（中）：滤杯与分享壶</text></g>
+<circle cx="284.8" cy="456.8" r="7.5" fill="#1F7A8C" stroke="#FFFFFF" stroke-width="2"/>
+<g><rect x="210.5" y="468.8" width="148.6" height="20" rx="10.0" fill="#164E63"/><text x="284.8" y="482.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="600" fill="#FFFFFF" text-anchor="middle">顶点C（最低）：素白粗陶杯</text></g>
+<circle cx="108.8" cy="509.6" r="5.5" fill="#1F7A8C" stroke="#FFFFFF" stroke-width="1.6"/>
+<g><rect x="55.9" y="482.6" width="105.8" height="19" rx="9.5" fill="#1F7A8C"/><text x="108.8" y="495.6" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10" font-weight="600" fill="#FFFFFF" text-anchor="middle">前景虚化：尤加利叶</text></g>
+<line x1="44.8" y1="226.4" x2="531.2" y2="404.0" stroke="#E3A008" stroke-width="3.2" marker-end="url(#diag-case03-arrow-light)"/>
+<g><rect x="48.8" y="202.4" width="161.9" height="21" rx="10.5" fill="#B77900"/><text x="129.7" y="216.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">左侧斜射窗光（含墙面窗影）</text></g>
+<g><rect x="44.0" y="104.0" width="176.6" height="21" rx="10.5" fill="#1E242B"/><text x="132.3" y="118.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">纯构图骨架示意 · 非真实照片</text></g>
+</g>
+<rect x="32" y="92" width="640" height="480" rx="12" fill="none" stroke="#CCC6BA" stroke-width="1.4"/>
+<rect x="696" y="92" width="472" height="234" rx="12" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.2"/>
+<text x="712" y="118" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1E242B">俯视机位与布光图（Top View）</text>
+<g><rect x="1104.3" y="103.0" width="49.7" height="20" rx="10.0" fill="#F0ECE3"/><text x="1129.2" y="116.8" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" font-weight="600" fill="#5E666E" text-anchor="middle">示意图</text></g>
+<rect x="742" y="140" width="380" height="132" rx="8" fill="#EFEAE0" stroke="#C8C0B2" stroke-width="1.5"/>
+<text x="932.0" y="264" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" fill="#7A7265" text-anchor="middle">桌面 / 背景台面</text>
+<rect x="728" y="158.5" width="9" height="89.8" rx="4" fill="#F5C33B" stroke="#C98A00" stroke-width="1"/>
+<polygon points="737,158.5 1068.8,150.6 1068.8,256.2 737,248.2" fill="url(#diag-case03-light-cone)"/>
+<text x="722" y="203.4" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" font-weight="600" fill="#A96E00" text-anchor="middle" transform="rotate(-90 722.0 203.4)">自然窗光</text>
+<circle cx="871.2" cy="187.5" r="9" fill="#9BB1BC" stroke="#4D6673" stroke-width="1.4"/>
+<text x="871.2" y="191.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">P1</text>
+<circle cx="901.6" cy="229.8" r="9" fill="#9BB1BC" stroke="#4D6673" stroke-width="1.4"/>
+<text x="901.6" y="233.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">P2</text>
+<circle cx="840.8" cy="243.0" r="9" fill="#9BB1BC" stroke="#4D6673" stroke-width="1.4"/>
+<text x="840.8" y="246.5" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="9.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">P3</text>
+<circle cx="977.6" cy="211.3" r="14" fill="#D96B27" stroke="#FFFFFF" stroke-width="2"/>
+<text x="977.6" y="215.3" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">主</text>
+<line x1="954.8" y1="292.0" x2="977.6" y2="227.3" stroke="#2C3E50" stroke-width="1.6" stroke-dasharray="4 3" marker-end="url(#diag-case03-arrow-cam)"/>
+<g transform="translate(954.8,292.0) rotate(-74.2) scale(0.90)"><rect x="-12" y="-9" width="18" height="18" rx="3" fill="#2C3E50"/><polygon points="6,-5 15,-9 15,9 6,5" fill="#2C3E50"/><circle cx="-3" cy="0" r="4" fill="#FFFFFF" fill-opacity="0.88"/></g>
+<text x="976.8" y="296.0" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="700" fill="#2C3E50">机位</text>
+<text x="712" y="313" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" fill="#5E666E">距离：<tspan fill="#1E242B" font-weight="600">70–100 cm</tspan>  ·  焦段：<tspan fill="#1E242B" font-weight="600">50–70mm / 2x–3x</tspan></text>
+<rect x="696" y="342" width="472" height="230" rx="12" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.2"/>
+<text x="712" y="368" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="14" font-weight="700" fill="#1E242B">侧视俯仰角与距离图（Side View）</text>
+<g><rect x="1106.0" y="353.0" width="48.0" height="20" rx="10.0" fill="#1F7A8C"/><text x="1130.0" y="366.9" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" font-weight="600" fill="#FFFFFF" text-anchor="middle">20°</text></g>
+<line x1="754" y1="392" x2="754" y2="500" stroke="#C8C0B2" stroke-width="3"/>
+<text x="746" y="420" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10" fill="#7A7265" text-anchor="end">背景墙</text>
+<line x1="734" y1="500" x2="1126" y2="500" stroke="#7A7265" stroke-width="3.5" stroke-linecap="round"/>
+<rect x="734" y="500" width="392" height="8" fill="#DED7C8"/>
+<rect x="830" y="454" width="32" height="46" rx="6" fill="#D96B27"/>
+<text x="846" y="481" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">主体</text>
+<line x1="756" y1="520" x2="828" y2="520" stroke="#5E666E" stroke-width="1.2" marker-start="url(#diag-case03-arrow-guide)" marker-end="url(#diag-case03-arrow-guide)"/>
+<text x="792.0" y="534" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="10" fill="#5E666E" text-anchor="middle">距背景墙 50–90 cm</text>
+<line x1="846" y1="476" x2="984" y2="476" stroke="#1F7A8C" stroke-width="1.1" stroke-dasharray="4 3"/>
+<path d="M 902.0 476.0 A 56 56 0 0 0 898.6 456.8" fill="none" stroke="#1F7A8C" stroke-width="2"/>
+<text x="918.9" y="467.2" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11.5" font-weight="700" fill="#1F7A8C">20°</text>
+<line x1="962.5" y1="433.6" x2="846.0" y2="476.0" stroke="#2C3E50" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#diag-case03-arrow-cam)"/>
+<g transform="translate(962.5,433.6) rotate(160.0) scale(0.95)"><rect x="-12" y="-9" width="18" height="18" rx="3" fill="#2C3E50"/><polygon points="6,-5 15,-9 15,9 6,5" fill="#2C3E50"/><circle cx="-3" cy="0" r="4" fill="#FFFFFF" fill-opacity="0.88"/></g>
+<text x="712" y="559" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="11" fill="#5E666E">高出桌面约 22–32 cm  ·  <tspan fill="#1E242B" font-weight="600">物距 70–100 cm</tspan></text>
+<rect x="32" y="594" width="1136" height="80" rx="12" fill="#FFFFFF" stroke="#DDD8CE" stroke-width="1.2"/>
+<text x="54" y="625" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="13.5" font-weight="700" fill="#1E242B">布置要点：<tspan font-weight="500" fill="#3F4750">方向性侧窗光（左侧 90° 斜照）（9 点钟方向）  ·  保留窗框形成的柔和斜向影格投射在背景墙上；无需硬补光以保留明暗雕塑感</tspan></text>
+<text x="54" y="655" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei',-apple-system,sans-serif" font-size="13" fill="#5E666E"><tspan font-weight="700" fill="#1E242B">一句话记忆：</tspan>多件日常器物最稳妥的排布公式：高—中—低错落成三角，前中后三层拉出空气感。</text>
+</svg>

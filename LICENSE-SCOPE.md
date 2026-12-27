@@ -11,3 +11,12 @@ The live site and public repository still contain personal photographs, group/ev
 ## December 2026 update
 
 The new orbital SVG illustrations, rendered fallback images and social preview are visual assets outside the MIT code license. Linked projects follow their respective licenses. This update includes descriptions of local prototypes only, without their game files, private data or third-party artwork.
+
+## 2026-12-27 workbench portal & static apps update
+
+The `workbench/` directory hosts the cross-device workbench portal and four static sub-apps (`western-cooking/`, `photography-composition/`, `games/cinder-moon/`, `games/do-not-answer/`). Each subdirectory carries its own `LICENSE` (MIT for original source code) and `LICENSE-SCOPE.md`:
+- `workbench/` portal: original static HTML/CSS/JS metadata hub only; zero loopback URLs, credentials, or private data.
+- `workbench/western-cooking/`: original HTML/CSS/JS and 32 original SVG diagrams (5 AI raster images excluded).
+- `workbench/photography-composition/`: original teaching code and SVGs under MIT; 34 AI-generated photo-style illustrative images and PNG diagram conversions are outside MIT.
+- `workbench/games/cinder-moon/`: original game code under MIT; 4 AI PNG images, `art/mark.svg`, and 5 settings icon paths are outside MIT.
+- `workbench/games/do-not-answer/`: original engine/UI code under MIT; story text, puzzles, procedural visuals, and synthesized audio inside `v1.html` and `nighttide.html` are outside MIT.
